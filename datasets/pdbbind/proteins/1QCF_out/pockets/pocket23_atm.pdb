@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    23:
+HEADER 0  - Pocket Score                      : -0.0621
+HEADER 1  - Drug Score                        : 0.0020
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 4.0095
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6509
+HEADER 5  - Mean B-factor of pocket residues  : 0.1845
+HEADER 6  - Hydrophobicity Score              : 22.0000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.8889
+HEADER 9  - Pocket volume (Monte Carlo)       : 338.7164
+HEADER 10 - Pocket volume (convex hull)       : 23.5632
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.4211
+ATOM   1604   CD GLU A 280      34.007  30.992  48.366  0.00  0.00           C 0
+ATOM   1751   CG LYS A 298      30.232  32.429  54.186  0.00  0.00           C 0
+ATOM   1752   CD LYS A 298      31.126  33.663  54.367  0.00  0.00           C 0
+ATOM   1603   CG GLU A 280      32.529  31.331  48.475  0.00  0.00           C 0
+ATOM   1605  OE1 GLU A 280      34.331  29.794  48.222  0.74  4.29           O 0
+ATOM   1606  OE2 GLU A 280      34.844  31.918  48.426  0.55  8.57           O 0
+ATOM   1737  CG2 THR A 296      29.504  25.711  48.993  0.00  0.00           C 0
+ATOM   1622  NE1 TRP A 282      33.381  27.293  46.563  0.67  2.19           N 0
+ATOM   2040   OH TYR A 335      30.903  22.159  50.820  0.84  7.50           O 0
+ATOM   1525  CD2 LEU A 269      31.851  22.604  47.386  0.00  0.00           C 0
+ATOM   1625  CZ2 TRP A 282      35.844  26.911  46.267  0.00  0.00           C 0
+ATOM   1623  CE2 TRP A 282      34.491  26.721  45.990  0.00  0.00           C 0
+ATOM   1747   CA LYS A 298      28.672  30.734  55.290  0.00  0.00           C 0
+ATOM   2018   CB PRO A 333      29.045  25.546  55.170  0.00  0.00           C 0
+ATOM   1761   CD PRO A 299      29.899  29.255  57.553  0.00  0.00           C 0
+ATOM   1735   CB THR A 296      29.148  26.854  49.934  0.00  0.00           C 0
+ATOM   2037  CE1 TYR A 335      28.844  23.362  50.947  0.00  0.00           C 0
+ATOM   2019   CG PRO A 333      29.733  24.233  54.938  0.00  0.00           C 0
+ATOM   1736  OG1 THR A 296      29.940  27.991  49.581  0.00  0.00           O 0
+ATOM   1741    O MET A 297      27.444  28.496  54.342  0.00  0.00           O 0
+ATOM   1746    N LYS A 298      27.796  30.697  54.123  0.00  0.00           N 0
+ATOM   1740    C MET A 297      27.244  29.550  53.743  0.00  0.00           C 0
+ATOM   1598    N GLU A 280      29.610  31.199  48.516  0.00  0.00           N 0
+TER
+END

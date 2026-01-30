@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    22:
+HEADER 0  - Pocket Score                      : -0.0459
+HEADER 1  - Drug Score                        : 0.0011
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.2561
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7915
+HEADER 5  - Mean B-factor of pocket residues  : 0.2815
+HEADER 6  - Hydrophobicity Score              : -12.3750
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.1250
+HEADER 9  - Pocket volume (Monte Carlo)       : 402.5891
+HEADER 10 - Pocket volume (convex hull)       : 14.4713
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3750
+ATOM    812   CGALYS B 302      15.986   2.326 -40.236  0.00  0.00           C 0
+ATOM    761    O PRO B 297      15.918   2.124 -36.708  0.68  1.07           O 0
+ATOM    816   CEALYS B 302      13.568   2.733 -39.675  0.00  0.00           C 0
+ATOM    796    O LYS B 301      18.570  -0.640 -39.974  0.00  0.00           O 0
+ATOM    797   CB LYS B 301      18.317  -0.318 -36.926  0.00  0.00           C 0
+ATOM    762   CB PRO B 297      15.141   1.299 -33.559  0.00  0.00           C 0
+ATOM    759   CA PRO B 297      16.378   1.538 -34.426  0.00  0.00           C 0
+ATOM    798   CG LYS B 301      18.712  -0.979 -35.616  0.00  0.00           C 0
+ATOM   1911  OD1 ASP B 433      11.592   0.979 -34.488  0.59  6.43           O 0
+ATOM    800   CE LYS B 301      19.131  -3.257 -34.679  0.00  0.00           C 0
+ATOM    799   CD LYS B 301      19.389  -2.316 -35.845  0.00  0.00           C 0
+ATOM    763   CG PRO B 297      15.729   0.837 -32.266  0.00  0.00           C 0
+ATOM   1892   CB PHE B 431      13.541  -2.924 -27.126  0.00  0.00           C 0
+ATOM   1890    C PHE B 431      11.370  -1.864 -27.761  0.00  0.00           C 0
+ATOM   1899    N SER B 432      11.707  -0.766 -28.432  0.00  0.00           N 0
+ATOM   1891    O PHE B 431      10.391  -2.553 -28.048  0.66  4.29           O 0
+ATOM   1900   CA SER B 432      10.927  -0.270 -29.565  0.00  0.00           C 0
+ATOM   1902    O SER B 432      13.002   0.776 -30.139  0.88  2.14           O 0
+ATOM   1939  ND1 HIS B 436      17.433  -1.317 -29.376  0.70  2.19           N 0
+ATOM   1941  CE1 HIS B 436      18.370  -2.175 -29.741  0.00  0.00           C 0
+ATOM   1895  CD2 PHE B 431      15.352  -4.447 -26.274  0.00  0.00           C 0
+ATOM    728  OD2 ASP B 292      19.403  -4.616 -31.704  0.00  0.00           O 0
+ATOM    801   NZ LYS B 301      19.426  -2.622 -33.363  0.00  0.00           N 0
+TER
+END

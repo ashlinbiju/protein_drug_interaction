@@ -1,0 +1,46 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     2:
+HEADER 0  - Pocket Score                      : 0.3573
+HEADER 1  - Drug Score                        : 0.0020
+HEADER 2  - Number of alpha spheres           :    31
+HEADER 3  - Mean alpha-sphere radius          : 3.5506
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3369
+HEADER 5  - Mean B-factor of pocket residues  : 0.1357
+HEADER 6  - Hydrophobicity Score              : -8.8125
+HEADER 7  - Polarity Score                    :    10
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 186.0628
+HEADER 10 - Pocket volume (convex hull)       : 10.7885
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   1761    O LYS B 226      -0.840 -10.155  31.219  0.51  3.21           O 0
+ATOM   2065  OD1 ASP B 264       1.567 -16.431  31.301  0.53  3.21           O 0
+ATOM   1724    O LYS B 221       1.012 -11.635  35.148  0.55  2.14           O 0
+ATOM   1776  NH1 ARG B 227      -0.585 -15.260  29.572  0.38  3.28           N 0
+ATOM   1757    O GLY B 225      -3.623 -11.828  31.600  0.63  5.36           O 0
+ATOM   1733    O PRO B 222      -1.205 -14.116  35.836  0.43  4.29           O 0
+ATOM   1731   CA PRO B 222       1.163 -14.318  35.604  0.00  0.00           C 0
+ATOM   2081   CA TYR B 267       9.815 -10.675  30.737  0.00  0.00           C 0
+ATOM   1787   CG ASP B 229       7.649 -10.392  25.485  0.00  0.00           C 0
+ATOM   1781    O GLY B 228       4.103  -8.967  27.052  0.56  1.07           O 0
+ATOM   1703    O ALA B 218       8.433  -7.092  30.039  0.00  0.00           O 0
+ATOM   2092    N GLY B 268      10.321  -9.236  28.849  0.00  0.00           N 0
+ATOM   1768   CA ARG B 227      -0.344 -10.282  28.402  0.00  0.00           C 0
+ATOM   2046  OD1 ASP B 262       2.775 -12.143  26.829  0.00  0.00           O 0
+ATOM   1775   CZ ARG B 227       0.167 -15.081  28.492  0.00  0.00           C 0
+ATOM   1712    O TYR B 220       3.946 -10.643  33.112  0.52  1.07           O 0
+ATOM   2051    O ARG B 263       6.010 -15.233  30.091  0.00  0.00           O 0
+ATOM   2060   CA ASP B 264       4.355 -16.683  31.888  0.00  0.00           C 0
+ATOM   1777  NH2 ARG B 227       1.388 -15.591  28.461  0.00  0.00           N 0
+ATOM   1709    N TYR B 220       3.840  -8.091  31.963  0.00  0.00           N 0
+ATOM   2074    O LYS B 266       7.789 -12.580  31.190  0.00  0.00           O 0
+ATOM   1789  OD2 ASP B 229       8.139 -11.538  25.691  0.37  4.29           O 0
+ATOM   2041   CA ASP B 262       4.999 -13.776  26.043  0.00  0.00           C 0
+ATOM   1706   CA GLY B 219       5.809  -7.134  30.996  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    16:
+HEADER 0  - Pocket Score                      : -0.0000
+HEADER 1  - Drug Score                        : 0.0012
+HEADER 2  - Number of alpha spheres           :    26
+HEADER 3  - Mean alpha-sphere radius          : 4.1387
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5055
+HEADER 5  - Mean B-factor of pocket residues  : 0.5188
+HEADER 6  - Hydrophobicity Score              : 28.2857
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.2857
+HEADER 9  - Pocket volume (Monte Carlo)       : 232.1543
+HEADER 10 - Pocket volume (convex hull)       : 4.5922
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.2692
+ATOM    915  CD2 LEU B 313      34.341  10.954 -35.577  0.00  0.00           C 0
+ATOM    903    O LEU B 312      34.044  13.461 -33.095  0.55  3.21           O 0
+ATOM    911    O LEU B 313      36.366  15.177 -36.678  0.00  0.00           O 0
+ATOM    909   CA LEU B 313      34.494  13.980 -35.772  0.00  0.00           C 0
+ATOM    918    C GLU B 314      35.247  18.632 -35.662  0.00  0.00           C 0
+ATOM    910    C LEU B 313      35.199  15.231 -36.293  0.00  0.00           C 0
+ATOM    919    O GLU B 314      34.437  18.700 -34.735  0.65  1.07           O 0
+ATOM   2085   CD LYS B 455      33.352  17.568 -30.982  0.00  0.00           C 0
+ATOM   2084   CG LYS B 455      34.129  16.750 -29.966  0.00  0.00           C 0
+ATOM   2076  CE2 TYR B 454      39.574   9.248 -30.611  0.00  0.00           C 0
+ATOM   2077   CZ TYR B 454      40.831   9.814 -30.754  0.00  0.00           C 0
+ATOM   2074  CD2 TYR B 454      38.579   9.944 -29.925  0.00  0.00           C 0
+ATOM   2075  CE1 TYR B 454      41.100  11.065 -30.221  0.00  0.00           C 0
+ATOM   2073  CD1 TYR B 454      40.097  11.753 -29.532  0.00  0.00           C 0
+ATOM   2068   CA TYR B 454      37.655  13.436 -28.895  0.00  0.00           C 0
+ATOM    921    NASER B 315      36.310  19.424 -35.744  0.00  0.00           N 0
+ATOM    929   CBASER B 315      37.931  20.244 -34.085  0.00  0.00           C 0
+ATOM   2066    O GLY B 453      38.289  16.085 -29.307  0.44  8.57           O 0
+ATOM   2086   CE LYS B 455      33.991  18.909 -31.243  0.00  0.00           C 0
+ATOM   2072   CG TYR B 454      38.823  11.203 -29.375  0.00  0.00           C 0
+TER
+END

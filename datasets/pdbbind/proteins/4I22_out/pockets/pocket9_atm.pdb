@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     9:
+HEADER 0  - Pocket Score                      : 0.0322
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 4.0836
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7211
+HEADER 5  - Mean B-factor of pocket residues  : 0.1819
+HEADER 6  - Hydrophobicity Score              : 27.7143
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 293.8052
+HEADER 10 - Pocket volume (convex hull)       : 7.8109
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.2174
+ATOM   1888   CG MET A 952      33.772   4.181  20.176  0.00  0.00           C 0
+ATOM   1845    C ARG A 948      33.546   1.465  16.393  0.00  0.00           C 0
+ATOM   1889   SD MET A 952      33.844   5.909  19.755  0.00  0.00           S 0
+ATOM   1847   CB ARG A 948      35.527   0.574  15.142  0.00  0.00           C 0
+ATOM   1846    O ARG A 948      33.574   1.378  17.621  0.62  4.29           O 0
+ATOM   1723  NH1 ARG A 932      35.188  -1.445  23.084  0.38  2.19           N 0
+ATOM   1853  NH2 ARG A 948      39.299  -1.643  17.688  0.00  0.00           N 0
+ATOM   1858   CB LYS A 949      32.175   4.798  15.571  0.00  0.00           C 0
+ATOM   1854    N LYS A 949      33.052   2.524  15.763  0.00  0.00           N 0
+ATOM   1822    O MET A 945      33.920   3.221  13.093  0.59  3.21           O 0
+ATOM   1855   CA LYS A 949      32.503   3.642  16.520  0.00  0.00           C 0
+ATOM   1825   SD MET A 945      38.371   3.174  12.151  0.00  0.00           S 0
+ATOM   1872    O TRP A 951      33.107  -0.279  21.417  0.61  2.14           O 0
+ATOM   1721   NE ARG A 932      34.713  -2.634  21.166  0.62  1.09           N 0
+ATOM   1884   CA MET A 952      33.003   2.427  21.840  0.00  0.00           C 0
+ATOM   1850   NE ARG A 948      37.314  -1.464  16.542  0.77  2.19           N 0
+ATOM   1719   CG ARG A 932      36.033  -3.590  19.306  0.00  0.00           C 0
+ATOM   1722   CZ ARG A 932      35.380  -2.509  22.311  0.00  0.00           C 0
+ATOM   1704    O GLY A 930      39.643  -3.534  21.227  0.58  5.36           O 0
+TER
+END

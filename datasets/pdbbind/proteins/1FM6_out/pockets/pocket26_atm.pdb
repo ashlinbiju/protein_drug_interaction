@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    26:
+HEADER 0  - Pocket Score                      : -0.0101
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.7039
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4503
+HEADER 5  - Mean B-factor of pocket residues  : 0.2321
+HEADER 6  - Hydrophobicity Score              : 24.8571
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 226.6430
+HEADER 10 - Pocket volume (convex hull)       : 12.9967
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.2941
+ATOM   6055  OD2 ASP X 251      10.919  79.018  48.457  0.00  0.00           O 0
+ATOM   6056    N MET X 252       7.424  77.830  47.601  0.69  2.19           N 0
+ATOM   6063   CE MET X 252       4.654  76.220  51.561  0.00  0.00           C 0
+ATOM   6060   CB MET X 252       5.566  78.558  49.039  0.00  0.00           C 0
+ATOM   6052   CB ASP X 251      10.272  77.004  47.379  0.00  0.00           C 0
+ATOM   6828  CE1 PHE X 352       6.191  75.059  45.941  0.00  0.00           C 0
+ATOM   6061   CG MET X 252       4.617  77.381  49.053  0.00  0.00           C 0
+ATOM   6861  CD2 LEU X 356       2.640  72.164  46.802  0.00  0.00           C 0
+ATOM   6851    O SER X 355       5.372  70.291  50.070  0.00  0.00           O 0
+ATOM   6853   OG SER X 355       7.691  71.135  48.326  0.00  0.00           O 0
+ATOM   6049   CA ASP X 251       9.184  76.679  46.347  0.00  0.00           C 0
+ATOM   6214    O LYS X 275      -0.417  74.428  50.811  0.61  1.07           O 0
+ATOM   6062   SD MET X 252       3.684  77.376  50.583  0.00  0.00           S 0
+ATOM   6216   CG LYS X 275       0.782  73.190  54.010  0.00  0.00           C 0
+ATOM   6862    N ARG X 357       1.487  69.487  50.427  0.63  3.28           N 0
+ATOM   6826  CD1 PHE X 352       7.230  74.256  45.490  0.00  0.00           C 0
+ATOM   6855   CA LEU X 356       3.099  69.784  48.610  0.00  0.00           C 0
+TER
+END

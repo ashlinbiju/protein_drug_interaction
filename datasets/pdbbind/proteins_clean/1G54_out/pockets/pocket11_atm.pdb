@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : 0.0459
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.7885
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6621
+HEADER 5  - Mean B-factor of pocket residues  : 0.1451
+HEADER 6  - Hydrophobicity Score              : 17.8571
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 189.7484
+HEADER 10 - Pocket volume (convex hull)       : 4.3925
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   1085    N PRO A 138      -4.746  12.289  27.110  0.58  1.09           N 0
+ATOM   1594    O GLU A 205      -2.615   7.885  26.507  0.64  7.50           O 0
+ATOM   1089   CB PRO A 138      -4.755  11.289  29.231  0.00  0.00           C 0
+ATOM   1086   CA PRO A 138      -4.992  10.992  27.750  0.00  0.00           C 0
+ATOM   1091   CD PRO A 138      -4.509  13.334  28.120  0.00  0.00           C 0
+ATOM   1078    C GLN A 137      -4.751  12.430  25.768  0.00  0.00           C 0
+ATOM   1070    O GLN A 136      -2.023  15.039  24.746  0.68  5.36           O 0
+ATOM   1069    C GLN A 136      -2.568  14.446  23.805  0.00  0.00           C 0
+ATOM   1063    O VAL A 135      -1.508  11.993  21.131  0.62  4.29           O 0
+ATOM   1068   CA GLN A 136      -1.895  14.383  22.428  0.00  0.00           C 0
+ATOM   1600    N CYS A 206      -3.339   7.245  24.489  0.00  0.00           N 0
+ATOM   1604   CB CYS A 206      -4.812   8.818  23.401  0.00  0.00           C 0
+ATOM   1591    N GLU A 205      -0.522   6.675  24.107  0.00  0.00           N 0
+ATOM   1590  CD2 LEU A 204       1.988   8.796  20.723  0.00  0.00           C 0
+ATOM   1587   CB LEU A 204      -0.339   7.834  21.014  0.00  0.00           C 0
+ATOM   1593    C GLU A 205      -2.515   7.179  25.507  0.00  0.00           C 0
+ATOM   1079    O GLN A 137      -5.011  11.481  25.010  0.79  1.07           O 0
+ATOM   1076    N GLN A 137      -3.724  13.793  23.940  0.00  0.00           N 0
+TER
+END

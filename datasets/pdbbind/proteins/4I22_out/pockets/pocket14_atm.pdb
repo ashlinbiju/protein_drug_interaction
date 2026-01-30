@@ -1,0 +1,44 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : -0.0328
+HEADER 1  - Drug Score                        : 0.0015
+HEADER 2  - Number of alpha spheres           :    28
+HEADER 3  - Mean alpha-sphere radius          : 3.9497
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5061
+HEADER 5  - Mean B-factor of pocket residues  : 0.2647
+HEADER 6  - Hydrophobicity Score              : 19.8571
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 327.0867
+HEADER 10 - Pocket volume (convex hull)       : 15.3581
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 16.0000
+HEADER 13 - Number of apolar alpha sphere     :    17
+HEADER 14 - Proportion of apolar alpha sphere : 0.6071
+ATOM   1981   CD GLU A 963      25.958  11.533  14.680  0.00  0.00           C 0
+ATOM   1982  OE1 GLU A 963      26.406  10.472  15.159  0.74  4.29           O 0
+ATOM   1979   CB GLU A 963      25.067  10.173  12.742  0.00  0.00           C 0
+ATOM   1862   NZ LYS A 949      31.434   9.702  14.938  0.58  5.47           N 0
+ATOM   1980   CG GLU A 963      24.953  11.457  13.545  0.00  0.00           C 0
+ATOM   2016  OE2 GLU A 967      28.000  10.923   7.823  0.00  0.00           O 0
+ATOM   1983  OE2 GLU A 963      26.299  12.659  15.093  0.00  0.00           O 0
+ATOM   1941   CB PRO A 959      27.201   6.598  15.051  0.00  0.00           C 0
+ATOM   1821    C MET A 945      34.028   2.928  11.903  0.00  0.00           C 0
+ATOM   1860   CD LYS A 949      31.792   7.252  15.252  0.00  0.00           C 0
+ATOM   1822    O MET A 945      33.920   3.221  13.093  0.59  3.21           O 0
+ATOM   1823   CB MET A 945      36.074   3.811  10.769  0.00  0.00           C 0
+ATOM   1827    N ILE A 946      32.995   2.908  11.066  0.00  0.00           N 0
+ATOM   1828   CA ILE A 946      31.634   3.140  11.541  0.00  0.00           C 0
+ATOM   2013   CG GLU A 967      27.900   8.630   8.475  0.00  0.00           C 0
+ATOM   1991  CD2 LEU A 964      26.033   4.433  12.038  0.00  0.00           C 0
+ATOM   1977    C GLU A 963      24.299   8.800  10.799  0.00  0.00           C 0
+ATOM   1942   CG PRO A 959      28.462   5.823  15.227  0.00  0.00           C 0
+ATOM   2014   CD GLU A 967      28.515   9.788   7.705  0.00  0.00           C 0
+ATOM   2015  OE1 GLU A 967      29.511   9.566   6.980  0.00  0.00           O 0
+ATOM   1832  CG1 ILE A 946      30.856   4.338   9.473  0.00  0.00           C 0
+ATOM   1833  CG2 ILE A 946      29.201   3.141  10.935  0.00  0.00           C 0
+TER
+END

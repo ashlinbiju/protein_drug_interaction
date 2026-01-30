@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : 0.0541
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.9498
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5148
+HEADER 5  - Mean B-factor of pocket residues  : 0.1988
+HEADER 6  - Hydrophobicity Score              : 22.3750
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 291.8820
+HEADER 10 - Pocket volume (convex hull)       : 10.0804
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 4.8571
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   3505  CE1 HIS D 425       7.930 -10.732 -12.857  0.00  0.00           C 0
+ATOM   3138   CD GLU D 378       2.679 -12.324  -9.018  0.00  0.00           C 0
+ATOM   3140  OE2 GLU D 378       1.933 -11.456  -9.519  0.00  0.00           O 0
+ATOM   3139  OE1 GLU D 378       2.483 -13.552  -9.144  0.48  8.57           O 0
+ATOM   3136   CB GLU D 378       5.186 -12.055  -8.997  0.00  0.00           C 0
+ATOM   3503  ND1 HIS D 425       7.425  -9.704 -13.516  0.00  0.00           N 0
+ATOM   3135    O GLU D 378       7.588 -12.529 -10.131  0.00  0.00           O 0
+ATOM   3527   CB SER D 428       5.750  -5.452 -13.080  0.00  0.00           C 0
+ATOM   3576   NZ LYS D 434       3.993  -1.378  -7.843  0.00  4.37           N 0
+ATOM   3532    O SER D 429       5.678  -0.701 -10.922  0.52  2.14           O 0
+ATOM   3524   CA SER D 428       4.822  -4.407 -13.702  0.00  0.00           C 0
+ATOM   3529    N SER D 429       4.771  -2.015 -13.308  0.55  1.09           N 0
+ATOM   3125   CA LEU D 377       6.524  -8.518  -6.613  0.00  0.00           C 0
+ATOM   3127    O LEU D 377       7.077  -9.365  -8.814  0.45  1.07           O 0
+ATOM   3122    O ALA D 376       3.844  -8.661  -6.144  0.54  5.36           O 0
+ATOM   3131  CD2 LEU D 377       7.042  -5.678  -5.581  0.00  0.00           C 0
+ATOM   3528   OG SER D 428       5.339  -6.765 -13.417  0.00  0.00           O 0
+ATOM   3549   CG LEU D 431       8.715  -5.308 -10.549  0.00  0.00           C 0
+ATOM   3574   CD LYS D 434       6.371  -1.639  -7.102  0.00  0.00           C 0
+TER
+END

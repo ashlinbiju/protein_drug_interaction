@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    16:
+HEADER 0  - Pocket Score                      : -0.0606
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.8897
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5454
+HEADER 5  - Mean B-factor of pocket residues  : 0.5250
+HEADER 6  - Hydrophobicity Score              : 29.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 253.8958
+HEADER 10 - Pocket volume (convex hull)       : 14.4741
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.4444
+ATOM   1400   OH TYR A 891      19.950  -6.886  28.397  0.00  0.00           O 0
+ATOM   1237   CB ALA A 859      13.209  -6.813  25.923  0.00  0.00           C 0
+ATOM   1058  NH2 ARG A 836      15.205  -3.651  29.226  0.54  6.56           N 0
+ATOM   1398  CE2 TYR A 891      18.986  -4.838  29.137  0.00  0.00           C 0
+ATOM   1399   CZ TYR A 891      19.582  -5.582  28.141  0.00  0.00           C 0
+ATOM   1051    O ARG A 836      18.150  -6.119  23.176  0.50  2.14           O 0
+ATOM   1052   CB ARG A 836      16.051  -4.339  24.285  0.00  0.00           C 0
+ATOM   1397  CE1 TYR A 891      19.811  -5.025  26.897  0.00  0.00           C 0
+ATOM   1054   CD ARG A 836      15.066  -3.520  26.422  0.00  0.00           C 0
+ATOM   1232  NH2 ARG A 858      14.759 -13.368  24.013  0.66  9.84           N 0
+ATOM   1264   CA VAL A 876      20.450 -13.276  26.687  0.00  0.00           C 0
+ATOM   1269  CG2 VAL A 876      20.959 -11.025  27.673  0.00  0.00           C 0
+ATOM   1267   CB VAL A 876      20.859 -12.509  27.965  0.00  0.00           C 0
+ATOM   1231  NH1 ARG A 858      14.908 -11.133  23.519  0.43  8.75           N 0
+ATOM   1230   CZ ARG A 858      14.284 -12.296  23.392  0.00  0.00           C 0
+ATOM   1258    O LEU A 862      10.969 -10.926  29.043  0.00  0.00           O 0
+ATOM   1276   CD PRO A 877      20.140 -11.504  24.422  0.00  0.00           C 0
+ATOM   1236    O ALA A 859      10.934  -7.849  28.096  0.46  4.29           O 0
+ATOM   1234   CA ALA A 859      12.006  -7.749  25.951  0.00  0.00           C 0
+TER
+END

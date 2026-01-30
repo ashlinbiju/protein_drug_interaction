@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    58:
+HEADER 0  - Pocket Score                      : -0.0908
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.8391
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5424
+HEADER 5  - Mean B-factor of pocket residues  : 0.4913
+HEADER 6  - Hydrophobicity Score              : 2.1429
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.7143
+HEADER 9  - Pocket volume (Monte Carlo)       : 183.5080
+HEADER 10 - Pocket volume (convex hull)       : 4.5525
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   6009   CD PRO X 246      12.019  80.029  29.780  0.00  0.00           C 0
+ATOM   5998   CA SER X 245      13.611  82.468  29.753  0.00  0.00           C 0
+ATOM   6002   OG SER X 245      15.535  81.653  30.965  0.00  0.00           O 0
+ATOM   5933    O ILE X 236      13.561  76.482  27.602  0.40  9.64           O 0
+ATOM   5954   CA GLY X 239      18.075  77.318  25.291  0.00  0.00           C 0
+ATOM   5956    O GLY X 239      18.163  79.450  24.235  0.00  0.00           O 0
+ATOM   5960    O LYS X 240      16.036  80.337  23.106  0.65  2.14           O 0
+ATOM   5991    O LYS X 244      12.501  82.518  27.200  0.42  2.14           O 0
+ATOM   5972  CG2 THR X 241      13.194  79.554  23.367  0.00  0.00           C 0
+ATOM   6001   CB SER X 245      14.995  82.783  30.309  0.00  0.00           C 0
+ATOM   5955    C GLY X 239      17.858  78.264  24.122  0.00  0.00           C 0
+ATOM   5988    N LYS X 244      12.130  85.010  25.869  0.00  0.00           N 0
+ATOM   5997    N SER X 245      13.072  83.631  29.073  0.00  0.00           N 0
+ATOM   5989   CA LYS X 244      11.993  84.871  27.315  0.00  0.00           C 0
+ATOM   5990    C LYS X 244      12.547  83.560  27.858  0.00  0.00           C 0
+ATOM   5969    O THR X 241      14.606  82.160  23.065  0.00  0.00           O 0
+TER
+END

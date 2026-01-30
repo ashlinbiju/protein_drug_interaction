@@ -1,0 +1,34 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    56:
+HEADER 0  - Pocket Score                      : -0.0890
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.6486
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4208
+HEADER 5  - Mean B-factor of pocket residues  : 0.4133
+HEADER 6  - Hydrophobicity Score              : 2.1429
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.7143
+HEADER 9  - Pocket volume (Monte Carlo)       : 88.5554
+HEADER 10 - Pocket volume (convex hull)       : 0.9643
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1333
+ATOM   2063   OG SER D 245       2.824 -34.013  -0.679  0.55  8.57           O 0
+ATOM   2059   CA SER D 245       5.067 -33.767   0.215  0.00  0.00           C 0
+ATOM   2030    O THR D 241       5.500 -33.828  -6.185  0.27  4.29           O 0
+ATOM   2021    O LYS D 240       4.902 -31.010  -6.697  0.32  1.07           O 0
+ATOM   2017    O GLY D 239       2.220 -31.394  -6.440  0.42  2.14           O 0
+ATOM   1994    O ILE D 236       4.204 -27.981  -2.423  0.32  9.64           O 0
+ATOM   2015   CA GLY D 239       1.235 -29.371  -5.621  0.00  0.00           C 0
+ATOM   1997  CG2 ILE D 236       7.093 -28.840  -1.357  0.00  0.00           C 0
+ATOM   2033  CG2 THR D 241       7.393 -31.960  -6.420  0.00  0.00           C 0
+ATOM   1992   CA ILE D 236       6.314 -27.896  -3.557  0.00  0.00           C 0
+ATOM   2070   CD PRO D 246       5.570 -30.963   1.186  0.00  0.00           C 0
+ATOM   2052    O LYS D 244       7.288 -34.290  -1.332  0.64  4.29           O 0
+TER
+END

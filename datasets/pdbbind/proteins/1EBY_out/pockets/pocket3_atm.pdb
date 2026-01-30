@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     3:
+HEADER 0  - Pocket Score                      : -0.0084
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9198
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6314
+HEADER 5  - Mean B-factor of pocket residues  : 0.0843
+HEADER 6  - Hydrophobicity Score              : 18.3333
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 199.9359
+HEADER 10 - Pocket volume (convex hull)       : 1.2687
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0667
+ATOM     43    O TRP A   6      29.458  22.440   2.423  0.00  0.00           O 0
+ATOM   1459  CG2 THR B 191      28.017  24.982  -2.456  0.00  0.00           C 0
+ATOM     41   CA TRP A   6      30.130  24.327   1.099  0.00  0.00           C 0
+ATOM     50  CE3 TRP A   6      31.776  23.476  -2.086  0.00  0.00           C 0
+ATOM   1458  OG1 THR B 191      27.936  23.378  -4.263  0.38  3.21           O 0
+ATOM   1430   CA ASN B 188      24.797  20.636  -3.360  0.00  0.00           C 0
+ATOM   1421    O ARG B 187      25.193  23.260  -2.795  0.00  0.00           O 0
+ATOM    980    O ASP B 129      22.614  19.718   0.120  0.62  5.36           O 0
+ATOM   1429    N ASN B 188      23.988  21.407  -2.420  0.00  0.00           N 0
+ATOM   1427  NH1 ARG B 187      26.378  22.752   2.571  0.59  1.09           N 0
+ATOM   1420    C ARG B 187      24.281  22.686  -2.200  0.00  0.00           C 0
+ATOM     35    O LEU A   5      27.442  24.801   0.802  0.53  1.07           O 0
+ATOM   1433   CB ASN B 188      24.346  19.167  -3.395  0.00  0.00           C 0
+TER
+END

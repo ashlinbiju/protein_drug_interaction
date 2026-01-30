@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : -0.0667
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    26
+HEADER 3  - Mean alpha-sphere radius          : 3.7003
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5538
+HEADER 5  - Mean B-factor of pocket residues  : 0.2448
+HEADER 6  - Hydrophobicity Score              : 14.6667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 211.7502
+HEADER 10 - Pocket volume (convex hull)       : 3.2648
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.2692
+ATOM    552   SG CYS A 381      24.154  50.637 123.375  0.00  0.00           S 0
+ATOM   1865  CE1 HIS A 547      21.357  47.495 125.884  0.00  0.00           C 0
+ATOM   1855    O ALA A 546      23.876  43.705 121.994  0.00  0.00           O 0
+ATOM   1863  ND1 HIS A 547      21.835  46.320 126.263  0.76  6.56           N 0
+ATOM    514  ND1AHIS A 377      25.579  50.251 118.900  0.77  6.56           N 0
+ATOM    542   CB GLU A 380      20.396  48.061 119.531  0.00  0.00           C 0
+ATOM    545  OE1 GLU A 380      22.196  47.288 117.699  0.46  2.14           O 0
+ATOM   1858   CA HIS A 547      22.761  43.757 124.518  0.00  0.00           C 0
+ATOM   1860    O HIS A 547      24.712  42.691 125.315  0.00  0.00           O 0
+ATOM   1866  NE2 HIS A 547      20.548  47.304 124.862  0.00  0.00           N 0
+ATOM    518  CE1AHIS A 377      26.363  50.551 119.929  0.00  0.00           C 0
+ATOM   1181  CG2 THR A 460      30.036  50.433 122.802  0.00  0.00           C 0
+ATOM   1856   CB ALA A 546      21.107  44.838 120.583  0.00  0.00           C 0
+ATOM   1854    C ALA A 546      22.664  43.626 122.080  0.00  0.00           C 0
+ATOM   1864  CD2 HIS A 547      20.494  45.969 124.564  0.00  0.00           C 0
+ATOM    547    N CYS A 381      20.809  50.288 121.736  0.63  1.09           N 0
+ATOM    540    C GLU A 380      19.959  49.277 121.641  0.00  0.00           C 0
+ATOM    541    O GLU A 380      19.632  48.655 122.633  0.00  0.00           O 0
+TER
+END

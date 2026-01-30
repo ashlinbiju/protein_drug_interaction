@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : 0.0347
+HEADER 1  - Drug Score                        : 0.0041
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.9363
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6752
+HEADER 5  - Mean B-factor of pocket residues  : 0.2017
+HEADER 6  - Hydrophobicity Score              : 20.7500
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.6250
+HEADER 9  - Pocket volume (Monte Carlo)       : 337.9220
+HEADER 10 - Pocket volume (convex hull)       : 21.1607
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 4.8571
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.3889
+ATOM   1828    N MET A 444      30.005  65.438  80.078  0.00  0.00           N 0
+ATOM   1831    O MET A 444      28.263  64.361  82.037  0.00  0.00           O 0
+ATOM   1825   CA GLY A 443      32.339  65.217  79.330  0.00  0.00           C 0
+ATOM   1826    C GLY A 443      31.189  66.023  79.915  0.00  0.00           C 0
+ATOM   1824    N GLY A 443      31.952  63.972  78.690  0.55  4.37           N 0
+ATOM   1789  CG2 ILE A 439      28.956  57.990  80.503  0.00  0.00           C 0
+ATOM   1818   CA PRO A 442      31.032  62.608  76.897  0.00  0.00           C 0
+ATOM   1808    O TYR A 441      28.730  63.181  78.380  0.27  1.07           O 0
+ATOM   1821   CB PRO A 442      31.811  62.369  75.620  0.00  0.00           C 0
+ATOM   1775   NEAARG A 438      34.267  59.010  74.948  0.74  4.37           N 0
+ATOM   1781  NH2AARG A 438      35.421  60.999  74.768  0.40  6.56           N 0
+ATOM   1787   CB ILE A 439      30.064  57.145  79.890  0.00  0.00           C 0
+ATOM   1790  CD1 ILE A 439      31.094  56.474  82.130  0.00  0.00           C 0
+ATOM   1786    O ILE A 439      29.680  58.489  77.120  0.00  0.00           O 0
+ATOM   1771   CGAARG A 438      32.923  57.060  75.573  0.00  0.00           C 0
+ATOM   1788  CG1 ILE A 439      30.481  55.995  80.801  0.00  0.00           C 0
+ATOM   1783    N ILE A 439      30.761  56.009  77.855  0.72  4.37           N 0
+ATOM   1495   NZ LYS A 405      27.579  61.689  81.013  0.32  4.37           N 0
+ATOM   1830    C MET A 444      28.335  65.583  81.890  0.00  0.00           C 0
+ATOM   1842  CG2 THR A 445      28.918  67.288  85.508  0.00  0.00           C 0
+ATOM   1827    O GLY A 443      31.357  67.197  80.251  0.56  4.29           O 0
+TER
+END

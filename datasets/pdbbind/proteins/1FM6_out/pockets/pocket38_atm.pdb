@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    38:
+HEADER 0  - Pocket Score                      : -0.0417
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.9286
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7463
+HEADER 5  - Mean B-factor of pocket residues  : 0.5662
+HEADER 6  - Hydrophobicity Score              : -0.8333
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 179.5212
+HEADER 10 - Pocket volume (convex hull)       : 1.4729
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0625
+ATOM   6172    C LEU X 270      -7.022  83.858  54.656  0.00  0.00           C 0
+ATOM   6171   CA LEU X 270      -6.151  85.088  54.871  0.00  0.00           C 0
+ATOM   6196    N GLN X 273      -4.563  78.967  54.855  0.00  0.00           N 0
+ATOM   6166    O PRO X 269      -4.443  83.575  53.145  0.00  0.00           O 0
+ATOM   6178    N GLN X 271      -7.798  83.552  55.693  0.69  1.09           N 0
+ATOM   6180    C GLN X 271      -8.237  81.046  55.290  0.00  0.00           C 0
+ATOM   6190    O GLU X 272      -6.403  78.599  56.120  0.42  3.21           O 0
+ATOM   6179   CA GLN X 271      -8.719  82.417  55.760  0.00  0.00           C 0
+ATOM   6181    O GLN X 271      -8.819  80.031  55.673  0.00  0.00           O 0
+ATOM   6189    C GLU X 272      -5.865  79.039  55.102  0.00  0.00           C 0
+ATOM   6197   CA GLN X 273      -3.556  78.395  55.741  0.00  0.00           C 0
+ATOM   6210   OG SER X 274      -0.194  81.091  53.720  0.76  8.57           O 0
+ATOM   6176  CD1 LEU X 270      -6.055  86.605  57.611  0.00  0.00           C 0
+ATOM   6187    N GLU X 272      -7.184  80.998  54.480  0.00  0.00           N 0
+ATOM   6205    N SER X 274      -2.189  79.031  53.869  0.00  0.00           N 0
+TER
+END

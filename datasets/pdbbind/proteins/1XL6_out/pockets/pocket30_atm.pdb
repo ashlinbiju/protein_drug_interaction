@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    30:
+HEADER 0  - Pocket Score                      : -0.1287
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 4.1206
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6541
+HEADER 5  - Mean B-factor of pocket residues  : 0.1534
+HEADER 6  - Hydrophobicity Score              : 24.2000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.3000
+HEADER 9  - Pocket volume (Monte Carlo)       : 335.3727
+HEADER 10 - Pocket volume (convex hull)       : 15.8737
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2000
+ATOM   1160  NH1 ARG A 162      72.451 -75.845 220.288  0.19  6.56           N 0
+ATOM   2049    O PHE A 271      73.703 -78.558 224.331  0.00  0.00           O 0
+ATOM   2065   CA ASP A 273      77.025 -75.994 221.606  0.00  0.00           C 0
+ATOM   2070  OD1 ASP A 273      77.724 -73.207 222.228  0.46  9.64           O 0
+ATOM   2068   CB ASP A 273      78.298 -75.514 222.301  0.00  0.00           C 0
+ATOM   2060    O VAL A 272      74.872 -77.490 220.787  0.00  0.00           O 0
+ATOM   1141   SD MET A 160      67.817 -74.871 227.772  0.00  0.00           S 0
+ATOM   2046    N PHE A 271      71.308 -79.181 224.706  0.61  2.19           N 0
+ATOM   2042  ND1 HIS A 270      72.018 -79.584 230.020  0.00  0.00           N 0
+ATOM   1582  CG2 THR A 213      68.253 -72.861 223.938  0.00  0.00           C 0
+ATOM   2050   CB PHE A 271      71.044 -77.864 222.629  0.00  0.00           C 0
+ATOM   2052  CD1 PHE A 271      68.707 -77.209 223.278  0.00  0.00           C 0
+ATOM   1581  OG1 THR A 213      69.906 -72.327 222.330  0.00  0.00           O 0
+ATOM   2040   CB HIS A 270      72.585 -80.337 227.677  0.00  0.00           C 0
+ATOM   2064    N ASP A 273      76.666 -77.309 222.115  0.52  2.19           N 0
+ATOM   2037   CA HIS A 270      71.276 -80.326 226.870  0.00  0.00           C 0
+ATOM   1071   OG SER A 151      68.917 -78.390 230.572  0.18  1.07           O 0
+ATOM   1086  CD1 PHE A 153      70.903 -71.415 231.577  0.00  0.00           C 0
+ATOM   1142   CE MET A 160      67.957 -75.072 229.581  0.00  0.00           C 0
+ATOM   1075    O ASP A 152      70.375 -76.038 233.107  0.00  0.00           O 0
+TER
+END

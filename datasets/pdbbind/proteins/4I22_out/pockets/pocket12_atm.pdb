@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    12:
+HEADER 0  - Pocket Score                      : -0.0094
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.1128
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6183
+HEADER 5  - Mean B-factor of pocket residues  : 0.6309
+HEADER 6  - Hydrophobicity Score              : 30.7143
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.1429
+HEADER 9  - Pocket volume (Monte Carlo)       : 280.5923
+HEADER 10 - Pocket volume (convex hull)       : 4.4946
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3125
+ATOM     84    N THR A 710     -10.059 -19.654  17.820  0.00  0.00           N 0
+ATOM     88   CB THR A 710     -12.345 -20.371  17.239  0.00  0.00           C 0
+ATOM     74   NZ LYS A 708     -14.415 -17.201  21.531  0.00  0.00           N 0
+ATOM     90  CG2 THR A 710     -12.843 -18.935  17.282  0.00  0.00           C 0
+ATOM     71   CG LYS A 708     -12.526 -15.283  20.001  0.00  0.00           C 0
+ATOM     75    N GLU A 709      -8.905 -17.922  19.460  0.00  0.00           N 0
+ATOM     70   CB LYS A 708     -11.641 -16.151  19.118  0.00  0.00           C 0
+ATOM    618  CG2 THR A 783      -6.285 -18.593  24.223  0.00  0.00           C 0
+ATOM    607    O LEU A 782      -6.543 -15.486  25.864  0.25  7.50           O 0
+ATOM    603   SG CYS A 781      -6.029 -16.446  21.020  0.00  0.00           S 0
+ATOM     61    O LEU A 707      -8.343 -13.949  20.155  0.55  8.57           O 0
+ATOM     67   CA LYS A 708     -10.143 -15.854  19.245  0.00  0.00           C 0
+ATOM     79   CB GLU A 709      -7.755 -19.955  20.176  0.00  0.00           C 0
+TER
+END

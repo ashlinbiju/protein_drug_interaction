@@ -1,0 +1,60 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    16:
+HEADER 0  - Pocket Score                      : -0.0085
+HEADER 1  - Drug Score                        : 0.0054
+HEADER 2  - Number of alpha spheres           :    49
+HEADER 3  - Mean alpha-sphere radius          : 4.1273
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5888
+HEADER 5  - Mean B-factor of pocket residues  : 0.3323
+HEADER 6  - Hydrophobicity Score              : 33.0000
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 4.5333
+HEADER 9  - Pocket volume (Monte Carlo)       : 658.3398
+HEADER 10 - Pocket volume (convex hull)       : 114.7319
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 28.0000
+HEADER 13 - Number of apolar alpha sphere     :    29
+HEADER 14 - Proportion of apolar alpha sphere : 0.5918
+ATOM   1209   CB GLU A 169     -33.435   0.729 -21.711  0.00  0.00           C 0
+ATOM   1212  OE1 GLU A 169     -31.064  -0.788 -21.462  0.59  6.43           O 0
+ATOM   1079   NZ LYS A 150     -37.250  -4.688 -20.519  0.00  0.00           N 0
+ATOM   1208    O GLU A 169     -36.116  -0.060 -22.787  0.09  8.57           O 0
+ATOM   1903    O ALA A 265     -24.740  -2.789 -19.080  0.57  1.07           O 0
+ATOM   1916   CB LEU A 267     -25.720  -0.748 -14.139  0.00  0.00           C 0
+ATOM   1894   CB HIS A 264     -27.442  -5.614 -20.413  0.00  0.00           C 0
+ATOM   1912    N LEU A 267     -24.051  -1.662 -15.688  0.53  4.37           N 0
+ATOM   1893    O HIS A 264     -24.339  -6.122 -19.747  0.47  3.21           O 0
+ATOM   1906   CA PRO A 266     -22.704  -3.112 -17.084  0.00  0.00           C 0
+ATOM   1896  ND1 HIS A 264     -27.089  -3.125 -20.624  0.72  1.09           N 0
+ATOM   1899  NE2 HIS A 264     -28.769  -2.477 -21.784  0.00  0.00           N 0
+ATOM   1898  CE1 HIS A 264     -27.668  -2.074 -21.176  0.00  0.00           C 0
+ATOM   1897  CD2 HIS A 264     -28.893  -3.836 -21.624  0.00  0.00           C 0
+ATOM   1895   CG HIS A 264     -27.833  -4.252 -20.892  0.00  0.00           C 0
+ATOM   1947   CG MET A 270     -25.687   0.829 -18.814  0.00  0.00           C 0
+ATOM   1918  CD1 LEU A 267     -27.342   1.161 -14.569  0.00  0.00           C 0
+ATOM   1211   CD GLU A 169     -30.924   0.329 -22.012  0.00  0.00           C 0
+ATOM   1949   CE MET A 270     -26.814   2.202 -20.980  0.00  0.00           C 0
+ATOM   1220  OD1 ASP A 170     -37.311  -1.225 -19.435  0.41  1.07           O 0
+ATOM   1101   NZ LYS A 153     -36.724  -2.737 -16.901  0.00  0.00           N 0
+ATOM   1210   CG GLU A 169     -32.056   1.350 -21.938  0.00  0.00           C 0
+ATOM   1982  CD1 ILE A 274     -27.424   6.289 -18.389  0.00  0.00           C 0
+ATOM   1192  CD1 LEU A 167     -34.984   2.413 -14.849  0.00  0.00           C 0
+ATOM   1913   CA LEU A 267     -24.717  -0.433 -15.256  0.00  0.00           C 0
+ATOM   1190   CB LEU A 167     -36.071   2.073 -17.123  0.00  0.00           C 0
+ATOM   1194    N PHE A 168     -35.404   4.484 -19.029  0.62  1.09           N 0
+ATOM   1191   CG LEU A 167     -35.589   1.405 -15.820  0.00  0.00           C 0
+ATOM   1919  CD2 LEU A 267     -27.554  -0.255 -12.513  0.00  0.00           C 0
+ATOM   1958  CE1 TYR A 271     -27.371   4.661 -13.331  0.00  0.00           C 0
+ATOM    453   CA SER A  67     -32.442   6.054 -13.616  0.00  0.00           C 0
+ATOM   1946   CB MET A 270     -25.412   2.134 -18.056  0.00  0.00           C 0
+ATOM   1205    N GLU A 169     -34.598   2.825 -21.197  0.00  0.00           N 0
+ATOM   1198   CB PHE A 168     -33.817   5.616 -20.531  0.00  0.00           C 0
+ATOM    447    O ILE A  66     -34.632   5.770 -15.320  0.53  2.14           O 0
+ATOM    455    O SER A  67     -32.413   4.130 -12.183  0.55  1.07           O 0
+ATOM   1961   OH TYR A 271     -28.440   3.377 -11.623  0.38  3.21           O 0
+ATOM    456   CB SER A  67     -31.051   6.639 -13.333  0.00  0.00           C 0
+TER
+END

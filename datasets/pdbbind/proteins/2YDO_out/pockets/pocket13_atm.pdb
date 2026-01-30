@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : -0.0017
+HEADER 1  - Drug Score                        : 0.0023
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 4.1283
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5673
+HEADER 5  - Mean B-factor of pocket residues  : 0.2528
+HEADER 6  - Hydrophobicity Score              : 48.4286
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.1429
+HEADER 9  - Pocket volume (Monte Carlo)       : 205.7439
+HEADER 10 - Pocket volume (convex hull)       : 4.0166
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 16.0000
+HEADER 13 - Number of apolar alpha sphere     :    17
+HEADER 14 - Proportion of apolar alpha sphere : 0.7391
+ATOM   1441   OH TYR A 197      -6.825  19.565 -36.724  0.00  0.00           O 0
+ATOM   1647    N LYS A 233      -7.639  24.910 -33.967  0.00  0.00           N 0
+ATOM   1652   CG LYS A 233      -5.745  23.729 -30.948  0.00  0.00           C 0
+ATOM   1651   CB LYS A 233      -6.339  24.803 -31.845  0.00  0.00           C 0
+ATOM   1477  CE1 PHE A 201      -3.755  20.751 -39.145  0.00  0.00           C 0
+ATOM   1648   CA LYS A 233      -7.518  24.268 -32.657  0.00  0.00           C 0
+ATOM   1674   CB ALA A 236      -8.871  20.456 -33.131  0.00  0.00           C 0
+ATOM   1623    O VAL A 229      -5.494  27.006 -34.872  0.39  2.14           O 0
+ATOM   1625  CG1 VAL A 229      -2.385  27.600 -35.442  0.00  0.00           C 0
+ATOM   1646   CB ALA A 232      -7.259  24.838 -37.059  0.00  0.00           C 0
+ATOM   1644    C ALA A 232      -8.440  24.400 -34.902  0.00  0.00           C 0
+ATOM   1621   CA VAL A 229      -4.500  28.170 -36.734  0.00  0.00           C 0
+ATOM   1497   CB ALA A 204      -3.853  26.592 -41.401  0.00  0.00           C 0
+ATOM   1626  CG2 VAL A 229      -2.227  28.329 -37.819  0.00  0.00           C 0
+ATOM   1475  CD1 PHE A 201      -5.010  21.278 -39.422  0.00  0.00           C 0
+TER
+END

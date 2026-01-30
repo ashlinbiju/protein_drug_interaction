@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     9:
+HEADER 0  - Pocket Score                      : 0.0490
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.8238
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6046
+HEADER 5  - Mean B-factor of pocket residues  : 0.2559
+HEADER 6  - Hydrophobicity Score              : -10.8571
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 236.5260
+HEADER 10 - Pocket volume (convex hull)       : 8.1917
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1176
+ATOM   1149    O SER H 115       5.809  14.274   9.903  0.88  2.14           O 0
+ATOM   1146    N SER H 115       7.726  14.685   8.136  0.00  0.00           N 0
+ATOM     86   NZ LYS L   9       6.009  18.766  13.427  0.00  0.00           N 0
+ATOM   1139   CB PHE H 114      10.368  15.929   9.339  0.00  0.00           C 0
+ATOM   1188  CE1 HIS H 119       8.756  16.864  14.395  0.00  0.00           C 0
+ATOM   1142  CD2 PHE H 114      12.201  16.578  10.923  0.00  0.00           C 0
+ATOM     13  OD2 ASP L   1A      8.676  19.787  15.616  0.45  4.29           O 0
+ATOM     10   CB ASP L   1A     10.858  19.931  16.476  0.00  0.00           C 0
+ATOM   1186  ND1 HIS H 119       8.429  15.859  13.598  0.74  1.09           N 0
+ATOM   1137    C PHE H 114       8.745  15.321   7.549  0.00  0.00           C 0
+ATOM   1138    O PHE H 114       8.592  16.066   6.600  0.69  6.43           O 0
+ATOM   1148    C SER H 115       5.387  14.441   8.764  0.00  0.00           C 0
+ATOM   1147   CA SER H 115       6.354  14.831   7.647  0.00  0.00           C 0
+ATOM   1159  OD2 ASP H 116       1.649  16.096   9.110  0.00  0.00           O 0
+ATOM     47   CB PRO L   5       3.090  15.592  12.602  0.00  0.00           C 0
+ATOM     48   CG PRO L   5       4.511  15.365  12.757  0.00  0.00           C 0
+ATOM   1152    N ASP H 116       4.106  14.291   8.445  0.61  1.09           N 0
+TER
+END

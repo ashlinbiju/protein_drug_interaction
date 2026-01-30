@@ -1,0 +1,64 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     1:
+HEADER 0  - Pocket Score                      : 0.1139
+HEADER 1  - Drug Score                        : 0.0503
+HEADER 2  - Number of alpha spheres           :    73
+HEADER 3  - Mean alpha-sphere radius          : 4.0502
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4326
+HEADER 5  - Mean B-factor of pocket residues  : 0.1177
+HEADER 6  - Hydrophobicity Score              : 36.8750
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 701.3538
+HEADER 10 - Pocket volume (convex hull)       : 124.8758
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 34.3684
+HEADER 13 - Number of apolar alpha sphere     :    38
+HEADER 14 - Proportion of apolar alpha sphere : 0.5205
+ATOM     20    O ILE A   3      21.402   3.618  -0.487  0.00  0.00           O 0
+ATOM    734    O THR A  96      22.189   9.762   3.493  0.49  4.29           O 0
+ATOM    746    N ASN A  98      18.169  10.118   2.290  0.69  4.37           N 0
+ATOM    745  CD2 LEU A  97      19.294   6.912   5.482  0.00  0.00           C 0
+ATOM    729   SGACYS A  95      25.653   7.962   5.071  0.00  0.00           S 0
+ATOM     21   CB ILE A   3      24.403   2.895  -0.369  0.00  0.00           C 0
+ATOM      7   CD PRO A   1      29.761   7.219  -1.723  0.00  0.00           C 0
+ATOM    195  CD1 LEU A  24      27.592   3.100   4.264  0.00  0.00           C 0
+ATOM      6   CG PRO A   1      29.289   5.795  -1.842  0.00  0.00           C 0
+ATOM    529   CB CYS A  67      33.277   3.977   0.910  0.00  0.00           C 0
+ATOM    530   SG CYS A  67      32.286   2.480   0.762  0.00  0.00           S 0
+ATOM    523  CG2 ILE A  66      32.756   3.863   5.333  0.00  0.00           C 0
+ATOM    749    O ASN A  98      16.445   8.873   0.388  0.59  5.36           O 0
+ATOM     38  CD1 LEU A   5      18.010   2.420   3.354  0.00  0.00           C 0
+ATOM      4    O PRO A   1      26.440   7.751  -1.994  0.00  0.00           O 0
+ATOM    718  CD1 ILE A  93      30.993   7.216   5.527  0.00  0.00           C 0
+ATOM    714    O ILE A  93      31.024  11.425   3.811  0.55  7.50           O 0
+ATOM    544  NE2 HIS A  69      33.454   9.317  -0.094  0.00  0.00           N 0
+ATOM     23  CG2 ILE A   3      24.106   1.518   0.176  0.00  0.00           C 0
+ATOM     78   CB PRO A   9      24.101  -0.242   3.753  0.00  0.00           C 0
+ATOM    739   CA LEU A  97      19.470   9.789   4.341  0.00  0.00           C 0
+ATOM    753  ND2 ASN A  98      20.585  11.575   0.670  0.16  6.56           N 0
+ATOM    750   CB ASN A  98      18.322  11.288   0.118  0.00  0.00           C 0
+ATOM     15  OE1 GLN A   2      20.596   8.437  -4.508  0.68  4.29           O 0
+ATOM    542  CD2 HIS A  69      34.065   8.458   0.786  0.00  0.00           C 0
+ATOM     39  CD2 LEU A   5      20.124   1.119   3.117  0.00  0.00           C 0
+ATOM     79   CG PRO A   9      23.238  -0.504   4.943  0.00  0.00           C 0
+ATOM    192    O LEU A  24      24.089   1.244   7.768  0.43  3.21           O 0
+ATOM    193   CB LEU A  24      26.483   2.272   6.374  0.00  0.00           C 0
+ATOM    211  CG2 THR A  26      21.808   6.001   8.594  0.00  0.00           C 0
+ATOM     24  CD1 ILE A   3      26.879   2.868   0.360  0.00  0.00           C 0
+ATOM     22  CG1 ILE A   3      25.874   3.046  -0.741  0.00  0.00           C 0
+ATOM     17    N ILE A   3      23.696   4.647  -1.968  0.58  2.19           N 0
+ATOM    722    O GLY A  94      27.259  12.885   3.661  0.00  0.00           O 0
+ATOM      1    N PRO A   1      28.993   7.932  -2.761  0.29  7.66           N 0
+ATOM      9   CA GLN A   2      24.402   6.425  -3.453  0.00  0.00           C 0
+ATOM     13   CG GLN A   2      21.978   6.503  -4.211  0.00  0.00           C 0
+ATOM    724   CA CYS A  95      26.409  10.685   5.074  0.00  0.00           C 0
+ATOM    543  CE1 HIS A  69      33.421  10.527   0.444  0.00  0.00           C 0
+ATOM     12   CB GLN A   2      23.419   6.813  -4.534  0.00  0.00           C 0
+ATOM    727   CBACYS A  95      26.613   9.320   5.753  0.00  0.00           C 0
+ATOM    716  CG1 ILE A  93      30.945   8.707   5.849  0.00  0.00           C 0
+TER
+END

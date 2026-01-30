@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : -0.0141
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.8544
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6088
+HEADER 5  - Mean B-factor of pocket residues  : 0.1455
+HEADER 6  - Hydrophobicity Score              : -7.2222
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 4.1111
+HEADER 9  - Pocket volume (Monte Carlo)       : 332.1835
+HEADER 10 - Pocket volume (convex hull)       : 26.8848
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.2857
+ATOM   2356  OD1 ASP A1008      10.414   7.898   2.806  0.00  0.00           O 0
+ATOM   2357  OD2 ASP A1008      12.210   7.609   4.040  0.00  0.00           O 0
+ATOM    527  OD1 ASN A 771       9.597   4.734   9.789  0.00  0.00           O 0
+ATOM    535   CD PRO A 772       7.987   3.439   7.127  0.00  0.00           C 0
+ATOM   1000  OD2 ASP A 830      12.501  10.363  14.252  0.00  0.00           O 0
+ATOM    968   CB TYR A 827      11.029   5.089  13.073  0.00  0.00           C 0
+ATOM    963  ND2 ASN A 826      15.373   9.107  12.444  0.30  7.66           N 0
+ATOM    970  CD1 TYR A 827       8.693   6.040  13.153  0.00  0.00           C 0
+ATOM    534   CG PRO A 772       7.976   3.280   5.636  0.00  0.00           C 0
+ATOM    940   CG LYS A 823      16.007   5.278   7.173  0.00  0.00           C 0
+ATOM   1999  CD1 ILE A 965      17.909   7.595   9.839  0.00  0.00           C 0
+ATOM    942   CE LYS A 823      15.999   6.390   4.919  0.00  0.00           C 0
+ATOM    965   CA TYR A 827      11.858   5.913  14.057  0.00  0.00           C 0
+ATOM    938    O LYS A 823      14.004   4.593  11.219  0.56  2.14           O 0
+ATOM    941   CD LYS A 823      15.364   5.317   5.790  0.00  0.00           C 0
+ATOM    542  ND1 HIS A 773      12.511   2.079   6.331  0.59  2.19           N 0
+ATOM    964    N TYR A 827      13.281   5.726  13.817  0.00  0.00           N 0
+ATOM    939   CB LYS A 823      15.181   4.443   8.144  0.00  0.00           C 0
+ATOM    936   CA LYS A 823      15.746   4.412   9.569  0.00  0.00           C 0
+TER
+END

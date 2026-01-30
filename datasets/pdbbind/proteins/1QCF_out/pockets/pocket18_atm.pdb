@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    18:
+HEADER 0  - Pocket Score                      : -0.0466
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.9576
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5678
+HEADER 5  - Mean B-factor of pocket residues  : 0.3008
+HEADER 6  - Hydrophobicity Score              : -7.4286
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 151.9373
+HEADER 10 - Pocket volume (convex hull)       : 3.6593
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2500
+ATOM   1592  CE2 PHE A 278      24.743  38.207  54.689  0.00  0.00           C 0
+ATOM   2726   NZ LYS A 423      28.479  40.474  56.151  0.43  6.56           N 0
+ATOM   2647  OD2 ASP A 413      25.213  41.069  57.861  0.55  1.07           O 0
+ATOM   1754   NZ LYS A 298      29.801  34.895  56.103  0.67  4.37           N 0
+ATOM   1590  CD2 PHE A 278      25.107  36.968  54.176  0.00  0.00           C 0
+ATOM   1767   CA SER A 301      24.334  33.373  57.434  0.00  0.00           C 0
+ATOM   2644   CB ASP A 413      23.191  39.837  57.967  0.00  0.00           C 0
+ATOM   2640    N ASP A 413      21.876  38.169  59.143  0.66  1.09           N 0
+ATOM   1765    O GLY A 300      24.178  33.602  60.193  0.70  3.21           O 0
+ATOM   1766    N SER A 301      24.910  32.445  58.412  0.00  0.00           N 0
+ATOM   1770   CB SER A 301      24.900  33.112  56.042  0.00  0.00           C 0
+ATOM   2641   CA ASP A 413      22.529  39.468  59.296  0.00  0.00           C 0
+ATOM   1764    C GLY A 300      24.791  32.647  59.723  0.00  0.00           C 0
+ATOM   1758    O PRO A 299      27.930  31.658  59.459  0.50  5.36           O 0
+TER
+END

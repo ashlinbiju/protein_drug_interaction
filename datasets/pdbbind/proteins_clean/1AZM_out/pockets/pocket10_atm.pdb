@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    10:
+HEADER 0  - Pocket Score                      : -0.0091
+HEADER 1  - Drug Score                        : 0.0045
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 4.2011
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6003
+HEADER 5  - Mean B-factor of pocket residues  : 0.3073
+HEADER 6  - Hydrophobicity Score              : 34.7143
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 160.8420
+HEADER 10 - Pocket volume (convex hull)       : 1.7561
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.4762
+ATOM   1291   CE LYS A 168      56.791   9.594 -19.473  0.00  0.00           C 0
+ATOM   1263   CA GLN A 165      54.321   3.867 -18.722  0.00  0.00           C 0
+ATOM   1256    C LEU A 164      52.287   5.063 -18.175  0.00  0.00           C 0
+ATOM   1257    O LEU A 164      52.494   5.866 -19.114  0.00  0.00           O 0
+ATOM   1267   CG GLN A 165      55.563   2.969 -16.729  0.00  0.00           C 0
+ATOM   1262    N GLN A 165      53.092   4.043 -17.927  0.00  0.00           N 0
+ATOM   1737    O GLN A 225      53.292  10.937 -14.041  0.00  0.00           O 0
+ATOM   1769   CB SER A 228      56.406  12.015 -15.148  0.00  0.00           C 0
+ATOM   1739   CG GLN A 225      54.951   8.245 -10.792  0.00  0.00           C 0
+ATOM   1742  NE2 GLN A 225      54.362   5.882 -10.993  0.00  0.00           N 0
+ATOM   1738   CB GLN A 225      53.732   9.063 -11.287  0.00  0.00           C 0
+ATOM   1258   CB LEU A 164      51.250   6.286 -16.212  0.00  0.00           C 0
+ATOM   1292   NZ LYS A 168      56.324  10.757 -18.634  0.77  3.28           N 0
+ATOM   1778  CD2 LEU A 229      52.029   9.701 -18.497  0.00  0.00           C 0
+ATOM   1735   CA GLN A 225      54.138  10.455 -11.817  0.00  0.00           C 0
+ATOM   1236    O LEU A 161      51.825   4.124 -13.684  0.43  2.14           O 0
+TER
+END

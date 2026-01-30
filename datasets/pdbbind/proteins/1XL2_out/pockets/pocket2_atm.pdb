@@ -1,0 +1,59 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     2:
+HEADER 0  - Pocket Score                      : 0.5475
+HEADER 1  - Drug Score                        : 0.2458
+HEADER 2  - Number of alpha spheres           :    59
+HEADER 3  - Mean alpha-sphere radius          : 4.1858
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4887
+HEADER 5  - Mean B-factor of pocket residues  : 0.1663
+HEADER 6  - Hydrophobicity Score              : 23.4375
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.4375
+HEADER 9  - Pocket volume (Monte Carlo)       : 611.5704
+HEADER 10 - Pocket volume (convex hull)       : 96.0250
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 22.8333
+HEADER 13 - Number of apolar alpha sphere     :    24
+HEADER 14 - Proportion of apolar alpha sphere : 0.4068
+ATOM    980    O GLY B  27      20.497  -3.358  10.856  0.00  0.00           O 0
+ATOM    623   CG PRO A  81      24.654  -8.171  17.129  0.00  0.00           C 0
+ATOM   1150   CA GLY B  49      21.408  -7.376  18.933  0.00  0.00           C 0
+ATOM   1148    O GLY B  48      19.413  -8.094  17.169  0.17  3.21           O 0
+ATOM    622   CB PRO A  81      25.105  -8.824  15.878  0.00  0.00           C 0
+ATOM    839  NH2 ARG B   8      20.505   5.885  20.828  0.00  0.00           N 0
+ATOM    376    N GLY A  48      24.477   0.795  25.892  0.60  4.37           N 0
+ATOM    379    O GLY A  48      23.195  -0.761  23.878  0.00  0.00           O 0
+ATOM    228  OD2 ASP A  29      22.916   6.828  20.807  0.00  0.00           O 0
+ATOM    377   CA GLY A  48      23.184   0.153  26.131  0.00  0.00           C 0
+ATOM     73  NH2 ARG A   8      21.422  -8.191  10.198  0.52  4.37           N 0
+ATOM    630  CG1 VAL A  82      26.503  -6.111  12.088  0.00  0.00           C 0
+ATOM     72  NH1 ARG A   8      23.585  -7.934   9.596  0.41  2.19           N 0
+ATOM    188  CD2 LEU A  23      24.218  -3.555   9.875  0.00  0.00           C 0
+ATOM    646  CG2 ILE A  84      26.621  -2.494  13.351  0.00  0.00           C 0
+ATOM   1157   CB ILE B  50      25.095  -5.213  21.353  0.00  0.00           C 0
+ATOM    647  CD1 ILE A  84      26.560  -0.636  15.797  0.00  0.00           C 0
+ATOM   1153    N ILE B  50      23.281  -6.502  20.159  0.00  0.00           N 0
+ATOM   1159  CG2 ILE B  50      24.366  -3.965  21.809  0.00  0.00           C 0
+ATOM    221    N ASP A  29      24.305   5.025  17.469  0.50  3.28           N 0
+ATOM    215    O GLY A  27      20.909   3.473  16.289  0.53  3.21           O 0
+ATOM    236  OD2 ASP A  30      27.667   4.539  21.412  0.48  7.50           O 0
+ATOM    225   CB ASP A  29      24.722   6.663  19.260  0.00  0.00           C 0
+ATOM    372   CB ILE A  47      27.417   0.781  24.713  0.00  0.00           C 0
+ATOM    229    N ASP A  30      26.987   4.933  17.916  0.00  0.00           N 0
+ATOM    232    O ASP A  30      28.109   2.682  16.708  0.00  0.00           O 0
+ATOM    233   CB ASP A  30      28.842   4.174  19.382  0.00  0.00           C 0
+ATOM    624   CD PRO A  81      25.794  -7.274  17.515  0.00  0.00           C 0
+ATOM    220   CB ALA A  28      24.737   2.378  15.317  0.00  0.00           C 0
+ATOM    250  CG2 VAL A  32      29.445  -0.205  18.890  0.00  0.00           C 0
+ATOM    249  CG1 VAL A  32      30.614  -2.405  19.097  0.00  0.00           C 0
+ATOM    248   CB VAL A  32      30.100  -1.346  18.129  0.00  0.00           C 0
+ATOM   1160  CD1 ILE B  50      27.193  -4.216  22.420  0.00  0.00           C 0
+ATOM    616  OG1 THR A  80      27.988  -5.227  16.810  0.00  0.00           O 0
+ATOM    217   CA ALA A  28      23.645   3.317  15.835  0.00  0.00           C 0
+ATOM    375  CD1 ILE A  47      28.140  -0.754  22.798  0.00  0.00           C 0
+ATOM    204  OD2 ASP A  25      23.334  -0.504  13.286  0.00  0.00           O 0
+TER
+END

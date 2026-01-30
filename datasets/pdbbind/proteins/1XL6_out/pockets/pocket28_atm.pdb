@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    28:
+HEADER 0  - Pocket Score                      : -0.1268
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 4.0762
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6547
+HEADER 5  - Mean B-factor of pocket residues  : 0.6518
+HEADER 6  - Hydrophobicity Score              : 38.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.4000
+HEADER 9  - Pocket volume (Monte Carlo)       : 297.8204
+HEADER 10 - Pocket volume (convex hull)       : 7.5759
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3158
+ATOM   2419    N LEU B  26      26.413 -35.078 208.587  0.68  5.47           N 0
+ATOM   2424   CG LEU B  26      24.867 -33.575 210.457  0.00  0.00           C 0
+ATOM   2404    O THR B  24      25.547 -38.285 211.271  0.67  6.43           O 0
+ATOM   2425  CD1 LEU B  26      24.824 -32.715 211.668  0.00  0.00           C 0
+ATOM   2423   CB LEU B  26      25.609 -32.871 209.314  0.00  0.00           C 0
+ATOM   2396    O ILE B  23      25.921 -41.970 210.644  0.00  0.00           O 0
+ATOM   2413   CG ARG B  25      28.039 -39.477 208.414  0.00  0.00           C 0
+ATOM   2399  CG2 ILE B  23      26.033 -40.572 214.070  0.00  0.00           C 0
+ATOM   2417  NH1 ARG B  25      31.848 -40.936 208.758  0.68  7.66           N 0
+ATOM   2414   CD ARG B  25      29.344 -40.018 207.877  0.00  0.00           C 0
+ATOM   2397   CB ILE B  23      26.231 -42.023 213.711  0.00  0.00           C 0
+ATOM   2415   NE ARG B  25      30.465 -39.167 208.257  0.63  2.19           N 0
+ATOM   2412   CB ARG B  25      27.714 -38.036 207.971  0.00  0.00           C 0
+ATOM   2409   CA ARG B  25      26.617 -37.474 208.872  0.00  0.00           C 0
+ATOM   2418  NH2 ARG B  25      32.602 -38.783 209.009  0.00  0.00           N 0
+ATOM   2384   OG SER B  21      28.086 -44.610 213.068  0.68  3.21           O 0
+ATOM   2416   CZ ARG B  25      31.640 -39.628 208.671  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     6:
+HEADER 0  - Pocket Score                      : -0.0256
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.0701
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6184
+HEADER 5  - Mean B-factor of pocket residues  : 0.1695
+HEADER 6  - Hydrophobicity Score              : 27.6667
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 5.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 247.5734
+HEADER 10 - Pocket volume (convex hull)       : 0.8297
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1667
+ATOM   1078    O TRP B 142      18.235   3.021  -6.574  0.52  6.43           O 0
+ATOM   1072   CZ ARG B 141      19.532  -1.336  -9.720  0.00  0.00           C 0
+ATOM   1074  NH2 ARG B 141      19.553  -1.726  -8.453  0.31  5.47           N 0
+ATOM   1073  NH1 ARG B 141      18.637  -1.856 -10.549  0.00  0.00           N 0
+ATOM   1075    N TRP B 142      17.871   4.144  -8.973  0.00  0.00           N 0
+ATOM   1068   CB ARG B 141      19.494   2.292 -10.898  0.00  0.00           C 0
+ATOM   1083  NE1 TRP B 142      13.671   3.313  -7.915  0.00  0.00           N 0
+ATOM   1081  CD1 TRP B 142      14.646   4.114  -8.463  0.00  0.00           C 0
+ATOM   1069   CG ARG B 141      19.390   1.089 -11.832  0.00  0.00           C 0
+ATOM   1063    O GLY B 140      16.691   4.549 -12.946  0.00  0.00           O 0
+ATOM   1065   CA ARG B 141      18.498   3.417 -11.190  0.00  0.00           C 0
+ATOM   1084  CE2 TRP B 142      13.752   3.390  -6.550  0.00  0.00           C 0
+ATOM   1086  CZ2 TRP B 142      12.985   2.766  -5.568  0.00  0.00           C 0
+TER
+END

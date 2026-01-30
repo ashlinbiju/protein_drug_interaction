@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    19:
+HEADER 0  - Pocket Score                      : -0.0360
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 4.0802
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6088
+HEADER 5  - Mean B-factor of pocket residues  : 0.0814
+HEADER 6  - Hydrophobicity Score              : 2.5000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 5.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 245.8300
+HEADER 10 - Pocket volume (convex hull)       : 4.3582
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   2124    O TRP A 477      14.469  63.397  70.759  0.55  2.14           O 0
+ATOM   2106  NH2 ARG A 474      19.111  66.870  67.357  0.00  0.00           N 0
+ATOM   2136   CA LYS A 478      12.279  63.043  69.291  0.00  0.00           C 0
+ATOM   1961  NH2 ARG A 458      14.436  66.092  72.069  0.47  7.66           N 0
+ATOM   1959   CZ ARG A 458      15.765  66.138  72.163  0.00  0.00           C 0
+ATOM   1938    O GLY A 456      17.833  69.827  70.361  0.58  8.57           O 0
+ATOM   1956   CG ARG A 458      18.623  65.469  70.418  0.00  0.00           C 0
+ATOM   2103   NE ARG A 474      19.323  64.640  66.845  0.72  4.37           N 0
+ATOM   2099    O ARG A 474      15.558  61.610  67.132  0.59  3.21           O 0
+ATOM   2143   NZ LYS A 478      11.509  63.768  64.199  0.00  0.00           N 0
+ATOM   2140   CG LYS A 478      11.811  62.589  66.876  0.00  0.00           C 0
+ATOM   2144    N GLU A 479      11.226  64.749  70.612  0.68  5.47           N 0
+ATOM   2100   CB ARG A 474      18.155  62.318  65.357  0.00  0.00           C 0
+ATOM   1958   NE ARG A 458      16.492  65.133  71.664  0.57  2.19           N 0
+TER
+END

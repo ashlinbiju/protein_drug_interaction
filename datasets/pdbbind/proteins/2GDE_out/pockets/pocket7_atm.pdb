@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : 0.0821
+HEADER 1  - Drug Score                        : 0.0042
+HEADER 2  - Number of alpha spheres           :    27
+HEADER 3  - Mean alpha-sphere radius          : 3.7830
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3991
+HEADER 5  - Mean B-factor of pocket residues  : 0.3088
+HEADER 6  - Hydrophobicity Score              : -6.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 262.8413
+HEADER 10 - Pocket volume (convex hull)       : 10.7337
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 11.0000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.4444
+ATOM    118  OE2 GLU L  13      -4.999  13.643  26.793  0.00  0.00           O 0
+ATOM    187  CD2 LEU L  14G     -1.856  11.981  32.189  0.00  0.00           C 0
+ATOM    158   CD ARG L  14D     -5.079  10.446  28.985  0.00  0.00           C 0
+ATOM    151  OE2 GLU L  14C     -0.703  11.606  25.082  0.54  3.21           O 0
+ATOM   1898  ND2 ASN H 205       2.413  16.675  28.155  0.00  0.00           N 0
+ATOM    186  CD1 LEU L  14G      0.500  12.039  33.164  0.00  0.00           C 0
+ATOM   1857   CE LYS H 202       2.375  13.264  25.892  0.00  0.00           C 0
+ATOM    184   CB LEU L  14G     -0.224  10.059  31.799  0.00  0.00           C 0
+ATOM   1856   CD LYS H 202       2.775  11.839  26.132  0.00  0.00           C 0
+ATOM    146    O GLU L  14C     -0.388   7.662  28.413  0.62  2.14           O 0
+ATOM   1862    O SER H 203       5.322  14.297  29.282  0.68  1.07           O 0
+ATOM   1897  OD1 ASN H 205       1.202  16.762  26.230  0.67  7.50           O 0
+ATOM   1858   NZ LYS H 202       1.293  13.296  24.891  0.63  2.19           N 0
+ATOM    153   CA ARG L  14D     -3.070   7.968  29.124  0.00  0.00           C 0
+ATOM   1866   CA PRO H 204       4.659  14.437  31.954  0.00  0.00           C 0
+ATOM   1854   CB LYS H 202       4.644  10.350  26.865  0.00  0.00           C 0
+ATOM    180    N LEU L  14G      0.791   7.865  31.495  0.00  0.00           N 0
+ATOM   1855   CG LYS H 202       4.253  11.770  26.527  0.00  0.00           C 0
+ATOM   1853    O LYS H 202       5.765  10.646  29.666  0.83  2.14           O 0
+TER
+END

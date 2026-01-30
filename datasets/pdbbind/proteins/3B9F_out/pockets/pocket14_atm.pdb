@@ -1,0 +1,48 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : 0.0760
+HEADER 1  - Drug Score                        : 0.0014
+HEADER 2  - Number of alpha spheres           :    32
+HEADER 3  - Mean alpha-sphere radius          : 3.8436
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4972
+HEADER 5  - Mean B-factor of pocket residues  : 0.1630
+HEADER 6  - Hydrophobicity Score              : 10.8571
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.1429
+HEADER 9  - Pocket volume (Monte Carlo)       : 357.4231
+HEADER 10 - Pocket volume (convex hull)       : 43.4719
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.2500
+ATOM    245    C SER L  11     -26.195  26.180 -69.533  0.00  0.00           C 0
+ATOM    265  OE2 GLU L  13     -31.058  20.900 -68.888  0.50  7.50           O 0
+ATOM    244   CA SER L  11     -26.614  27.625 -69.269  0.00  0.00           C 0
+ATOM    246    O SER L  11     -26.468  25.622 -70.597  0.00  0.00           O 0
+ATOM    334  CD2 LEU L  14G    -34.246  19.756 -62.207  0.00  0.00           C 0
+ATOM    264  OE1 GLU L  13     -30.294  19.099 -67.882  0.18  8.57           O 0
+ATOM    297  OE1 GLU L  14C    -30.135  21.634 -63.698  0.60  5.36           O 0
+ATOM    300   CA ARG L  14D    -32.579  16.190 -64.884  0.00  0.00           C 0
+ATOM    332   CG LEU L  14G    -35.415  19.915 -63.181  0.00  0.00           C 0
+ATOM   2234   CE LYS H 202     -31.580  24.196 -61.829  0.00  0.00           C 0
+ATOM   2274  OD1 ASN H 205     -32.685  26.057 -63.534  0.26  9.64           O 0
+ATOM    333  CD1 LEU L  14G    -36.422  20.920 -62.652  0.00  0.00           C 0
+ATOM    263   CD GLU L  13     -30.271  20.332 -68.102  0.00  0.00           C 0
+ATOM    305   CD ARG L  14D    -34.366  16.218 -67.475  0.00  0.00           C 0
+ATOM    308  NH1 ARG L  14D    -36.045  17.747 -69.133  0.35  8.75           N 0
+ATOM    295   CG GLU L  14C    -29.372  19.371 -63.744  0.00  0.00           C 0
+ATOM    299    N ARG L  14D    -31.355  16.521 -64.158  0.00  0.00           N 0
+ATOM    262   CG GLU L  13     -29.244  21.176 -67.374  0.00  0.00           C 0
+ATOM   2235   NZ LYS H 202     -30.474  24.095 -62.811  0.67  1.09           N 0
+ATOM   2275  ND2 ASN H 205     -31.286  27.751 -64.005  0.73  6.56           N 0
+ATOM    217   CA GLU L   8     -26.761  27.851 -64.357  0.00  0.00           C 0
+ATOM    219    O GLU L   8     -26.938  29.559 -66.040  0.00  0.00           O 0
+ATOM    248   OG SER L  11     -27.433  29.646 -70.345  0.00  0.00           O 0
+ATOM    252    O LEU L  12     -25.873  23.956 -66.410  0.70  1.07           O 0
+ATOM    249    N LEU L  12     -25.513  25.588 -68.557  0.00  0.00           N 0
+ATOM    251    C LEU L  12     -25.722  23.431 -67.506  0.00  0.00           C 0
+TER
+END

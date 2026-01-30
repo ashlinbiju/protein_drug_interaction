@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    17:
+HEADER 0  - Pocket Score                      : 0.0038
+HEADER 1  - Drug Score                        : 0.0015
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.9828
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6578
+HEADER 5  - Mean B-factor of pocket residues  : 0.0497
+HEADER 6  - Hydrophobicity Score              : 16.5000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 5.3750
+HEADER 9  - Pocket volume (Monte Carlo)       : 412.6533
+HEADER 10 - Pocket volume (convex hull)       : 30.9079
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 8.3636
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.4783
+ATOM   1977    N ARG A 461      27.429  64.151  67.872  0.71  1.09           N 0
+ATOM   1975  CG1 VAL A 460      29.288  65.983  69.497  0.00  0.00           C 0
+ATOM   1986  NH1 ARG A 461      26.016  66.864  63.429  0.00  0.00           N 0
+ATOM   1971   CA VAL A 460      26.926  65.284  69.978  0.00  0.00           C 0
+ATOM   1976  CG2 VAL A 460      27.894  67.286  71.102  0.00  0.00           C 0
+ATOM   1982   CG ARG A 461      27.008  64.036  64.871  0.00  0.00           C 0
+ATOM   2070   OH TYR A 470      23.728  64.621  67.163  0.52  6.43           O 0
+ATOM   1951    N ARG A 458      20.769  67.501  71.265  0.56  3.28           N 0
+ATOM   1940   CA TYR A 457      20.126  69.805  71.731  0.00  0.00           C 0
+ATOM   1943   CB TYR A 457      21.369  70.240  72.488  0.00  0.00           C 0
+ATOM   1945  CD1 TYR A 457      21.417  72.404  71.171  0.00  0.00           C 0
+ATOM   2106  NH2 ARG A 474      19.111  66.870  67.357  0.00  0.00           N 0
+ATOM   1938    O GLY A 456      17.833  69.827  70.361  0.58  8.57           O 0
+ATOM   1981   CB ARG A 461      28.181  63.469  65.648  0.00  0.00           C 0
+ATOM   1983   CD ARG A 461      27.437  64.466  63.477  0.00  0.00           C 0
+ATOM   2105  NH1 ARG A 474      21.210  65.994  66.989  0.00  0.00           N 0
+ATOM   1946  CD2 TYR A 457      22.829  72.161  73.093  0.00  0.00           C 0
+ATOM   1905  OD1 ASN A 452      24.545  70.095  75.815  0.74  5.36           O 0
+ATOM   1948  CE2 TYR A 457      23.336  73.431  72.894  0.00  0.00           C 0
+ATOM   1954    O ARG A 458      23.182  66.557  71.534  0.63  3.21           O 0
+ATOM   1944   CG TYR A 457      21.875  71.650  72.235  0.00  0.00           C 0
+TER
+END

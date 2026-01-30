@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    23:
+HEADER 0  - Pocket Score                      : -0.0988
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.9101
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6170
+HEADER 5  - Mean B-factor of pocket residues  : 0.3178
+HEADER 6  - Hydrophobicity Score              : -1.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 215.2981
+HEADER 10 - Pocket volume (convex hull)       : 4.8936
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1364
+ATOM    804    O GLY A 182      26.605  57.579  78.319  0.62  5.36           O 0
+ATOM    993    O LYS A 206      28.659  61.997  82.480  0.43  6.43           O 0
+ATOM    994   CB LYS A 206      29.774  60.647  80.091  0.00  0.00           C 0
+ATOM    996   CD LYS A 206      29.439  62.071  78.002  0.00  0.00           C 0
+ATOM    802   CA GLY A 182      24.229  57.488  78.003  0.00  0.00           C 0
+ATOM    795    O LYS A 181      22.787  57.158  80.305  0.57  9.64           O 0
+ATOM    803    C GLY A 182      25.547  56.991  78.563  0.00  0.00           C 0
+ATOM    990    N LYS A 206      29.924  59.349  82.168  0.55  1.09           N 0
+ATOM    988  NH1 ARG A 205      25.207  56.727  86.782  0.86  6.56           N 0
+ATOM    985   CD ARG A 205      28.012  56.866  86.378  0.00  0.00           C 0
+ATOM    791  CG2 THR A 180      23.693  55.511  83.383  0.00  0.00           C 0
+ATOM    809   CB ALA A 183      26.380  54.818  81.330  0.00  0.00           C 0
+ATOM    805    N ALA A 183      25.485  55.901  79.324  0.00  0.00           N 0
+ATOM    983   CB ARG A 205      29.869  57.563  84.825  0.00  0.00           C 0
+ATOM    806   CA ALA A 183      26.682  55.317  79.919  0.00  0.00           C 0
+ATOM    980   CA ARG A 205      30.157  57.264  83.352  0.00  0.00           C 0
+TER
+END

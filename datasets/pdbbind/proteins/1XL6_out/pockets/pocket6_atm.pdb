@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     6:
+HEADER 0  - Pocket Score                      : -0.0130
+HEADER 1  - Drug Score                        : 0.0008
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.6708
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4104
+HEADER 5  - Mean B-factor of pocket residues  : 0.7060
+HEADER 6  - Hydrophobicity Score              : 49.3333
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 5.4444
+HEADER 9  - Pocket volume (Monte Carlo)       : 186.7962
+HEADER 10 - Pocket volume (convex hull)       : 12.0575
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.2174
+ATOM   2597  CZ2 TRP B  46      39.879 -59.351 192.350  0.00  0.00           C 0
+ATOM   3276  NH1 ARG B 137      37.874 -55.063 197.926  0.00  0.00           N 0
+ATOM   3248  NH2 ARG B 134      36.952 -56.511 191.800  0.78  4.37           N 0
+ATOM   2594  NE1 TRP B  46      37.571 -60.312 192.544  0.61  1.09           N 0
+ATOM   3269    C ARG B 137      41.460 -57.620 200.510  0.00  0.00           C 0
+ATOM   3270    O ARG B 137      40.288 -57.590 200.874  0.41  6.43           O 0
+ATOM   3241    O ARG B 134      42.259 -57.066 196.040  0.77  1.07           O 0
+ATOM    186  CD2 LEU A  34      42.631 -60.926 197.870  0.00  0.00           C 0
+ATOM   2576    O VAL B  44      34.169 -55.256 192.360  0.64  1.07           O 0
+ATOM   2561    O LEU B  42      37.039 -53.142 195.802  0.50  1.07           O 0
+ATOM   2569    O THR B  43      32.819 -54.341 195.755  0.21  8.57           O 0
+ATOM   3271   CB ARG B 137      40.990 -55.570 199.177  0.00  0.00           C 0
+ATOM    178  CH2 TRP A  33      37.243 -61.432 197.603  0.00  0.00           C 0
+ATOM    185  CD1 LEU A  34      43.174 -61.558 195.526  0.00  0.00           C 0
+ATOM    183   CB LEU A  34      41.469 -62.847 196.790  0.00  0.00           C 0
+ATOM    176  CZ2 TRP A  33      36.529 -61.182 196.459  0.00  0.00           C 0
+ATOM   2581   CA SER B  45      32.610 -57.564 192.046  0.00  0.00           C 0
+ATOM    173  NE1 TRP A  33      35.965 -62.161 194.217  0.26  8.75           N 0
+ATOM   2592  CD1 TRP B  46      36.517 -60.437 191.675  0.00  0.00           C 0
+ATOM   3242   CB ARG B 134      41.283 -55.409 193.149  0.00  0.00           C 0
+TER
+END

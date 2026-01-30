@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    27:
+HEADER 0  - Pocket Score                      : -0.0148
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8413
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4764
+HEADER 5  - Mean B-factor of pocket residues  : 0.5733
+HEADER 6  - Hydrophobicity Score              : 11.2000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 3.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 220.9609
+HEADER 10 - Pocket volume (convex hull)       : 2.2531
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   3029   CB GLU I  74       2.421  14.450  14.263  0.00  0.00           C 0
+ATOM   4814    O GLY I 303       8.338  10.960  14.465  0.23  1.07           O 0
+ATOM   3032  OE1 GLU I  74       4.192  16.653  15.156  0.00  0.00           O 0
+ATOM   3001   CA GLN I  71       4.583  11.323  16.631  0.00  0.00           C 0
+ATOM   3003    O GLN I  71       3.614  10.860  14.488  0.45  1.07           O 0
+ATOM   3033  OE2 GLU I  74       3.974  15.694  17.119  0.52  5.36           O 0
+ATOM   3005   CG GLN I  71       6.878  11.229  17.769  0.00  0.00           C 0
+ATOM   3008  NE2 GLN I  71       9.291  11.383  17.786  0.00  0.00           N 0
+ATOM   3027    C GLU I  74       1.358  13.213  12.375  0.00  0.00           C 0
+ATOM   4806    O LEU I 302       7.722  11.936   9.804  0.62  5.36           O 0
+ATOM   3028    O GLU I  74       1.086  13.841  11.353  0.34  7.50           O 0
+ATOM   3034    N GLY I  75       1.869  11.986  12.359  0.00  0.00           N 0
+ATOM   3035   CA GLY I  75       2.128  11.307  11.104  0.00  0.00           C 0
+ATOM   4812   CA GLY I 303       8.920  11.645  12.252  0.00  0.00           C 0
+TER
+END

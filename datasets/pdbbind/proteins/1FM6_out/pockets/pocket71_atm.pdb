@@ -1,0 +1,67 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    71:
+HEADER 0  - Pocket Score                      : -0.1300
+HEADER 1  - Drug Score                        : 0.0021
+HEADER 2  - Number of alpha spheres           :    64
+HEADER 3  - Mean alpha-sphere radius          : 3.9058
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5315
+HEADER 5  - Mean B-factor of pocket residues  : 0.2105
+HEADER 6  - Hydrophobicity Score              : 3.2105
+HEADER 7  - Polarity Score                    :    11
+HEADER 8  - Amino Acid based volume Score     : 4.1579
+HEADER 9  - Pocket volume (Monte Carlo)       : 732.2543
+HEADER 10 - Pocket volume (convex hull)       : 215.6049
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 13.0667
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.2344
+ATOM   1169   CG PRO A 386      -2.250  -0.297   4.876  0.00  0.00           C 0
+ATOM   1142    N LEU A 383      -1.719   2.374   9.842  0.00  0.00           N 0
+ATOM   1145    O LEU A 383      -3.855   1.424   8.212  0.00  0.00           O 0
+ATOM   1138    N GLY A 382      -0.617   0.557  11.674  0.67  1.09           N 0
+ATOM   1122  OD2 ASP A 379       6.712  -1.496   3.912  0.65  2.14           O 0
+ATOM   1113   CG PRO A 378       3.911   2.127   1.314  0.00  0.00           C 0
+ATOM   1199  OE1 GLU A 390       4.681   1.329  -1.850  0.00  0.00           O 0
+ATOM   1121  OD1 ASP A 379       4.779  -2.477   4.215  0.62  5.36           O 0
+ATOM   1171    N ALA A 387      -2.597   0.804   0.881  0.40  2.19           N 0
+ATOM   1166    C PRO A 386      -1.757   1.493   1.644  0.00  0.00           C 0
+ATOM   1168   CB PRO A 386      -1.508  -0.134   3.577  0.00  0.00           C 0
+ATOM   1196   CB GLU A 390       1.806   1.563  -1.643  0.00  0.00           C 0
+ATOM   1126    O SER A 380       1.474   1.967   9.431  0.53  1.07           O 0
+ATOM   1146   CB LEU A 383      -1.248   3.031   7.546  0.00  0.00           C 0
+ATOM   3572   CB LYS D 434       8.659  -1.802  -6.116  0.00  0.00           C 0
+ATOM   1200  OE2 GLU A 390       4.468   1.292  -4.031  0.00  0.00           O 0
+ATOM   3573   CG LYS D 434       7.592  -0.869  -6.639  0.00  0.00           C 0
+ATOM   1112   CB PRO A 378       2.933   1.414   2.193  0.00  0.00           C 0
+ATOM   1167    O PRO A 386      -0.915   2.265   1.190  0.00  0.00           O 0
+ATOM   1111    O PRO A 378       1.935   0.697   5.128  0.51  4.29           O 0
+ATOM   3576   NZ LYS D 434       3.993  -1.378  -7.843  0.00  4.37           N 0
+ATOM   3131  CD2 LEU D 377       7.042  -5.678  -5.581  0.00  0.00           C 0
+ATOM   3123   CB ALA D 376       3.386  -8.557  -3.115  0.00  0.00           C 0
+ATOM   3122    O ALA D 376       3.844  -8.661  -6.144  0.54  5.36           O 0
+ATOM   1197   CG GLU A 390       2.529   0.811  -2.752  0.00  0.00           C 0
+ATOM   3574   CD LYS D 434       6.371  -1.639  -7.102  0.00  0.00           C 0
+ATOM   1198   CD GLU A 390       3.996   1.176  -2.883  0.00  0.00           C 0
+ATOM   3095   CB LYS D 373       5.521  -6.843   1.351  0.00  0.00           C 0
+ATOM   3097   CD LYS D 373       5.219  -5.510   3.471  0.00  0.00           C 0
+ATOM   1130   CA LYS A 381       1.765   0.115  11.515  0.00  0.00           C 0
+ATOM   1118    O ASP A 379       4.262  -0.530   8.564  0.00  0.00           O 0
+ATOM   1116   CA ASP A 379       4.286  -0.318   6.165  0.00  0.00           C 0
+ATOM   3099   NZ LYS D 373       2.963  -5.317   4.520  0.00  0.00           N 0
+ATOM   1223  NH1 ARG A 393       8.134   2.382   0.834  0.56  4.37           N 0
+ATOM   3633  OD2 ASP D 441      10.137  -3.432   3.102  0.83  5.36           O 0
+ATOM   3598   CG GLN D 437      11.057   0.680  -0.684  0.00  0.00           C 0
+ATOM   3089  CG1 VAL D 372       2.176 -10.389   2.572  0.00  0.00           C 0
+ATOM   3092   CA LYS D 373       5.126  -8.095   0.569  0.00  0.00           C 0
+ATOM   3087    O VAL D 372       3.935 -10.533   0.012  0.00  0.00           O 0
+ATOM   3094    O LYS D 373       5.919  -8.031  -1.693  0.00  0.00           O 0
+ATOM   3096   CG LYS D 373       4.736  -6.686   2.644  0.00  0.00           C 0
+ATOM   3610   NZ LYS D 438       8.908  -3.557  -2.185  0.79  6.56           N 0
+ATOM   1261   OH TYR A 397       9.709   2.846  -2.901  0.61  1.07           O 0
+ATOM   3569   CA LYS D 434       9.935  -1.104  -5.644  0.00  0.00           C 0
+ATOM   3609   CE LYS D 438       9.005  -4.710  -1.242  0.00  0.00           C 0
+TER
+END

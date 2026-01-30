@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     2:
+HEADER 0  - Pocket Score                      : 0.1428
+HEADER 1  - Drug Score                        : 0.0092
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.8160
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5212
+HEADER 5  - Mean B-factor of pocket residues  : 0.2310
+HEADER 6  - Hydrophobicity Score              : -1.7000
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 5.1000
+HEADER 9  - Pocket volume (Monte Carlo)       : 317.4340
+HEADER 10 - Pocket volume (convex hull)       : 25.6349
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 15.0000
+HEADER 13 - Number of apolar alpha sphere     :    16
+HEADER 14 - Proportion of apolar alpha sphere : 0.6400
+ATOM   1601   CA ASP A 916      32.693 -17.528  16.924  0.00  0.00           C 0
+ATOM   1293   NZ LYS A 879      30.150 -16.862  21.012  0.00  0.00           N 0
+ATOM   1584    O PRO A 914      30.270 -14.462  17.876  0.74  2.14           O 0
+ATOM   1576   CB LYS A 913      28.535 -17.117  14.547  0.00  0.00           C 0
+ATOM   1291   CD LYS A 879      28.941 -14.676  20.957  0.00  0.00           C 0
+ATOM   1307  CH2 TRP A 880      24.448 -13.437  17.346  0.00  0.00           C 0
+ATOM   1578   CD LYS A 913      27.528 -19.418  14.548  0.00  0.00           C 0
+ATOM   1306  CZ3 TRP A 880      24.529 -13.209  18.726  0.00  0.00           C 0
+ATOM   1607  OD2 ASP A 916      31.469 -19.831  15.995  0.00  0.00           O 0
+ATOM   1527  OE2 GLU A 906      23.740 -12.020  13.157  0.74  4.29           O 0
+ATOM    740  CD2 LEU A 799      21.377 -15.246  11.696  0.00  0.00           C 0
+ATOM    778  NH2 ARG A 803      24.553 -17.396  11.351  0.00  0.00           N 0
+ATOM   1091   CD ARG A 841      18.623 -13.964  16.492  0.00  0.00           C 0
+ATOM   1095  NH2 ARG A 841      20.934 -12.863  17.687  0.37  2.19           N 0
+ATOM   1577   CG LYS A 913      27.565 -18.062  13.867  0.00  0.00           C 0
+ATOM   1579   CE LYS A 913      26.402 -20.271  13.982  0.00  0.00           C 0
+ATOM   1573   CA LYS A 913      28.563 -15.723  13.918  0.00  0.00           C 0
+ATOM   1569    O SER A 912      27.818 -13.950  11.934  0.00  0.00           O 0
+ATOM   1305  CZ2 TRP A 880      24.176 -12.422  16.470  0.00  0.00           C 0
+ATOM   1587   CD PRO A 914      27.716 -13.459  15.587  0.00  0.00           C 0
+TER
+END

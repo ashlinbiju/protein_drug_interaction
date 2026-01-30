@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    18:
+HEADER 0  - Pocket Score                      : -0.0416
+HEADER 1  - Drug Score                        : 0.0008
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.7155
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4374
+HEADER 5  - Mean B-factor of pocket residues  : 0.3123
+HEADER 6  - Hydrophobicity Score              : 41.2857
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 115.5817
+HEADER 10 - Pocket volume (convex hull)       : 1.4869
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 12.0000
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.7647
+ATOM    706   CD ARG A 102     -15.725  30.669 -35.691  0.00  0.00           C 0
+ATOM   2094   OH TYR A 288     -16.304  31.109 -32.601  0.82  2.14           O 0
+ATOM   2091  CE1 TYR A 288     -15.167  29.228 -31.640  0.00  0.00           C 0
+ATOM    709  NH1 ARG A 102     -14.711  33.299 -35.979  0.00  0.00           N 0
+ATOM   1638   CA ALA A 231      -9.789  28.588 -35.268  0.00  0.00           C 0
+ATOM   1641   CB ALA A 231     -10.323  29.235 -36.532  0.00  0.00           C 0
+ATOM   1668  CD1 LEU A 235     -14.269  25.660 -35.214  0.00  0.00           C 0
+ATOM   1640    O ALA A 231     -10.655  26.367 -34.970  0.00  0.00           O 0
+ATOM   1635  CE1 HIS A 230      -9.440  31.680 -31.246  0.00  0.00           C 0
+ATOM   2130  CD1 ILE A 292     -14.022  32.801 -28.775  0.00  0.00           C 0
+ATOM   1661   OG SER A 234     -10.739  28.033 -30.706  0.00  0.00           O 0
+ATOM   1660   CB SER A 234     -11.309  27.132 -31.641  0.00  0.00           C 0
+ATOM   1633  ND1 HIS A 230      -8.721  31.640 -32.353  0.18  4.37           N 0
+ATOM   2128  CG1 ILE A 292     -13.003  33.898 -28.995  0.00  0.00           C 0
+TER
+END

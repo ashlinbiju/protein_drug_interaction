@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    25:
+HEADER 0  - Pocket Score                      : -0.1121
+HEADER 1  - Drug Score                        : 0.0022
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.8913
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6868
+HEADER 5  - Mean B-factor of pocket residues  : 0.4050
+HEADER 6  - Hydrophobicity Score              : 62.7500
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 174.7662
+HEADER 10 - Pocket volume (convex hull)       : 2.2715
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 16.0000
+HEADER 13 - Number of apolar alpha sphere     :    17
+HEADER 14 - Proportion of apolar alpha sphere : 1.0000
+ATOM   2730    N PHE B  64      38.523 -40.976 170.535  0.00  0.00           N 0
+ATOM   2726   CB LEU B  63      36.514 -40.186 172.635  0.00  0.00           C 0
+ATOM   2758   CB ALA B  67      39.579 -37.228 168.385  0.00  0.00           C 0
+ATOM   2724    C LEU B  63      37.370 -40.355 170.291  0.00  0.00           C 0
+ATOM   2737  CD2 PHE B  64      42.538 -39.895 170.672  0.00  0.00           C 0
+ATOM   2739  CE2 PHE B  64      43.429 -39.307 171.552  0.00  0.00           C 0
+ATOM   2725    O LEU B  63      37.229 -39.559 169.360  0.79  2.14           O 0
+ATOM   2705    O THR B  60      38.703 -42.851 172.848  0.00  0.00           O 0
+ATOM   2708  CG2 THR B  60      40.210 -43.151 175.822  0.00  0.00           C 0
+ATOM   2728  CD1 LEU B  63      35.820 -39.832 175.013  0.00  0.00           C 0
+ATOM   2731   CA PHE B  64      39.684 -40.741 169.686  0.00  0.00           C 0
+ATOM   2735   CG PHE B  64      41.812 -41.017 171.044  0.00  0.00           C 0
+ATOM   2736  CD1 PHE B  64      41.993 -41.542 172.317  0.00  0.00           C 0
+ATOM   2740   CZ PHE B  64      43.603 -39.841 172.824  0.00  0.00           C 0
+ATOM   2738  CE1 PHE B  64      42.883 -40.960 173.207  0.00  0.00           C 0
+TER
+END

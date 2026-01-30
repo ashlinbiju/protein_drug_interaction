@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    45:
+HEADER 0  - Pocket Score                      : -0.0658
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.6610
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4467
+HEADER 5  - Mean B-factor of pocket residues  : 0.2923
+HEADER 6  - Hydrophobicity Score              : 9.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 202.5746
+HEADER 10 - Pocket volume (convex hull)       : 2.2553
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1364
+ATOM   4198    N GLN U 270      -7.693  29.961  45.259  0.00  0.00           N 0
+ATOM   5599   CA ILE U 447      -5.652  32.542  51.303  0.00  0.00           C 0
+ATOM   5602   CB ILE U 447      -5.553  33.566  50.157  0.00  0.00           C 0
+ATOM   4196   CB CYS U 269      -8.049  32.962  46.088  0.00  0.00           C 0
+ATOM   5606    N ASP U 448      -4.019  30.855  50.741  0.00  0.00           N 0
+ATOM   4203   CG GLN U 270      -7.743  27.184  47.345  0.00  0.00           C 0
+ATOM   4172    O THR U 266     -10.075  29.858  46.157  0.68  1.07           O 0
+ATOM   5594    O PRO U 446      -8.162  32.136  52.453  0.67  1.07           O 0
+ATOM   5604  CG2 ILE U 447      -6.947  34.084  49.813  0.00  0.00           C 0
+ATOM   4174  OG1 THR U 266     -11.985  31.444  49.673  0.48  3.21           O 0
+ATOM   5613  OD2 ASP U 448      -4.282  28.001  48.350  0.00  0.00           O 0
+ATOM   4175  CG2 THR U 266     -11.669  29.233  48.763  0.00  0.00           C 0
+ATOM   5587    O THR U 445      -9.968  31.784  53.876  0.33  5.36           O 0
+ATOM   4205  OE1 GLN U 270      -8.722  25.718  48.953  0.00  0.00           O 0
+ATOM   5612  OD1 ASP U 448      -4.476  27.904  50.536  0.00  0.00           O 0
+TER
+END

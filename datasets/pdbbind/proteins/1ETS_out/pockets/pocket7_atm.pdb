@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : -0.0242
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.1160
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4968
+HEADER 5  - Mean B-factor of pocket residues  : 0.4523
+HEADER 6  - Hydrophobicity Score              : 8.6667
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 4.7778
+HEADER 9  - Pocket volume (Monte Carlo)       : 183.7513
+HEADER 10 - Pocket volume (convex hull)       : 2.4869
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0667
+ATOM   1992    O ASN H 159     -53.455 -32.812  33.032  0.58  2.14           O 0
+ATOM   2308    O ARG H 187     -51.327 -37.381  34.562  0.52  4.29           O 0
+ATOM   2299   CE LYS H 186D    -57.204 -37.755  31.749  0.00  0.00           C 0
+ATOM    256  OE1 GLU L  14E    -55.992 -33.499  29.629  0.46  1.07           O 0
+ATOM    377    O GLU H  18     -48.578 -37.563  30.704  0.39  7.50           O 0
+ATOM    257  OE2 GLU L  14E    -56.006 -34.383  27.664  0.64  4.29           O 0
+ATOM    397  NE2 GLN H  20     -52.405 -36.666  24.674  0.00  0.00           N 0
+ATOM    394   CG GLN H  20     -50.102 -36.197  25.173  0.00  0.00           C 0
+ATOM    223  CG2 THR L  14B    -53.646 -33.475  24.824  0.00  0.00           C 0
+ATOM   1976    O VAL H 157     -48.134 -33.553  28.021  0.00  0.00           O 0
+ATOM   1982   CA VAL H 158     -49.371 -32.428  30.248  0.00  0.00           C 0
+ATOM   1995  OD1 ASN H 159     -53.893 -31.027  28.165  0.00  0.00           O 0
+ATOM   1987  CG2 VAL H 158     -49.471 -34.224  31.926  0.00  0.00           C 0
+ATOM   2249   OH TYR H 184A    -55.788 -34.593  34.257  0.61  1.07           O 0
+ATOM   2297   CG LYS H 186D    -55.950 -38.832  33.586  0.00  0.00           C 0
+TER
+END

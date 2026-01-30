@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     4:
+HEADER 0  - Pocket Score                      : 0.0449
+HEADER 1  - Drug Score                        : 0.0010
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.6413
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3962
+HEADER 5  - Mean B-factor of pocket residues  : 0.5824
+HEADER 6  - Hydrophobicity Score              : 30.3333
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.0833
+HEADER 9  - Pocket volume (Monte Carlo)       : 141.7599
+HEADER 10 - Pocket volume (convex hull)       : 3.3803
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.3810
+ATOM   2937   CA ASP A 386      27.452  53.299 111.127  0.00  0.00           C 0
+ATOM   3208    O TRP A 428      22.717  50.967 115.325  0.36  1.07           O 0
+ATOM   2942  OD1 ASP A 386      25.654  51.722 109.551  0.00  0.00           O 0
+ATOM   2945    N LEU A 387      27.309  50.874 111.891  0.50  1.09           N 0
+ATOM   3393   OG SER A 447      25.475  51.292 115.982  0.59  9.64           O 0
+ATOM   3222   CA THR A 429      21.030  53.073 115.747  0.00  0.00           C 0
+ATOM   3227  CG2 THR A 429      21.028  55.495 114.997  0.00  0.00           C 0
+ATOM   3351   CB SER A 443      26.439  55.479 118.727  0.00  0.00           C 0
+ATOM   2922    O ARG A 385      26.953  55.678 112.331  0.48  8.57           O 0
+ATOM   3226  OG1 THR A 429      20.289  53.700 113.592  0.00  0.00           O 0
+ATOM   3181   CG PRO A 425      22.066  54.290 109.164  0.00  0.00           C 0
+ATOM   3310  CD1 PHE A 439      25.604  58.825 115.412  0.00  0.00           C 0
+ATOM   3180   CB PRO A 425      21.660  52.967 109.734  0.00  0.00           C 0
+ATOM   3174   CZ PHE A 424      21.459  58.678 109.923  0.00  0.00           C 0
+ATOM   3172  CE1 PHE A 424      20.341  57.998 110.397  0.00  0.00           C 0
+ATOM   3312  CE1 PHE A 439      24.675  58.812 114.358  0.00  0.00           C 0
+ATOM   3230    N ALA A 430      21.746  53.508 117.958  0.00  0.00           N 0
+ATOM   3257   CB ALA A 433      22.889  58.064 117.367  0.00  0.00           C 0
+TER
+END

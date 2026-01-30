@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     8:
+HEADER 0  - Pocket Score                      : 0.0787
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.9278
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6504
+HEADER 5  - Mean B-factor of pocket residues  : 0.4391
+HEADER 6  - Hydrophobicity Score              : -12.3750
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.1250
+HEADER 9  - Pocket volume (Monte Carlo)       : 321.1305
+HEADER 10 - Pocket volume (convex hull)       : 13.7164
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM    311  ND2 ASN A 209      46.975  -5.658  -5.639  0.00  0.00           N 0
+ATOM    296    O PHE A 208      41.283  -7.120  -4.569  0.00  9.64           O 0
+ATOM    305   CA ASN A 209      43.896  -6.373  -3.978  0.00  0.00           C 0
+ATOM    292  OD2 ASP A 207      39.813  -4.642  -8.934  0.00  0.00           O 0
+ATOM    304    N ASN A 209      42.693  -5.615  -3.664  0.00  0.00           N 0
+ATOM    295    C PHE A 208      41.481  -6.062  -3.974  0.00  0.00           C 0
+ATOM     56  OE1 GLN A 176      47.719  -0.156  -4.698  0.19  8.57           O 0
+ATOM    422    N GLY A 224      43.532   0.609  -4.099  0.00  0.00           N 0
+ATOM    423   CA GLY A 224      44.496   1.397  -4.843  0.00  0.00           C 0
+ATOM    417    O ASP A 223      42.161   0.406  -5.868  0.46  9.64           O 0
+ATOM    416    C ASP A 223      42.424   0.173  -4.688  0.00  0.00           C 0
+ATOM    310  OD1 ASN A 209      46.762  -7.142  -3.970  0.00  0.00           O 0
+ATOM    309   CG ASN A 209      46.353  -6.153  -4.575  0.00  0.00           C 0
+ATOM    317   OG SER A 210      44.929 -11.225  -3.559  0.00  0.00           O 0
+ATOM    312    N SER A 210      43.935  -8.607  -3.020  0.11  3.28           N 0
+ATOM    308   CB ASN A 209      45.094  -5.431  -4.127  0.00  0.00           C 0
+ATOM    410    O PRO A 222      42.717  -2.955  -2.970  0.64  2.14           O 0
+ATOM    288    O ASP A 207      39.618  -3.501  -5.648  0.47  3.21           O 0
+TER
+END

@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    16:
+HEADER 0  - Pocket Score                      : 0.0398
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.6548
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4437
+HEADER 5  - Mean B-factor of pocket residues  : 0.0618
+HEADER 6  - Hydrophobicity Score              : 3.0000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.1111
+HEADER 9  - Pocket volume (Monte Carlo)       : 95.4835
+HEADER 10 - Pocket volume (convex hull)       : 0.6127
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1304
+ATOM   5398  NH2 ARG U 421      -6.944  44.503  20.602  0.59  7.66           N 0
+ATOM   7159    N GLY X 395     -10.067  49.863  20.215  0.57  1.09           N 0
+ATOM   7168   CG ASP X 396      -8.439  48.170  24.353  0.00  0.00           C 0
+ATOM   7280  OE1 GLN X 410      -6.205  49.543  17.572  0.74  3.21           O 0
+ATOM   5384   CB LEU U 420      -3.091  46.490  20.757  0.00  0.00           C 0
+ATOM   5383    O LEU U 420      -4.391  45.594  23.204  0.64  1.07           O 0
+ATOM   7170  OD2 ASP X 396      -7.415  47.779  24.941  0.00  0.00           O 0
+ATOM   7158   OG SER X 394      -6.971  52.696  22.175  0.61  1.07           O 0
+ATOM   7550  NH2 ARG X 443      -5.895  50.622  26.361  0.87  1.09           N 0
+ATOM   7516   CE MET X 439      -3.088  52.700  22.362  0.00  0.00           C 0
+ATOM   5385   CG LEU U 420      -2.679  47.938  20.449  0.00  0.00           C 0
+ATOM   5412   CG PRO U 423      -2.445  48.310  25.918  0.00  0.00           C 0
+ATOM   7169  OD1 ASP X 396      -8.628  49.363  24.050  0.00  0.00           O 0
+ATOM   7281  NE2 GLN X 410      -5.655  51.362  18.755  0.82  1.09           N 0
+ATOM   7157   CB SER X 394      -8.204  52.005  22.179  0.00  0.00           C 0
+ATOM   7154   CA SER X 394      -8.689  51.774  20.746  0.00  0.00           C 0
+TER
+END

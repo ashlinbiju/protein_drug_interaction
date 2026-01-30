@@ -1,0 +1,51 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     1:
+HEADER 0  - Pocket Score                      : 0.3386
+HEADER 1  - Drug Score                        : 0.7047
+HEADER 2  - Number of alpha spheres           :    43
+HEADER 3  - Mean alpha-sphere radius          : 3.6446
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4082
+HEADER 5  - Mean B-factor of pocket residues  : 0.1369
+HEADER 6  - Hydrophobicity Score              : 14.6923
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.4615
+HEADER 9  - Pocket volume (Monte Carlo)       : 314.6801
+HEADER 10 - Pocket volume (convex hull)       : 33.4573
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 28.9677
+HEADER 13 - Number of apolar alpha sphere     :    31
+HEADER 14 - Proportion of apolar alpha sphere : 0.7209
+ATOM   1746  CG2 THR A 435      30.759  56.223  70.871  0.00  0.00           C 0
+ATOM   1773   CDAARG A 438      33.307  58.035  74.459  0.00  0.00           C 0
+ATOM   1786    O ILE A 439      29.680  58.489  77.120  0.00  0.00           O 0
+ATOM   1769   CBAARG A 438      32.307  55.779  75.013  0.00  0.00           C 0
+ATOM   1745  OG1 THR A 435      30.624  54.569  72.650  0.00  0.00           O 0
+ATOM   1834   SD MET A 444      27.024  66.933  76.998  0.00  0.00           S 0
+ATOM   1970    N VAL A 460      26.021  64.956  71.060  0.72  2.19           N 0
+ATOM   1976  CG2 VAL A 460      27.894  67.286  71.102  0.00  0.00           C 0
+ATOM   1974   CB VAL A 460      28.209  65.900  70.561  0.00  0.00           C 0
+ATOM   1713   CB THR A 431      25.739  56.705  71.714  0.00  0.00           C 0
+ATOM   1968   SD MET A 459      25.768  60.444  73.133  0.00  0.00           S 0
+ATOM   1993   CG PRO A 462      27.960  59.209  69.111  0.00  0.00           C 0
+ATOM   1714  OG1 THR A 431      25.466  56.445  73.085  0.69  2.14           O 0
+ATOM   1793   CAAPRO A 440      26.963  58.670  76.730  0.00  0.00           C 0
+ATOM   1767    OAARG A 438      29.492  54.918  76.383  0.61  1.07           O 0
+ATOM   1995    N ASP A 463      32.352  59.928  67.856  0.00  0.00           N 0
+ATOM   1989   CA PRO A 462      30.009  60.190  68.463  0.00  0.00           C 0
+ATOM   1779  NH1AARG A 438      33.876  60.442  73.164  0.59  9.84           N 0
+ATOM   2001  OD1 ASP A 463      34.574  61.858  68.330  0.36  4.29           O 0
+ATOM   1980    O ARG A 461      30.084  62.882  67.819  0.54  2.14           O 0
+ATOM   1820    O PRO A 442      30.919  64.999  76.984  0.37  6.43           O 0
+ATOM   1975  CG1 VAL A 460      29.288  65.983  69.497  0.00  0.00           C 0
+ATOM   1821   CB PRO A 442      31.811  62.369  75.620  0.00  0.00           C 0
+ATOM   1822   CG PRO A 442      30.968  61.339  74.904  0.00  0.00           C 0
+ATOM   1973    O VAL A 460      27.361  62.941  69.749  0.59  2.14           O 0
+ATOM   1992   CB PRO A 462      29.386  58.845  68.763  0.00  0.00           C 0
+ATOM   1823   CD PRO A 442      29.566  61.891  75.129  0.00  0.00           C 0
+ATOM   1967   CG MET A 459      25.512  62.223  72.868  0.00  0.00           C 0
+ATOM   1806   CA TYR A 441      27.237  62.457  76.623  0.00  0.00           C 0
+TER
+END

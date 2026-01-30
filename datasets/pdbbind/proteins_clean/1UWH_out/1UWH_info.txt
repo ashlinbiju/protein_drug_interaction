@@ -1,0 +1,399 @@
+Pocket 1 :
+	Score : 	0.170
+	Druggability Score : 	0.986
+	Number of Alpha Spheres : 	201
+	Total SASA : 	387.261
+	Polar SASA : 	140.826
+	Apolar SASA : 	246.435
+	Volume : 	1522.833
+	Mean local hydrophobic density : 	42.694
+	Mean alpha sphere radius :	3.978
+	Mean alp. sph. solvent access : 	0.448
+	Apolar alpha sphere proportion : 	0.602
+	Hydrophobicity score:	49.846
+	Volume score: 	 4.103
+	Polarity score:	 12
+	Charge score :	 -1
+	Proportion of polar atoms: 	32.381
+	Alpha sphere density : 	9.478
+	Cent. of mass - Alpha Sphere max dist: 	24.629
+	Flexibility : 	0.318
+
+Pocket 2 :
+	Score : 	0.050
+	Druggability Score : 	0.011
+	Number of Alpha Spheres : 	39
+	Total SASA : 	135.882
+	Polar SASA : 	68.254
+	Apolar SASA : 	67.627
+	Volume : 	463.615
+	Mean local hydrophobic density : 	8.444
+	Mean alpha sphere radius :	3.980
+	Mean alp. sph. solvent access : 	0.604
+	Apolar alpha sphere proportion : 	0.462
+	Hydrophobicity score:	7.000
+	Volume score: 	 4.600
+	Polarity score:	 6
+	Charge score :	 3
+	Proportion of polar atoms: 	39.286
+	Alpha sphere density : 	5.831
+	Cent. of mass - Alpha Sphere max dist: 	13.434
+	Flexibility : 	0.225
+
+Pocket 3 :
+	Score : 	0.047
+	Druggability Score : 	0.001
+	Number of Alpha Spheres : 	34
+	Total SASA : 	52.305
+	Polar SASA : 	25.737
+	Apolar SASA : 	26.568
+	Volume : 	142.748
+	Mean local hydrophobic density : 	4.000
+	Mean alpha sphere radius :	3.651
+	Mean alp. sph. solvent access : 	0.481
+	Apolar alpha sphere proportion : 	0.147
+	Hydrophobicity score:	29.583
+	Volume score: 	 4.167
+	Polarity score:	 7
+	Charge score :	 -1
+	Proportion of polar atoms: 	47.826
+	Alpha sphere density : 	2.356
+	Cent. of mass - Alpha Sphere max dist: 	4.785
+	Flexibility : 	0.108
+
+Pocket 4 :
+	Score : 	0.035
+	Druggability Score : 	0.002
+	Number of Alpha Spheres : 	30
+	Total SASA : 	115.736
+	Polar SASA : 	63.570
+	Apolar SASA : 	52.166
+	Volume : 	475.164
+	Mean local hydrophobic density : 	8.333
+	Mean alpha sphere radius :	3.846
+	Mean alp. sph. solvent access : 	0.514
+	Apolar alpha sphere proportion : 	0.400
+	Hydrophobicity score:	23.700
+	Volume score: 	 3.600
+	Polarity score:	 4
+	Charge score :	 -1
+	Proportion of polar atoms: 	42.308
+	Alpha sphere density : 	4.744
+	Cent. of mass - Alpha Sphere max dist: 	11.490
+	Flexibility : 	0.499
+
+Pocket 5 :
+	Score : 	0.005
+	Druggability Score : 	0.001
+	Number of Alpha Spheres : 	18
+	Total SASA : 	72.736
+	Polar SASA : 	29.261
+	Apolar SASA : 	43.475
+	Volume : 	247.702
+	Mean local hydrophobic density : 	7.000
+	Mean alpha sphere radius :	4.019
+	Mean alp. sph. solvent access : 	0.690
+	Apolar alpha sphere proportion : 	0.444
+	Hydrophobicity score:	17.600
+	Volume score: 	 4.000
+	Polarity score:	 3
+	Charge score :	 0
+	Proportion of polar atoms: 	43.750
+	Alpha sphere density : 	3.229
+	Cent. of mass - Alpha Sphere max dist: 	7.444
+	Flexibility : 	0.384
+
+Pocket 6 :
+	Score : 	-0.018
+	Druggability Score : 	0.000
+	Number of Alpha Spheres : 	17
+	Total SASA : 	36.823
+	Polar SASA : 	16.293
+	Apolar SASA : 	20.530
+	Volume : 	142.150
+	Mean local hydrophobic density : 	6.000
+	Mean alpha sphere radius :	4.007
+	Mean alp. sph. solvent access : 	0.701
+	Apolar alpha sphere proportion : 	0.412
+	Hydrophobicity score:	-20.000
+	Volume score: 	 6.333
+	Polarity score:	 3
+	Charge score :	 3
+	Proportion of polar atoms: 	33.333
+	Alpha sphere density : 	1.424
+	Cent. of mass - Alpha Sphere max dist: 	3.680
+	Flexibility : 	0.360
+
+Pocket 7 :
+	Score : 	-0.029
+	Druggability Score : 	0.000
+	Number of Alpha Spheres : 	17
+	Total SASA : 	72.397
+	Polar SASA : 	31.338
+	Apolar SASA : 	41.059
+	Volume : 	227.204
+	Mean local hydrophobic density : 	0.000
+	Mean alpha sphere radius :	3.932
+	Mean alp. sph. solvent access : 	0.696
+	Apolar alpha sphere proportion : 	0.000
+	Hydrophobicity score:	14.167
+	Volume score: 	 4.333
+	Polarity score:	 5
+	Charge score :	 2
+	Proportion of polar atoms: 	50.000
+	Alpha sphere density : 	2.859
+	Cent. of mass - Alpha Sphere max dist: 	6.581
+	Flexibility : 	0.255
+
+Pocket 8 :
+	Score : 	-0.053
+	Druggability Score : 	0.013
+	Number of Alpha Spheres : 	32
+	Total SASA : 	161.958
+	Polar SASA : 	58.102
+	Apolar SASA : 	103.856
+	Volume : 	453.116
+	Mean local hydrophobic density : 	12.000
+	Mean alpha sphere radius :	3.857
+	Mean alp. sph. solvent access : 	0.595
+	Apolar alpha sphere proportion : 	0.438
+	Hydrophobicity score:	22.182
+	Volume score: 	 4.727
+	Polarity score:	 5
+	Charge score :	 1
+	Proportion of polar atoms: 	39.286
+	Alpha sphere density : 	5.830
+	Cent. of mass - Alpha Sphere max dist: 	13.027
+	Flexibility : 	0.345
+
+Pocket 9 :
+	Score : 	-0.055
+	Druggability Score : 	0.004
+	Number of Alpha Spheres : 	26
+	Total SASA : 	111.212
+	Polar SASA : 	48.415
+	Apolar SASA : 	62.797
+	Volume : 	367.265
+	Mean local hydrophobic density : 	13.875
+	Mean alpha sphere radius :	4.099
+	Mean alp. sph. solvent access : 	0.606
+	Apolar alpha sphere proportion : 	0.615
+	Hydrophobicity score:	43.818
+	Volume score: 	 4.909
+	Polarity score:	 6
+	Charge score :	 2
+	Proportion of polar atoms: 	26.087
+	Alpha sphere density : 	3.988
+	Cent. of mass - Alpha Sphere max dist: 	9.781
+	Flexibility : 	0.124
+
+Pocket 10 :
+	Score : 	-0.060
+	Druggability Score : 	0.010
+	Number of Alpha Spheres : 	26
+	Total SASA : 	82.968
+	Polar SASA : 	34.663
+	Apolar SASA : 	48.305
+	Volume : 	267.662
+	Mean local hydrophobic density : 	19.000
+	Mean alpha sphere radius :	4.028
+	Mean alp. sph. solvent access : 	0.546
+	Apolar alpha sphere proportion : 	0.769
+	Hydrophobicity score:	39.000
+	Volume score: 	 4.875
+	Polarity score:	 4
+	Charge score :	 2
+	Proportion of polar atoms: 	25.000
+	Alpha sphere density : 	2.706
+	Cent. of mass - Alpha Sphere max dist: 	7.723
+	Flexibility : 	0.394
+
+Pocket 11 :
+	Score : 	-0.073
+	Druggability Score : 	0.000
+	Number of Alpha Spheres : 	43
+	Total SASA : 	163.887
+	Polar SASA : 	102.298
+	Apolar SASA : 	61.589
+	Volume : 	608.441
+	Mean local hydrophobic density : 	2.333
+	Mean alpha sphere radius :	4.039
+	Mean alp. sph. solvent access : 	0.614
+	Apolar alpha sphere proportion : 	0.140
+	Hydrophobicity score:	13.182
+	Volume score: 	 4.000
+	Polarity score:	 8
+	Charge score :	 2
+	Proportion of polar atoms: 	40.541
+	Alpha sphere density : 	5.237
+	Cent. of mass - Alpha Sphere max dist: 	13.338
+	Flexibility : 	0.247
+
+Pocket 12 :
+	Score : 	-0.081
+	Druggability Score : 	0.005
+	Number of Alpha Spheres : 	23
+	Total SASA : 	141.053
+	Polar SASA : 	54.104
+	Apolar SASA : 	86.949
+	Volume : 	395.329
+	Mean local hydrophobic density : 	6.545
+	Mean alpha sphere radius :	3.856
+	Mean alp. sph. solvent access : 	0.512
+	Apolar alpha sphere proportion : 	0.478
+	Hydrophobicity score:	32.333
+	Volume score: 	 3.889
+	Polarity score:	 3
+	Charge score :	 0
+	Proportion of polar atoms: 	33.333
+	Alpha sphere density : 	4.996
+	Cent. of mass - Alpha Sphere max dist: 	12.175
+	Flexibility : 	0.717
+
+Pocket 13 :
+	Score : 	-0.084
+	Druggability Score : 	0.003
+	Number of Alpha Spheres : 	23
+	Total SASA : 	66.424
+	Polar SASA : 	9.665
+	Apolar SASA : 	56.759
+	Volume : 	175.526
+	Mean local hydrophobic density : 	14.000
+	Mean alpha sphere radius :	4.035
+	Mean alp. sph. solvent access : 	0.538
+	Apolar alpha sphere proportion : 	0.652
+	Hydrophobicity score:	35.000
+	Volume score: 	 4.143
+	Polarity score:	 2
+	Charge score :	 0
+	Proportion of polar atoms: 	37.500
+	Alpha sphere density : 	1.857
+	Cent. of mass - Alpha Sphere max dist: 	4.654
+	Flexibility : 	0.124
+
+Pocket 14 :
+	Score : 	-0.090
+	Druggability Score : 	0.000
+	Number of Alpha Spheres : 	21
+	Total SASA : 	89.358
+	Polar SASA : 	61.582
+	Apolar SASA : 	27.775
+	Volume : 	240.794
+	Mean local hydrophobic density : 	0.000
+	Mean alpha sphere radius :	3.840
+	Mean alp. sph. solvent access : 	0.448
+	Apolar alpha sphere proportion : 	0.000
+	Hydrophobicity score:	13.375
+	Volume score: 	 4.375
+	Polarity score:	 7
+	Charge score :	 0
+	Proportion of polar atoms: 	58.824
+	Alpha sphere density : 	2.818
+	Cent. of mass - Alpha Sphere max dist: 	6.205
+	Flexibility : 	0.078
+
+Pocket 15 :
+	Score : 	-0.096
+	Druggability Score : 	0.002
+	Number of Alpha Spheres : 	15
+	Total SASA : 	111.912
+	Polar SASA : 	55.153
+	Apolar SASA : 	56.759
+	Volume : 	296.014
+	Mean local hydrophobic density : 	5.000
+	Mean alpha sphere radius :	3.723
+	Mean alp. sph. solvent access : 	0.485
+	Apolar alpha sphere proportion : 	0.400
+	Hydrophobicity score:	45.286
+	Volume score: 	 3.429
+	Polarity score:	 3
+	Charge score :	 0
+	Proportion of polar atoms: 	40.000
+	Alpha sphere density : 	3.886
+	Cent. of mass - Alpha Sphere max dist: 	10.027
+	Flexibility : 	0.676
+
+Pocket 16 :
+	Score : 	-0.114
+	Druggability Score : 	0.000
+	Number of Alpha Spheres : 	16
+	Total SASA : 	55.008
+	Polar SASA : 	26.025
+	Apolar SASA : 	28.983
+	Volume : 	148.320
+	Mean local hydrophobic density : 	4.000
+	Mean alpha sphere radius :	4.064
+	Mean alp. sph. solvent access : 	0.615
+	Apolar alpha sphere proportion : 	0.312
+	Hydrophobicity score:	45.000
+	Volume score: 	 5.167
+	Polarity score:	 2
+	Charge score :	 2
+	Proportion of polar atoms: 	41.667
+	Alpha sphere density : 	1.197
+	Cent. of mass - Alpha Sphere max dist: 	2.391
+	Flexibility : 	0.210
+
+Pocket 17 :
+	Score : 	-0.194
+	Druggability Score : 	0.005
+	Number of Alpha Spheres : 	41
+	Total SASA : 	192.256
+	Polar SASA : 	105.149
+	Apolar SASA : 	87.108
+	Volume : 	561.638
+	Mean local hydrophobic density : 	9.833
+	Mean alpha sphere radius :	3.892
+	Mean alp. sph. solvent access : 	0.518
+	Apolar alpha sphere proportion : 	0.293
+	Hydrophobicity score:	42.636
+	Volume score: 	 5.727
+	Polarity score:	 7
+	Charge score :	 2
+	Proportion of polar atoms: 	43.750
+	Alpha sphere density : 	5.199
+	Cent. of mass - Alpha Sphere max dist: 	15.315
+	Flexibility : 	0.222
+
+Pocket 18 :
+	Score : 	-0.197
+	Druggability Score : 	0.001
+	Number of Alpha Spheres : 	25
+	Total SASA : 	115.546
+	Polar SASA : 	47.919
+	Apolar SASA : 	67.627
+	Volume : 	289.374
+	Mean local hydrophobic density : 	11.000
+	Mean alpha sphere radius :	4.118
+	Mean alp. sph. solvent access : 	0.629
+	Apolar alpha sphere proportion : 	0.480
+	Hydrophobicity score:	33.286
+	Volume score: 	 5.000
+	Polarity score:	 4
+	Charge score :	 3
+	Proportion of polar atoms: 	45.000
+	Alpha sphere density : 	2.691
+	Cent. of mass - Alpha Sphere max dist: 	6.632
+	Flexibility : 	0.018
+
+Pocket 19 :
+	Score : 	-0.292
+	Druggability Score : 	0.000
+	Number of Alpha Spheres : 	58
+	Total SASA : 	306.834
+	Polar SASA : 	191.317
+	Apolar SASA : 	115.516
+	Volume : 	970.790
+	Mean local hydrophobic density : 	3.000
+	Mean alpha sphere radius :	4.032
+	Mean alp. sph. solvent access : 	0.531
+	Apolar alpha sphere proportion : 	0.069
+	Hydrophobicity score:	13.850
+	Volume score: 	 3.450
+	Polarity score:	 12
+	Charge score :	 1
+	Proportion of polar atoms: 	56.098
+	Alpha sphere density : 	7.604
+	Cent. of mass - Alpha Sphere max dist: 	19.747
+	Flexibility : 	0.420
+

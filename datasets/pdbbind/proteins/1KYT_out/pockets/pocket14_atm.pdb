@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : -0.0582
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.7916
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5711
+HEADER 5  - Mean B-factor of pocket residues  : 0.1928
+HEADER 6  - Hydrophobicity Score              : -3.6250
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 3.8750
+HEADER 9  - Pocket volume (Monte Carlo)       : 239.9981
+HEADER 10 - Pocket volume (convex hull)       : 15.2527
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.2273
+ATOM    239   OG SER A  27      21.460  46.298 -20.167  0.36  6.43           O 0
+ATOM   1733   CA GLY A 215      20.488  47.295 -17.266  0.00  0.00           C 0
+ATOM    209   CD LYS A  23      15.804  48.074 -23.844  0.00  0.00           C 0
+ATOM    207   CB LYS A  23      17.608  46.369 -23.665  0.00  0.00           C 0
+ATOM   1709    O GLU A 212      15.885  46.945 -17.224  0.53  4.29           O 0
+ATOM   1732    N GLY A 215      19.784  46.021 -17.193  0.58  1.09           N 0
+ATOM   1681  CE2 TYR A 208      13.887  50.841 -15.465  0.00  0.00           C 0
+ATOM   1740   CB GLN A 216      17.498  49.193 -13.940  0.00  0.00           C 0
+ATOM   1736    N GLN A 216      19.172  48.192 -15.426  0.73  2.19           N 0
+ATOM   1707   CA GLU A 212      14.966  45.658 -19.041  0.00  0.00           C 0
+ATOM   1705    O GLY A 211      16.694  43.554 -19.457  0.00  0.00           O 0
+ATOM   1772   NZ LYS A 219      19.759  52.872 -16.802  0.00  0.00           N 0
+ATOM   1682   CZ TYR A 208      13.135  51.577 -16.363  0.00  0.00           C 0
+ATOM   1683   OH TYR A 208      13.245  52.947 -16.367  0.00  0.00           O 0
+ATOM   1734    C GLY A 215      20.369  48.122 -15.992  0.00  0.00           C 0
+ATOM   1710   CB GLU A 212      13.838  46.639 -19.409  0.00  0.00           C 0
+ATOM   1680  CE1 TYR A 208      12.245  50.951 -17.213  0.00  0.00           C 0
+ATOM   1714  OE2 GLU A 212      12.625  48.893 -20.607  0.82  7.50           O 0
+ATOM   1711   CG GLU A 212      13.546  46.689 -20.916  0.00  0.00           C 0
+TER
+END

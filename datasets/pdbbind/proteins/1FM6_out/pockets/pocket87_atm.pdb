@@ -1,0 +1,59 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    87:
+HEADER 0  - Pocket Score                      : -0.2186
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    55
+HEADER 3  - Mean alpha-sphere radius          : 3.9852
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5209
+HEADER 5  - Mean B-factor of pocket residues  : 0.2608
+HEADER 6  - Hydrophobicity Score              : 6.1667
+HEADER 7  - Polarity Score                    :     9
+HEADER 8  - Amino Acid based volume Score     : 4.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 657.1287
+HEADER 10 - Pocket volume (convex hull)       : 122.9700
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 14.6250
+HEADER 13 - Number of apolar alpha sphere     :    16
+HEADER 14 - Proportion of apolar alpha sphere : 0.2909
+ATOM   5921   NE ARG X 234      13.808  68.032  21.638  0.67  9.84           N 0
+ATOM   7031   CA GLU X 378      12.966  60.652  21.218  0.00  0.00           C 0
+ATOM   7033    O GLU X 378      12.498  60.950  18.890  0.44  8.57           O 0
+ATOM   7034   CB GLU X 378      14.414  60.528  20.743  0.00  0.00           C 0
+ATOM   7038  OE2 GLU X 378      17.399  61.843  22.019  0.00  0.00           O 0
+ATOM   5922   CZ ARG X 234      15.113  68.135  21.410  0.00  0.00           C 0
+ATOM   5923  NH1 ARG X 234      15.976  68.019  22.411  0.61  8.75           N 0
+ATOM   5920   CD ARG X 234      13.216  67.801  22.951  0.00  0.00           C 0
+ATOM   7012    O ASN X 375      12.751  60.653  24.638  0.61  3.21           O 0
+ATOM   5924  NH2 ARG X 234      15.553  68.373  20.182  0.00  0.00           N 0
+ATOM   7036   CD GLU X 378      16.816  60.911  21.421  0.00  0.00           C 0
+ATOM   7037  OE1 GLU X 378      17.325  60.288  20.464  0.00  0.00           O 0
+ATOM   7042    O LEU X 379       9.789  63.252  19.969  0.78  4.29           O 0
+ATOM   7051   CB ASP X 380       9.618  64.896  16.504  0.00  0.00           C 0
+ATOM   5942   CB LEU X 237      13.276  72.361  27.976  0.00  0.00           C 0
+ATOM   6694   CB ASN X 335      13.331  67.814  31.361  0.00  0.00           C 0
+ATOM   5941    O LEU X 237      16.099  73.654  28.493  0.00  0.00           O 0
+ATOM   6697  ND2 ASN X 335      13.660  70.137  31.939  0.71  4.37           N 0
+ATOM   6691   CA ASN X 335      12.287  66.748  31.757  0.00  0.00           C 0
+ATOM   7016  ND2 ASN X 375      10.381  63.829  28.542  0.70  6.56           N 0
+ATOM   6704   CD LYS X 336      15.662  63.836  32.093  0.00  0.00           C 0
+ATOM   6685    O MET X 334      10.473  67.092  29.646  0.51  2.14           O 0
+ATOM   7013   CB ASN X 375      11.459  62.127  27.177  0.00  0.00           C 0
+ATOM   6671    O SER X 332       8.174  68.674  26.429  0.58  1.07           O 0
+ATOM   5893   CE LYS X 230       9.953  65.354  22.597  0.00  0.00           C 0
+ATOM   7015  OD1 ASN X 375       9.427  63.266  26.591  0.61  1.07           O 0
+ATOM   7014   CG ASN X 375      10.326  63.123  27.417  0.00  0.00           C 0
+ATOM   7032    C GLU X 378      12.043  60.815  20.021  0.00  0.00           C 0
+ATOM   5919   CG ARG X 234      13.161  69.083  23.754  0.00  0.00           C 0
+ATOM   5950   CB THR X 238      17.390  73.092  24.543  0.00  0.00           C 0
+ATOM   5947   CA THR X 238      17.155  73.683  25.962  0.00  0.00           C 0
+ATOM   7035   CG GLU X 378      15.426  60.519  21.878  0.00  0.00           C 0
+ATOM   5946    N THR X 238      15.734  73.742  26.277  0.00  0.00           N 0
+ATOM   5917    O ARG X 234      14.100  72.661  23.992  0.00  0.00           O 0
+ATOM   5894   NZ LYS X 230      10.124  63.893  22.357  0.64  7.66           N 0
+ATOM   5944  CD1 LEU X 237      11.850  70.762  29.225  0.00  0.00           C 0
+ATOM   5940    C LEU X 237      15.321  73.721  27.539  0.00  0.00           C 0
+TER
+END

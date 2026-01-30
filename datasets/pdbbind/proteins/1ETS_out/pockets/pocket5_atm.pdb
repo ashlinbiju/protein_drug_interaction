@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     5:
+HEADER 0  - Pocket Score                      : 0.0099
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.6870
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4828
+HEADER 5  - Mean B-factor of pocket residues  : 0.2221
+HEADER 6  - Hydrophobicity Score              : 9.2222
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 120.1169
+HEADER 10 - Pocket volume (convex hull)       : 0.5144
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.2632
+ATOM   1685   CA GLY H 133     -60.570 -28.539  39.074  0.00  0.00           C 0
+ATOM   2013   CB PRO H 161     -57.065 -30.923  38.109  0.00  0.00           C 0
+ATOM   2260   NZ LYS H 185     -59.409 -32.820  45.078  0.81  4.37           N 0
+ATOM   2285  OE2 GLU H 186B    -59.913 -35.311  39.775  0.70  9.64           O 0
+ATOM   1684    N GLY H 133     -59.976 -27.641  40.055  0.61  1.09           N 0
+ATOM   1681    O ALA H 132     -61.928 -26.632  40.692  0.48  4.29           O 0
+ATOM   2041  OE2 GLU H 164     -60.795 -29.794  45.907  0.60  7.50           O 0
+ATOM   1680    C ALA H 132     -60.695 -26.756  40.765  0.00  0.00           C 0
+ATOM   2040  OE1 GLU H 164     -58.722 -29.841  45.363  0.71  2.14           O 0
+ATOM   2236    O GLY H 184     -54.168 -32.738  40.864  0.74  1.07           O 0
+ATOM   2258   CD LYS H 185     -57.453 -34.029  44.129  0.00  0.00           C 0
+ATOM   2030  CG1 VAL H 163     -54.799 -30.471  43.074  0.00  0.00           C 0
+ATOM   2014   CG PRO H 161     -56.273 -32.170  38.128  0.00  0.00           C 0
+ATOM   2019    O LEU H 162     -57.371 -28.150  41.148  0.00  0.00           O 0
+ATOM   2259   CE LYS H 185     -57.969 -32.911  45.014  0.00  0.00           C 0
+ATOM   2284  OE1 GLU H 186B    -57.968 -35.387  40.669  0.82  1.07           O 0
+TER
+END

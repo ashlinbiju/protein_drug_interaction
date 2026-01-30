@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     3:
+HEADER 0  - Pocket Score                      : -0.0367
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.9434
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6469
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 14.2857
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.7143
+HEADER 9  - Pocket volume (Monte Carlo)       : 243.2796
+HEADER 10 - Pocket volume (convex hull)       : 5.0211
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1111
+ATOM    690  CG2 THR A  91      13.381  39.885   3.688  0.00  0.00           C 0
+ATOM    803  CE3 TRP B 106      11.044  42.765   3.043  0.00  0.00           C 0
+ATOM    796    O TRP B 106       8.725  38.700   0.930  0.00  0.00           O 0
+ATOM    689  OG1 THR A  91      13.092  40.911   5.856  0.60  2.14           O 0
+ATOM    699  NE2 GLN A  92      12.591  43.694   7.695  0.00  0.00           N 0
+ATOM    663    O ASN A  88      12.065  39.484   8.942  0.27  8.57           O 0
+ATOM    805  CZ3 TRP B 106      11.486  43.521   4.132  0.00  0.00           C 0
+ATOM    794   CA TRP B 106      10.881  39.742   0.782  0.00  0.00           C 0
+ATOM    661   CA ASN A  88      11.126  37.478   8.011  0.00  0.00           C 0
+ATOM    652    O ARG A  87      13.014  37.611   6.035  0.00  0.00           O 0
+ATOM    658  NH1 ARG A  87       9.904  35.777   2.111  0.56  4.37           N 0
+ATOM    660    N ASN A  88      11.670  36.323   7.295  0.00  0.00           N 0
+ATOM    219    O ASP A  29       9.549  33.684   7.108  0.40  5.36           O 0
+ATOM    664   CB ASN A  88      10.054  37.044   9.027  0.00  0.00           C 0
+ATOM    788    O LEU B 105      12.112  37.508   1.765  0.72  1.07           O 0
+ATOM    651    C ARG A  87      12.584  36.496   6.343  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     4:
+HEADER 0  - Pocket Score                      : 0.0879
+HEADER 1  - Drug Score                        : 0.0243
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.5778
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4307
+HEADER 5  - Mean B-factor of pocket residues  : 0.1694
+HEADER 6  - Hydrophobicity Score              : 35.5714
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 150.4707
+HEADER 10 - Pocket volume (convex hull)       : 4.8200
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 16.0000
+HEADER 13 - Number of apolar alpha sphere     :    17
+HEADER 14 - Proportion of apolar alpha sphere : 0.9444
+ATOM   3286    C ASN A 493       7.622  53.238  31.065  0.00  0.00           C 0
+ATOM   3288   CB ASN A 493       6.922  54.569  29.074  0.00  0.00           C 0
+ATOM   3292    N ILE A 494       7.973  52.021  30.669  0.00  0.00           N 0
+ATOM   3322   CD ARG A 497       3.083  52.194  32.959  0.00  0.00           C 0
+ATOM   3454  CE2 TYR A 511       1.136  47.482  30.829  0.00  0.00           C 0
+ATOM   3416   CG PRO A 507       3.740  47.788  35.693  0.00  0.00           C 0
+ATOM   3298  CG2 ILE A 494       7.810  48.345  31.657  0.00  0.00           C 0
+ATOM   3325  NH1 ARG A 497       0.898  50.558  32.192  0.63  2.19           N 0
+ATOM   3297  CG1 ILE A 494       7.145  49.448  29.494  0.00  0.00           C 0
+ATOM   3486  CG2 VAL A 515       2.790  46.185  27.986  0.00  0.00           C 0
+ATOM   3456   OH TYR A 511      -0.187  48.524  29.117  0.00  0.00           O 0
+ATOM   3484   CB VAL A 515       4.191  45.678  27.646  0.00  0.00           C 0
+ATOM   3485  CG1 VAL A 515       4.955  46.773  26.909  0.00  0.00           C 0
+ATOM   3452  CD2 TYR A 511       1.320  46.426  31.727  0.00  0.00           C 0
+ATOM   3462  CG1 ILE A 512       5.518  44.952  33.880  0.00  0.00           C 0
+ATOM   3458   CA ILE A 512       4.813  43.687  31.818  0.00  0.00           C 0
+TER
+END

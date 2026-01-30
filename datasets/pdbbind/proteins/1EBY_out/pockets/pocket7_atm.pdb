@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : -0.0837
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8966
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6060
+HEADER 5  - Mean B-factor of pocket residues  : 0.6455
+HEADER 6  - Hydrophobicity Score              : 29.1429
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 154.5812
+HEADER 10 - Pocket volume (convex hull)       : 2.6073
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3125
+ATOM    151  CD1 LEU A  19      25.923  35.467  21.856  0.00  0.00           C 0
+ATOM    102  CG2 THR A  12      26.798  33.835  18.423  0.00  0.00           C 0
+ATOM    105    C ILE A  13      22.662  35.253  18.830  0.00  0.00           C 0
+ATOM    115   CB LYS A  14      22.845  38.022  20.919  0.00  0.00           C 0
+ATOM    117   CD LYS A  14      23.896  39.505  22.651  0.00  0.00           C 0
+ATOM    513  OE2 GLU A  65      24.752  41.957  19.498  0.41  5.36           O 0
+ATOM    528    N GLY A  68      25.868  40.775  15.024  0.71  2.19           N 0
+ATOM     99    O THR A  12      24.954  35.293  15.689  0.39  1.07           O 0
+ATOM    111    N LYS A  14      22.157  36.427  19.184  0.00  0.00           N 0
+ATOM    523   CA CYS A  67      26.210  38.811  13.627  0.00  0.00           C 0
+ATOM    100   CB THR A  12      27.135  33.510  16.972  0.00  0.00           C 0
+ATOM    508    O GLU A  65      21.991  37.999  16.811  0.71  1.07           O 0
+ATOM    510   CG GLU A  65      22.927  41.585  18.027  0.00  0.00           C 0
+ATOM    522    N CYS A  67      24.882  38.381  14.066  0.69  1.09           N 0
+TER
+END

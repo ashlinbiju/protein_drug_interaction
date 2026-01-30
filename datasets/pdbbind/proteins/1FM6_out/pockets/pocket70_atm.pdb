@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    70:
+HEADER 0  - Pocket Score                      : -0.1294
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 4.1029
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6827
+HEADER 5  - Mean B-factor of pocket residues  : 0.1887
+HEADER 6  - Hydrophobicity Score              : -2.2000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.4000
+HEADER 9  - Pocket volume (Monte Carlo)       : 180.7134
+HEADER 10 - Pocket volume (convex hull)       : 0.5417
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1579
+ATOM   5803   OH TYR X 219       5.132  70.345  12.299  0.00  0.00           O 0
+ATOM   5899   CB ALA X 231       8.713  71.536  17.891  0.00  0.00           C 0
+ATOM   7062  OD2 ASP X 381       6.553  68.993  17.968  0.76  1.07           O 0
+ATOM   7051   CB ASP X 380       9.618  64.896  16.504  0.00  0.00           C 0
+ATOM   7053  OD1 ASP X 380       8.205  63.889  14.878  0.00  0.00           O 0
+ATOM   7063    N SER X 382       5.511  64.836  14.796  0.00  0.00           N 0
+ATOM   7052   CG ASP X 380       9.375  64.197  15.180  0.00  0.00           C 0
+ATOM   7054  OD2 ASP X 380      10.359  63.975  14.435  0.29  4.29           O 0
+ATOM   7068   OG SER X 382       7.208  63.707  12.860  0.61  1.07           O 0
+ATOM   5802   CZ TYR X 219       4.334  69.262  12.003  0.00  0.00           C 0
+ATOM   5800  CE1 TYR X 219       4.075  68.313  12.979  0.00  0.00           C 0
+ATOM   7067   CB SER X 382       5.920  64.151  12.486  0.00  0.00           C 0
+ATOM   7059   CB ASP X 381       5.213  67.425  16.775  0.00  0.00           C 0
+ATOM   7055    N ASP X 381       6.823  65.646  17.195  0.00  0.00           N 0
+TER
+END

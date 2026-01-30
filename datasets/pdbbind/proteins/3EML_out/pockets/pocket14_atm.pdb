@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : 0.0542
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8843
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6558
+HEADER 5  - Mean B-factor of pocket residues  : 0.2698
+HEADER 6  - Hydrophobicity Score              : -2.2000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.2000
+HEADER 9  - Pocket volume (Monte Carlo)       : 208.1914
+HEADER 10 - Pocket volume (convex hull)       : 3.2073
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.5000
+ATOM   2662   CG LYS A1147     -12.350   3.879  -0.732  0.00  0.00           C 0
+ATOM   2772   CB ALA A1160     -12.487   9.138   4.141  0.00  0.00           C 0
+ATOM   2697  OG1 THR A1151     -14.723   7.823   0.438  0.00  0.00           O 0
+ATOM   2664   CE LYS A1147     -14.042   2.153  -0.057  0.00  0.00           C 0
+ATOM   2671   CG ARG A1148      -9.321   7.010   3.295  0.00  0.00           C 0
+ATOM   2663   CD LYS A1147     -12.571   2.431  -0.327  0.00  0.00           C 0
+ATOM   2660    O LYS A1147     -12.112   7.134  -0.650  0.00  0.00           O 0
+ATOM   2666    N ARG A1148     -10.031   7.009   0.203  0.00  0.00           N 0
+ATOM   2659    C LYS A1147     -10.986   6.634  -0.644  0.00  0.00           C 0
+ATOM   2636    O ASN A1144      -7.751   4.759   1.027  0.00  0.00           O 0
+ATOM   2675  NH1 ARG A1148      -6.876   4.818   4.454  0.62  6.56           N 0
+ATOM   2661   CB LYS A1147     -10.886   4.154  -1.026  0.00  0.00           C 0
+ATOM   2637   CB ASN A1144      -6.198   1.865   1.636  0.00  0.00           C 0
+ATOM   2639  OD1 ASN A1144      -7.648  -0.040   1.589  0.47  8.57           O 0
+ATOM   2634   CA ASN A1144      -6.994   2.537   0.516  0.00  0.00           C 0
+ATOM   2667   CA ARG A1148     -10.244   8.088   1.160  0.00  0.00           C 0
+TER
+END

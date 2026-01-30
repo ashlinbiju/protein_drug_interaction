@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     5:
+HEADER 0  - Pocket Score                      : 0.0326
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.7965
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4598
+HEADER 5  - Mean B-factor of pocket residues  : 0.0698
+HEADER 6  - Hydrophobicity Score              : 0.0000
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 4.8889
+HEADER 9  - Pocket volume (Monte Carlo)       : 150.3758
+HEADER 10 - Pocket volume (convex hull)       : 5.6126
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.3600
+ATOM   1560   CG GLU E 203      22.605  -3.007   3.512  0.00  0.00           C 0
+ATOM   1561   CD GLU E 203      22.768  -1.514   3.650  0.00  0.00           C 0
+ATOM   1784  OE1 GLU E 230      16.531  -4.683   5.405  0.00  0.00           O 0
+ATOM   1785  OE2 GLU E 230      16.881  -4.044   7.473  0.00  0.00           O 0
+ATOM   1570  CD1 TYR E 204      17.837  -3.012   0.968  0.00  0.00           C 0
+ATOM   1572  CE1 TYR E 204      17.198  -3.416   2.143  0.00  0.00           C 0
+ATOM   1562  OE1 GLU E 203      22.373  -0.729   2.795  0.00  0.00           O 0
+ATOM   1547  CG2 THR E 201      19.727   1.699   0.516  0.00  0.00           C 0
+ATOM   1559   CB GLU E 203      21.628  -3.457   2.394  0.00  0.00           C 0
+ATOM   1825   CG PRO E 236      20.750  -5.542   6.542  0.00  0.00           C 0
+ATOM    977  NH1 ARG E 133      17.793  -1.161   9.973  0.52  7.66           N 0
+ATOM   1563  OE2 GLU E 203      23.392  -1.143   4.769  0.00  0.00           O 0
+ATOM   1295  OE2 GLU E 170      17.111   2.369   5.672  0.00  0.00           O 0
+ATOM   1294  OE1 GLU E 170      15.390   1.247   4.744  0.90  2.14           O 0
+ATOM    941  CE1 PHE E 129      16.242   0.943   8.962  0.00  0.00           C 0
+ATOM   1275   CB LYS E 168      14.892   0.089   1.276  0.00  0.00           C 0
+TER
+END

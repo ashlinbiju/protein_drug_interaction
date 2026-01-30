@@ -1,0 +1,60 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     1:
+HEADER 0  - Pocket Score                      : 0.4441
+HEADER 1  - Drug Score                        : 0.8453
+HEADER 2  - Number of alpha spheres           :    74
+HEADER 3  - Mean alpha-sphere radius          : 3.8801
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4586
+HEADER 5  - Mean B-factor of pocket residues  : 0.2699
+HEADER 6  - Hydrophobicity Score              : 34.0000
+HEADER 7  - Polarity Score                    :    10
+HEADER 8  - Amino Acid based volume Score     : 4.8125
+HEADER 9  - Pocket volume (Monte Carlo)       : 361.2729
+HEADER 10 - Pocket volume (convex hull)       : 81.2038
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 44.9362
+HEADER 13 - Number of apolar alpha sphere     :    47
+HEADER 14 - Proportion of apolar alpha sphere : 0.6351
+ATOM    776  NH1 ARG A  96       2.935   3.799 -13.242  0.41  5.47           N 0
+ATOM    772   CG ARG A  96       0.425   4.823 -15.030  0.00  0.00           C 0
+ATOM    784  CG2 THR A  97       0.430   8.987 -15.016  0.00  0.00           C 0
+ATOM    738    O GLU A  92       4.581   4.530 -17.103  0.48  1.07           O 0
+ATOM    940  CD1 ILE A 116       2.304  14.954 -15.217  0.00  0.00           C 0
+ATOM    783  OG1 THR A  97       1.666  10.074 -16.782  0.46  4.29           O 0
+ATOM    787    C SER A  98       1.105  12.580 -19.775  0.00  0.00           C 0
+ATOM    799    N ARG A 100       4.552  13.171 -20.784  0.74  1.09           N 0
+ATOM    724  CD1 LEU A  90       7.888  10.906 -19.547  0.00  0.00           C 0
+ATOM    752    N SER A  94       4.589   7.449 -18.420  0.52  6.56           N 0
+ATOM    716  CE2 PHE A  89       7.916  10.395 -12.491  0.00  0.00           C 0
+ATOM    737    C GLU A  92       5.676   4.981 -16.770  0.00  0.00           C 0
+ATOM    717   CZ PHE A  89       7.520   9.716 -11.349  0.00  0.00           C 0
+ATOM   1006  CG2 VAL A 124       2.889  12.039 -13.256  0.00  0.00           C 0
+ATOM    775   CZ ARG A  96       2.097   4.299 -12.348  0.00  0.00           C 0
+ATOM    777  NH2 ARG A  96       2.551   4.718 -11.172  0.66  3.28           N 0
+ATOM    997  CE2 TYR A 123       0.430   8.037 -11.081  0.00  0.00           C 0
+ATOM   1065  NH1 ARG A 131       8.732   5.462 -10.070  0.69  4.37           N 0
+ATOM    742  OE1 GLU A  92       8.474   3.001 -13.151  0.62  7.50           O 0
+ATOM    739   CB GLU A  92       7.459   3.785 -15.535  0.00  0.00           C 0
+ATOM   1005  CG1 VAL A 124       5.012  13.084 -12.618  0.00  0.00           C 0
+ATOM    715  CE1 PHE A  89       8.219   8.580 -10.945  0.00  0.00           C 0
+ATOM   1031   CB GLU A 127       5.114   8.774  -8.898  0.00  0.00           C 0
+ATOM   1032   CG GLU A 127       3.763   8.084  -8.750  0.00  0.00           C 0
+ATOM    921  CD2 PHE A 114       6.461  15.986 -17.257  0.00  0.00           C 0
+ATOM    920  CD1 PHE A 114       8.810  16.177 -16.813  0.00  0.00           C 0
+ATOM    923  CE2 PHE A 114       6.173  16.348 -15.951  0.00  0.00           C 0
+ATOM    922  CE1 PHE A 114       8.535  16.544 -15.497  0.00  0.00           C 0
+ATOM    710    O PHE A  89       8.437   7.413 -15.614  0.51  5.36           O 0
+ATOM    924   CZ PHE A 114       7.209  16.629 -15.063  0.00  0.00           C 0
+ATOM    722   CB LEU A  90      10.010   9.977 -18.590  0.00  0.00           C 0
+ATOM   1179  CD2 LEU A 144      11.557  12.067 -14.197  0.00  0.00           C 0
+ATOM    909  CG2 THR A 112      12.989  12.869 -19.206  0.00  0.00           C 0
+ATOM    714  CD2 PHE A  89       9.016   9.935 -13.229  0.00  0.00           C 0
+ATOM   1178  CD1 LEU A 144      10.893  13.461 -12.228  0.00  0.00           C 0
+ATOM    919   CG PHE A 114       7.780  15.893 -17.706  0.00  0.00           C 0
+ATOM    719   CA LEU A  90       9.251   8.993 -17.685  0.00  0.00           C 0
+ATOM    721    O LEU A  90       7.462   7.833 -18.798  0.00  0.00           O 0
+TER
+END

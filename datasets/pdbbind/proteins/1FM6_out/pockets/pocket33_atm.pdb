@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    33:
+HEADER 0  - Pocket Score                      : -0.0237
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 3.9286
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6148
+HEADER 5  - Mean B-factor of pocket residues  : 0.1434
+HEADER 6  - Hydrophobicity Score              : -1.5000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 189.4098
+HEADER 10 - Pocket volume (convex hull)       : 3.2100
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 11.0000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.6000
+ATOM   3144    O LEU D 379       9.738 -14.564  -8.464  0.62  3.21           O 0
+ATOM   1953   CD LYS D 230      10.340 -17.033  -6.185  0.00  0.00           C 0
+ATOM   3153   CB ASP D 380      11.160 -16.040 -11.689  0.00  0.00           C 0
+ATOM   3150   CA ASP D 380      11.562 -15.521 -10.296  0.00  0.00           C 0
+ATOM   1980   CG ARG D 234       7.038 -20.467  -5.880  0.00  0.00           C 0
+ATOM   1954   CE LYS D 230       8.970 -16.579  -5.674  0.00  0.00           C 0
+ATOM   1982   NE ARG D 234       5.158 -18.877  -6.128  0.00  0.00           N 0
+ATOM   1952   CG LYS D 230      10.529 -18.522  -5.961  0.00  0.00           C 0
+ATOM   1985  NH2 ARG D 234       4.647 -16.673  -6.552  0.00  0.00           N 0
+ATOM   1956    N ALA D 231      11.670 -21.723  -7.951  0.00  0.00           N 0
+ATOM   3164  OD2 ASP D 381      13.787 -20.248  -9.568  0.69  2.14           O 0
+ATOM   1951   CB LYS D 230      11.932 -19.006  -6.309  0.00  0.00           C 0
+ATOM   1960   CB ALA D 231      11.732 -22.878 -10.106  0.00  0.00           C 0
+ATOM   1957   CA ALA D 231      10.911 -22.586  -8.849  0.00  0.00           C 0
+ATOM   1950    O LYS D 230      10.110 -21.686  -6.316  0.00  0.00           O 0
+TER
+END

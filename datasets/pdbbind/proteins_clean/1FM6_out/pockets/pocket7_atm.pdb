@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : -0.0501
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 3.7397
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5089
+HEADER 5  - Mean B-factor of pocket residues  : 0.2648
+HEADER 6  - Hydrophobicity Score              : 22.5714
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.2857
+HEADER 9  - Pocket volume (Monte Carlo)       : 233.6130
+HEADER 10 - Pocket volume (convex hull)       : 11.5401
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.2083
+ATOM   1183  OE1 GLU A 388      -5.855   8.009  -0.839  0.00  0.00           O 0
+ATOM    439   CB GLU A 291      -5.230  15.357  -0.031  0.00  0.00           C 0
+ATOM    444    N LEU A 292      -4.612  13.374   2.561  0.00  0.00           N 0
+ATOM    411    O HIS A 288      -2.002  13.797   0.354  0.55  2.14           O 0
+ATOM    437    C GLU A 291      -5.640  14.080   2.102  0.00  0.00           C 0
+ATOM    438    O GLU A 291      -6.802  13.680   2.156  0.00  0.00           O 0
+ATOM    445   CA LEU A 292      -4.784  12.069   3.192  0.00  0.00           C 0
+ATOM    449   CG LEU A 292      -2.596  10.654   2.604  0.00  0.00           C 0
+ATOM   1212  CD1 LEU A 392      -0.253  10.199  -1.048  0.00  0.00           C 0
+ATOM    414  ND1 HIS A 288      -2.980  14.196  -4.147  0.00  0.00           N 0
+ATOM    442  OE1 GLU A 291      -5.483  16.227  -2.850  0.73  4.29           O 0
+ATOM   1213  CD2 LEU A 392      -0.234  10.445  -3.536  0.00  0.00           C 0
+ATOM   1242   NZ LYS A 395      -2.248   9.673  -6.470  0.00  0.00           N 0
+ATOM   1211   CG LEU A 392      -0.091   9.473  -2.372  0.00  0.00           C 0
+ATOM    451  CD2 LEU A 292      -3.249   9.294   2.391  0.00  0.00           C 0
+ATOM    412   CB HIS A 288      -1.134  13.848  -2.474  0.00  0.00           C 0
+ATOM   1180   CB GLU A 388      -4.481   5.340  -0.742  0.00  0.00           C 0
+ATOM   1179    O GLU A 388      -1.561   6.240  -1.616  0.60  2.14           O 0
+ATOM   1205   CB ALA A 391      -0.968   4.594  -5.043  0.00  0.00           C 0
+ATOM   1177   CA GLU A 388      -3.237   4.568  -1.213  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : 0.0028
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9366
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6758
+HEADER 5  - Mean B-factor of pocket residues  : 0.0247
+HEADER 6  - Hydrophobicity Score              : 18.3333
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 169.3622
+HEADER 10 - Pocket volume (convex hull)       : 1.9488
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1333
+ATOM   1556  NH1 ARG B  87      -8.959  27.186  19.044  0.00  0.00           N 0
+ATOM     34    O LEU A   5     -11.261  29.011  19.246  0.00  0.00           O 0
+ATOM     42    O TRP A   6      -7.989  29.991  17.290  0.63  7.50           O 0
+ATOM     40   CA TRP A   6     -10.138  30.992  17.667  0.00  0.00           C 0
+ATOM   1559   CA ASN B  88     -13.313  23.870  15.714  0.00  0.00           C 0
+ATOM     49  CE3 TRP A   6     -11.482  31.331  14.562  0.00  0.00           C 0
+ATOM   1588  CG2 THR B  91     -14.545  28.874  14.898  0.00  0.00           C 0
+ATOM     51  CZ3 TRP A   6     -12.324  31.011  13.540  0.00  0.00           C 0
+ATOM   1558    N ASN B  88     -13.099  23.761  17.122  0.00  0.00           N 0
+ATOM   1043    O ASP B  29     -10.610  22.149  17.981  0.47  5.36           O 0
+ATOM   1550    O ARG B  87     -13.867  25.850  17.439  0.00  0.00           O 0
+ATOM   1549    C ARG B  87     -13.431  24.800  17.879  0.00  0.00           C 0
+ATOM   1587  OG1 THR B  91     -13.662  28.843  17.213  0.83  2.14           O 0
+ATOM   1562   CB ASN B  88     -12.754  22.671  14.951  0.00  0.00           C 0
+TER
+END

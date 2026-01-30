@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    18:
+HEADER 0  - Pocket Score                      : -0.0976
+HEADER 1  - Drug Score                        : 0.0011
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 3.9714
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5248
+HEADER 5  - Mean B-factor of pocket residues  : 0.3919
+HEADER 6  - Hydrophobicity Score              : 5.3750
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 365.0113
+HEADER 10 - Pocket volume (convex hull)       : 12.2391
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.2917
+ATOM   6020  NH1 ARG B 264      36.058  57.823 175.201  0.53  9.84           N 0
+ATOM   6655   CB LYS B 331      34.749  62.209 173.673  0.00  0.00           C 0
+ATOM   6035  OE1 GLU B 265      31.732  56.800 178.547  0.72  9.64           O 0
+ATOM   6656   CG LYS B 331      33.638  63.195 174.067  0.00  0.00           C 0
+ATOM   6011    N ARG B 264      31.158  55.661 175.415  0.00  0.00           N 0
+ATOM   6015   CB ARG B 264      33.534  55.534 175.997  0.00  0.00           C 0
+ATOM   6657   CD LYS B 331      32.207  62.699 173.742  0.00  0.00           C 0
+ATOM   6005   CA PRO B 263      28.968  56.460 174.855  0.00  0.00           C 0
+ATOM   6036  OE2 GLU B 265      29.851  57.502 179.349  0.63  9.64           O 0
+ATOM   6639  CG1 VAL B 329      33.840  57.323 172.281  0.00  0.00           C 0
+ATOM   6008   CB PRO B 263      27.749  56.447 175.754  0.00  0.00           C 0
+ATOM   6004    N PRO B 263      28.399  56.585 173.516  0.00  0.00           N 0
+ATOM   5998    O ILE B 262      30.109  57.161 172.139  0.64  3.21           O 0
+ATOM   6647  OG1 THR B 330      30.586  61.046 170.130  0.59  3.21           O 0
+ATOM   6658   CE LYS B 331      31.244  63.740 173.105  0.00  0.00           C 0
+ATOM   6010   CD PRO B 263      26.988  56.950 173.640  0.00  0.00           C 0
+ATOM   5992  OE1 GLU B 261      27.955  61.697 168.478  0.73  4.29           O 0
+ATOM   5989   CB GLU B 261      26.337  59.458 168.866  0.00  0.00           C 0
+ATOM   5987    C GLU B 261      27.003  57.291 169.764  0.00  0.00           C 0
+TER
+END

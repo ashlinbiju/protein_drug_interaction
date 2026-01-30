@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : -0.0286
+HEADER 1  - Drug Score                        : 0.0057
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.0005
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5418
+HEADER 5  - Mean B-factor of pocket residues  : 0.2840
+HEADER 6  - Hydrophobicity Score              : 20.1429
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 217.9936
+HEADER 10 - Pocket volume (convex hull)       : 3.7277
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 11.0000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.6667
+ATOM   1108    O LYS B 145      15.385   8.361   1.687  0.00  0.00           O 0
+ATOM   1120   SD MET B 146      13.646   7.019   5.118  0.00  0.00           S 0
+ATOM   1102   CB PRO B 144      16.729   3.634  -0.339  0.00  0.00           C 0
+ATOM   1119   CG MET B 146      15.411   6.998   5.402  0.00  0.00           C 0
+ATOM   1177   CB LYS B 155      11.367   6.959   2.274  0.00  0.00           C 0
+ATOM   1087  CZ3 TRP B 142      14.339   3.904  -3.914  0.00  0.00           C 0
+ATOM   1088  CH2 TRP B 142      13.291   3.034  -4.259  0.00  0.00           C 0
+ATOM   1179   CD LYS B 155       9.471   5.352   2.653  0.00  0.00           C 0
+ATOM   1105    N LYS B 145      17.120   6.821   0.316  0.00  0.00           N 0
+ATOM   1178   CG LYS B 155       9.865   6.804   2.398  0.00  0.00           C 0
+ATOM   1194   CG ARG B 157      12.366   7.080  -5.085  0.00  0.00           C 0
+ATOM   1176    O LYS B 155      10.727   9.295   0.298  0.45  5.36           O 0
+ATOM   1185    O VAL B 156      14.595   7.834  -1.497  0.00  0.00           O 0
+ATOM   1184    C VAL B 156      13.887   8.705  -2.008  0.00  0.00           C 0
+ATOM   1175    C LYS B 155      11.796   8.968   0.816  0.00  0.00           C 0
+TER
+END

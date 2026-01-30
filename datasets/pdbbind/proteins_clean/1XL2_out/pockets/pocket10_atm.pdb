@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    10:
+HEADER 0  - Pocket Score                      : -0.1263
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 4.3653
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5361
+HEADER 5  - Mean B-factor of pocket residues  : 0.0901
+HEADER 6  - Hydrophobicity Score              : 25.6250
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 3.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 322.0736
+HEADER 10 - Pocket volume (convex hull)       : 9.1333
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.0952
+ATOM    377   CA GLY A  48      23.184   0.153  26.131  0.00  0.00           C 0
+ATOM    228  OD2 ASP A  29      22.916   6.828  20.807  0.00  0.00           O 0
+ATOM    376    N GLY A  48      24.477   0.795  25.892  0.60  4.37           N 0
+ATOM    379    O GLY A  48      23.195  -0.761  23.878  0.68  5.36           O 0
+ATOM    236  OD2 ASP A  30      27.667   4.539  21.412  0.00  0.00           O 0
+ATOM    372   CB ILE A  47      27.417   0.781  24.713  0.00  0.00           C 0
+ATOM    375  CD1 ILE A  47      28.140  -0.754  22.798  0.00  0.00           C 0
+ATOM    221    N ASP A  29      24.305   5.025  17.469  0.00  0.00           N 0
+ATOM    225   CB ASP A  29      24.722   6.663  19.260  0.00  0.00           C 0
+ATOM    215    O GLY A  27      20.909   3.473  16.289  0.00  0.00           O 0
+ATOM    217   CA ALA A  28      23.645   3.317  15.835  0.00  0.00           C 0
+ATOM    250  CG2 VAL A  32      29.445  -0.205  18.890  0.00  0.00           C 0
+ATOM    233   CB ASP A  30      28.842   4.174  19.382  0.00  0.00           C 0
+ATOM    232    O ASP A  30      28.109   2.682  16.708  0.00  0.00           O 0
+ATOM    220   CB ALA A  28      24.737   2.378  15.317  0.00  0.00           C 0
+ATOM    229    N ASP A  30      26.987   4.933  17.916  0.00  0.00           N 0
+ATOM    647  CD1 ILE A  84      26.560  -0.636  15.797  0.00  0.00           C 0
+TER
+END

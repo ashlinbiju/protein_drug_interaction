@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     5:
+HEADER 0  - Pocket Score                      : -0.0824
+HEADER 1  - Drug Score                        : 0.0079
+HEADER 2  - Number of alpha spheres           :    29
+HEADER 3  - Mean alpha-sphere radius          : 4.1582
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5528
+HEADER 5  - Mean B-factor of pocket residues  : 0.5765
+HEADER 6  - Hydrophobicity Score              : 28.2000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.9000
+HEADER 9  - Pocket volume (Monte Carlo)       : 414.7474
+HEADER 10 - Pocket volume (convex hull)       : 31.3456
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 13.0000
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.4828
+ATOM    479  CG2 ILE A  62      12.462  37.884  20.179  0.00  0.00           C 0
+ATOM    300   CD PRO A  39      10.653  37.188  26.636  0.00  0.00           C 0
+ATOM    299   CG PRO A  39      10.165  38.601  26.929  0.00  0.00           C 0
+ATOM    480  CD1 ILE A  62       9.878  38.035  21.628  0.00  0.00           C 0
+ATOM    129   CA GLY A  16      16.903  37.138  25.247  0.00  0.00           C 0
+ATOM    293  CD2 LEU A  38      12.602  34.612  23.940  0.00  0.00           C 0
+ATOM    128    N GLY A  16      17.283  37.207  23.849  0.68  5.47           N 0
+ATOM    125  CG1 ILE A  15      15.918  35.661  21.251  0.00  0.00           C 0
+ATOM    488  CD2 LEU A  63      16.686  44.320  20.794  0.00  0.00           C 0
+ATOM    117   CD LYS A  14      21.850  38.436  23.142  0.00  0.00           C 0
+ATOM    504  OE1 GLU A  65      22.961  42.613  20.002  0.34  9.64           O 0
+ATOM    119   NZ LYS A  14      23.231  39.878  24.658  0.75  9.84           N 0
+ATOM    118   CE LYS A  14      22.264  38.744  24.575  0.00  0.00           C 0
+ATOM    132    N GLY A  17      19.196  37.542  25.911  0.72  6.56           N 0
+ATOM    485   CB LEU A  63      15.020  42.613  20.088  0.00  0.00           C 0
+ATOM    484    O LEU A  63      15.855  39.679  20.095  0.72  3.21           O 0
+ATOM    114    O LYS A  14      19.829  37.856  20.060  0.00  0.00           O 0
+ATOM    486   CG LEU A  63      16.433  43.159  19.843  0.00  0.00           C 0
+ATOM    501   CB GLU A  65      21.831  40.464  18.293  0.00  0.00           C 0
+ATOM    497    N GLU A  65      19.698  39.530  17.629  0.00  0.00           N 0
+ATOM    481    N LEU A  63      13.294  40.924  19.675  0.00  0.00           N 0
+ATOM    467    O GLN A  61       9.649  42.092  20.112  0.42  9.64           O 0
+ATOM    474   CA ILE A  62      11.112  39.881  19.468  0.00  0.00           C 0
+TER
+END

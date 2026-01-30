@@ -1,0 +1,47 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     6:
+HEADER 0  - Pocket Score                      : 0.0963
+HEADER 1  - Drug Score                        : 0.0038
+HEADER 2  - Number of alpha spheres           :    29
+HEADER 3  - Mean alpha-sphere radius          : 3.8171
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4682
+HEADER 5  - Mean B-factor of pocket residues  : 0.1877
+HEADER 6  - Hydrophobicity Score              : 43.9167
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.2500
+HEADER 9  - Pocket volume (Monte Carlo)       : 333.7570
+HEADER 10 - Pocket volume (convex hull)       : 32.0568
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 10.4615
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.4483
+ATOM   2047  CD2ALEU B 450      37.337   7.896 -20.183  0.00  0.00           C 0
+ATOM   2284  NH1AARG B 490      40.783  10.815 -15.750  0.00  0.00           N 0
+ATOM   2756  NE2 HIS B 562      38.253   6.461 -17.610  0.25  6.56           N 0
+ATOM   2039    OALEU B 450      40.333   8.683 -23.078  0.00  0.00           O 0
+ATOM   2043   CGALEU B 450      37.510   8.642 -21.489  0.00  0.00           C 0
+ATOM   2405   CB PHE B 506      36.917  12.003 -17.756  0.00  0.00           C 0
+ATOM   2261   CB GLU B 489      44.269  17.517 -20.818  0.00  0.00           C 0
+ATOM   2266    NAARG B 490      43.010  16.091 -18.121  0.54  1.09           N 0
+ATOM   2262   CG GLU B 489      44.697  17.091 -22.196  0.00  0.00           C 0
+ATOM   2294   CD PRO B 491      45.742  16.827 -17.223  0.00  0.00           C 0
+ATOM   2258   CA GLU B 489      42.921  16.953 -20.365  0.00  0.00           C 0
+ATOM   2274   CBAARG B 490      43.547  14.741 -16.175  0.00  0.00           C 0
+ATOM   2280   NEAARG B 490      42.752  11.916 -15.277  0.48  3.28           N 0
+ATOM   2307   SG CYS B 493      39.119  18.052 -17.211  0.00  0.00           S 0
+ATOM   2402   CA PHE B 506      36.847  12.949 -16.537  0.00  0.00           C 0
+ATOM   2268   CAAARG B 490      42.927  16.060 -16.665  0.00  0.00           C 0
+ATOM   2286  NH2AARG B 490      40.864  12.329 -14.035  0.71  2.19           N 0
+ATOM   2282   CZAARG B 490      41.466  11.687 -15.023  0.00  0.00           C 0
+ATOM   2368  CG2 ILE B 501      39.156  15.288 -11.792  0.00  0.00           C 0
+ATOM   2306   CB CYS B 493      39.607  18.726 -15.579  0.00  0.00           C 0
+ATOM   2062   CB ALA B 452      42.530  15.042 -23.988  0.00  0.00           C 0
+ATOM   2248  CG2 ILE B 487      38.182  13.803 -22.284  0.00  0.00           C 0
+ATOM   2058    N ALA B 452      41.538  12.888 -24.580  0.00  0.00           N 0
+ATOM   2412    N CYS B 507      36.547  15.163 -17.511  0.87  1.09           N 0
+ATOM   2253    O VAL B 488      40.225  16.370 -20.046  0.69  4.29           O 0
+TER
+END

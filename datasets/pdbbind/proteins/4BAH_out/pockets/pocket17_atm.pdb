@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    17:
+HEADER 0  - Pocket Score                      : -0.0640
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.8982
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6076
+HEADER 5  - Mean B-factor of pocket residues  : 0.5728
+HEADER 6  - Hydrophobicity Score              : -9.6000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.4000
+HEADER 9  - Pocket volume (Monte Carlo)       : 173.2651
+HEADER 10 - Pocket volume (convex hull)       : 2.9321
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1333
+ATOM   1406  OD1 ASN B 179       8.400 -13.495  13.679  0.53  3.21           O 0
+ATOM   1405   CG ASN B 179       8.080 -13.971  14.768  0.00  0.00           C 0
+ATOM   1443   CA GLY B 185       2.342 -15.306  12.216  0.00  0.00           C 0
+ATOM   1407  ND2 ASN B 179       8.576 -15.126  15.202  0.39  8.75           N 0
+ATOM   1437    O THR B 183       5.506 -19.726  14.918  0.00  0.00           O 0
+ATOM   1451   CG GLN B 186       5.717 -12.729   9.979  0.00  0.00           C 0
+ATOM   1445    O GLY B 185       3.575 -13.472  13.152  0.84  2.14           O 0
+ATOM   1419    O LYS B 181       5.754 -15.810  17.257  0.53  1.07           O 0
+ATOM   1454  NE2 GLN B 186       7.891 -12.974   8.965  0.00  0.00           N 0
+ATOM   1452   CD GLN B 186       6.577 -13.028   8.776  0.00  0.00           C 0
+ATOM   1444    C GLY B 185       2.970 -13.922  12.171  0.00  0.00           C 0
+ATOM   1453  OE1 GLN B 186       6.089 -13.349   7.684  0.12  8.57           O 0
+ATOM   1446    N GLN B 186       2.881 -13.265  11.006  0.00  0.00           N 0
+TER
+END

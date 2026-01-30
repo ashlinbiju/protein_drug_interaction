@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    15:
+HEADER 0  - Pocket Score                      : -0.0744
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 4.0323
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5400
+HEADER 5  - Mean B-factor of pocket residues  : 0.6903
+HEADER 6  - Hydrophobicity Score              : 24.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.6250
+HEADER 9  - Pocket volume (Monte Carlo)       : 235.9822
+HEADER 10 - Pocket volume (convex hull)       : 9.5909
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.4545
+ATOM   4414    O LEU B 278      34.478 -89.662 213.779  0.00  0.00           O 0
+ATOM   4417  CD1 LEU B 278      30.058 -87.361 214.072  0.00  0.00           C 0
+ATOM   4415   CB LEU B 278      32.207 -88.401 214.753  0.00  0.00           C 0
+ATOM    119  CD2 LEU A  26      32.879 -83.390 208.691  0.00  0.00           C 0
+ATOM   4432  OD1 ASP B 280      33.516 -91.949 210.595  0.00  0.00           O 0
+ATOM   4433  OD2 ASP B 280      32.483 -91.596 212.500  0.55  7.50           O 0
+ATOM   4445   NE ARG B 282      38.372 -87.041 207.482  0.75  5.47           N 0
+ATOM    100  CG2 THR A  24      37.613 -84.080 208.857  0.00  0.00           C 0
+ATOM   4448  NH2 ARG B 282      37.820 -86.146 205.434  0.00  6.56           N 0
+ATOM   4416   CG LEU B 278      31.093 -87.445 215.189  0.00  0.00           C 0
+ATOM   4400    O THR B 276      33.586 -84.319 215.803  0.21  1.07           O 0
+ATOM   4438    N ARG B 282      37.963 -89.937 211.596  0.79  1.09           N 0
+ATOM   4443   CG ARG B 282      38.537 -87.863 209.828  0.00  0.00           C 0
+ATOM   4441    O ARG B 282      37.047 -87.990 213.404  0.44  2.14           O 0
+ATOM    118  CD1 LEU A  26      31.741 -82.731 210.808  0.00  0.00           C 0
+ATOM   4435   CA GLY B 281      37.326 -91.745 210.086  0.00  0.00           C 0
+ATOM   4464   CB ALA B 284      35.721 -83.530 212.348  0.00  0.00           C 0
+TER
+END

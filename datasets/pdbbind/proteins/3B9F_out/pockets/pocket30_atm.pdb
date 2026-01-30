@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    30:
+HEADER 0  - Pocket Score                      : -0.0238
+HEADER 1  - Drug Score                        : 0.0010
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.9982
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5261
+HEADER 5  - Mean B-factor of pocket residues  : 0.1878
+HEADER 6  - Hydrophobicity Score              : 16.4444
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.7778
+HEADER 9  - Pocket volume (Monte Carlo)       : 215.2068
+HEADER 10 - Pocket volume (convex hull)       : 7.6680
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.3684
+ATOM   2383   CA GLY H 219     -25.760   2.339 -40.175  0.00  0.00           C 0
+ATOM   5171  CG2 THR I 352     -25.044   4.003 -35.410  0.00  0.00           C 0
+ATOM   2410  NH2 ARG H 221A    -25.717  -0.736 -38.496  0.50  8.75           N 0
+ATOM   1710  OE2 GLU H 146     -23.541  -0.854 -40.292  0.57  8.57           O 0
+ATOM   2164   CB GLU H 192     -18.898   7.388 -41.083  0.00  0.00           C 0
+ATOM   1705    O GLU H 146     -19.255   1.105 -41.968  0.55  6.43           O 0
+ATOM   2167  OE1 GLU H 192     -17.614   5.640 -39.247  0.30  7.50           O 0
+ATOM   2159   SG CYS H 191     -21.618   5.253 -43.911  0.00  0.00           S 0
+ATOM   1707   CG GLU H 146     -22.506   0.735 -41.725  0.00  0.00           C 0
+ATOM   1717  CG2 THR H 147     -19.397  -1.839 -40.997  0.00  0.00           C 0
+ATOM   2391   SG CYS H 220     -23.401   4.844 -43.027  0.00  0.00           S 0
+ATOM   5170  OG1 THR I 352     -25.653   5.335 -37.325  0.50  2.14           O 0
+ATOM   5175    O PHE I 353     -22.700   8.460 -37.586  0.58  7.50           O 0
+ATOM   2385    O GLY H 219     -26.185   4.375 -41.350  0.00  0.00           O 0
+ATOM   5169   CB THR I 352     -24.906   5.347 -36.104  0.00  0.00           C 0
+ATOM   2160    N GLU H 192     -20.788   7.910 -42.542  0.70  1.09           N 0
+TER
+END

@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    12:
+HEADER 0  - Pocket Score                      : 0.0908
+HEADER 1  - Drug Score                        : 0.0160
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.8729
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5004
+HEADER 5  - Mean B-factor of pocket residues  : 0.1493
+HEADER 6  - Hydrophobicity Score              : 31.6667
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 106.3139
+HEADER 10 - Pocket volume (convex hull)       : 1.0150
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 17.0000
+HEADER 13 - Number of apolar alpha sphere     :    18
+HEADER 14 - Proportion of apolar alpha sphere : 0.7826
+ATOM   1526   CB PRO A 409      12.757  64.074  78.460  0.00  0.00           C 0
+ATOM   1523   CA PRO A 409      12.789  62.974  79.499  0.00  0.00           C 0
+ATOM   1550  CD1 ILE A 412      16.198  61.790  82.365  0.00  0.00           C 0
+ATOM   1884  CG1AILE A 450      18.712  66.501  83.219  0.00  0.00           C 0
+ATOM   1913  CD1 LEU A 453      18.097  64.922  77.825  0.00  0.00           C 0
+ATOM   1911   CB LEU A 453      17.643  67.208  76.922  0.00  0.00           C 0
+ATOM   1920   CG GLU A 454      15.105  70.468  79.490  0.00  0.00           C 0
+ATOM   1876   CAAILE A 450      19.240  67.911  81.237  0.00  0.00           C 0
+ATOM   1886  CG2AILE A 450      17.569  68.723  82.913  0.00  0.00           C 0
+ATOM   1557  OD1 ASN A 413      12.375  66.184  83.644  0.60  1.07           O 0
+ATOM   1549  CG2 ILE A 412      14.619  63.187  84.617  0.00  0.00           C 0
+ATOM   1547   CB ILE A 412      14.023  62.205  83.610  0.00  0.00           C 0
+ATOM   1880    OAILE A 450      18.163  69.608  79.910  0.00  0.00           O 0
+ATOM   1558  ND2 ASN A 413      11.409  66.430  81.673  0.69  7.66           N 0
+ATOM   1923  OE2 GLU A 454      14.021  70.040  81.557  0.65  2.14           O 0
+TER
+END

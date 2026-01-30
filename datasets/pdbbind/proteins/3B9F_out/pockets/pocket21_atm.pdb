@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    21:
+HEADER 0  - Pocket Score                      : 0.0159
+HEADER 1  - Drug Score                        : 0.0070
+HEADER 2  - Number of alpha spheres           :    32
+HEADER 3  - Mean alpha-sphere radius          : 4.1295
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5510
+HEADER 5  - Mean B-factor of pocket residues  : 0.1140
+HEADER 6  - Hydrophobicity Score              : 36.3333
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 5.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 271.0387
+HEADER 10 - Pocket volume (convex hull)       : 10.6646
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 12.0000
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.4062
+ATOM   2495  NE2 HIS H 230     -39.756  20.593 -43.089  0.76  2.19           N 0
+ATOM   1561    O ALA H 129     -41.352  22.467 -49.048  0.58  2.14           O 0
+ATOM   1585    O LEU H 130     -42.002  18.321 -48.520  0.43  9.64           O 0
+ATOM   2523  NH1 ARG H 233     -43.843  20.353 -41.210  0.29  5.47           N 0
+ATOM   1589  CD2 LEU H 130     -38.955  19.275 -45.868  0.00  0.00           C 0
+ATOM   1586   CB LEU H 130     -39.686  19.747 -48.217  0.00  0.00           C 0
+ATOM   1567   CB ALA H 129A    -45.048  24.558 -48.903  0.00  0.00           C 0
+ATOM   1564   CA ALA H 129A    -43.863  23.603 -49.084  0.00  0.00           C 0
+ATOM   2510  CD2 PHE H 232     -40.372  26.188 -43.540  0.00  0.00           C 0
+ATOM   1563    N ALA H 129A    -42.608  24.333 -48.944  0.00  0.00           N 0
+ATOM   2494  CE1 HIS H 230     -39.155  21.765 -43.210  0.00  0.00           C 0
+ATOM   1562   CB ALA H 129     -40.012  24.963 -47.327  0.00  0.00           C 0
+ATOM   1534    O ARG H 126     -42.949  27.142 -48.040  0.67  1.07           O 0
+ATOM   2521   NE ARG H 233     -42.094  21.537 -40.311  0.00  0.00           N 0
+ATOM   2512  CE2 PHE H 232     -41.317  27.190 -43.391  0.00  0.00           C 0
+ATOM   1536   CG ARG H 126     -44.319  28.877 -45.618  0.00  0.00           C 0
+ATOM   1540  NH1 ARG H 126     -44.613  28.408 -42.450  0.00  0.00           N 0
+ATOM   1560    C ALA H 129     -41.441  23.692 -48.934  0.00  0.00           C 0
+ATOM   2519   CG ARG H 233     -40.250  23.068 -39.935  0.00  0.00           C 0
+TER
+END

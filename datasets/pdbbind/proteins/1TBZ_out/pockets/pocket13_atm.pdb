@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : -0.0620
+HEADER 1  - Drug Score                        : 0.0019
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.9487
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5162
+HEADER 5  - Mean B-factor of pocket residues  : 0.4770
+HEADER 6  - Hydrophobicity Score              : 4.4000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.6000
+HEADER 9  - Pocket volume (Monte Carlo)       : 174.8560
+HEADER 10 - Pocket volume (convex hull)       : 2.5087
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.5556
+ATOM   1854  CD1 PHE H 204A      6.154  15.471  36.261  0.00  0.00           C 0
+ATOM   1232   CG GLU H 127      14.096  14.620  37.631  0.00  0.00           C 0
+ATOM   1235  OE2 GLU H 127      13.262  14.710  39.773  0.00  9.64           O 0
+ATOM   1856  CE1 PHE H 204A      6.200  14.626  37.350  0.00  0.00           C 0
+ATOM   1855  CD2 PHE H 204A      7.314  13.890  34.894  0.00  0.00           C 0
+ATOM   1858   CZ PHE H 204A      6.767  13.371  37.160  0.00  0.00           C 0
+ATOM   1853   CG PHE H 204A      6.693  15.141  35.049  0.00  0.00           C 0
+ATOM   1852   CB PHE H 204A      6.618  16.103  33.884  0.00  0.00           C 0
+ATOM   1857  CE2 PHE H 204A      7.352  12.978  35.939  0.00  0.00           C 0
+ATOM   1258   OG SER H 129B     10.879  11.283  37.293  0.56  1.07           O 0
+ATOM   1230    O GLU H 127      13.138  11.733  36.294  0.00  0.00           O 0
+ATOM   1237   CA THR H 128      12.861  11.426  33.594  0.00  0.00           C 0
+ATOM   1241  OG1 THR H 128      12.398  13.177  31.946  0.00  5.36           O 0
+ATOM   1231   CB GLU H 127      15.097  14.252  36.533  0.00  0.00           C 0
+ATOM   1215  OD2 ASP H 125      15.212  14.751  32.394  0.00  0.00           O 0
+ATOM   1229    C GLU H 127      14.057  12.147  35.558  0.00  0.00           C 0
+TER
+END

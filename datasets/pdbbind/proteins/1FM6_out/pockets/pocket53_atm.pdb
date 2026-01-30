@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    53:
+HEADER 0  - Pocket Score                      : -0.0791
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.9764
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5105
+HEADER 5  - Mean B-factor of pocket residues  : 0.1693
+HEADER 6  - Hydrophobicity Score              : -11.6000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.2000
+HEADER 9  - Pocket volume (Monte Carlo)       : 228.9731
+HEADER 10 - Pocket volume (convex hull)       : 4.6885
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.4118
+ATOM   3001   CG ASP D 362       8.930 -11.658  19.129  0.00  0.00           C 0
+ATOM   3037   CG PRO D 366       9.777  -9.921  13.226  0.00  0.00           C 0
+ATOM   3000   CB ASP D 362       8.007 -12.140  18.021  0.00  0.00           C 0
+ATOM   3003  OD2 ASP D 362       8.450 -10.961  20.051  0.00  0.00           O 0
+ATOM   2999    O ASP D 362       9.856 -12.299  15.970  0.62  4.29           O 0
+ATOM   3689   CG GLU D 448      13.299  -6.283  14.409  0.00  0.00           C 0
+ATOM   3726  CD2 LEU D 452      14.179 -12.416  17.788  0.00  0.00           C 0
+ATOM   3723   CB LEU D 452      15.661 -10.507  18.337  0.00  0.00           C 0
+ATOM   3002  OD1 ASP D 362      10.141 -11.973  19.065  0.70  2.14           O 0
+ATOM   3687    O GLU D 448      15.914  -7.642  16.045  0.52  3.21           O 0
+ATOM   3047   NZ LYS D 367      14.013 -12.289  12.557  0.50  5.47           N 0
+ATOM   3691  OE1 GLU D 448      11.164  -6.879  13.505  0.00  0.00           O 0
+ATOM   3725  CD1 LEU D 452      14.264 -11.540  20.132  0.00  0.00           C 0
+TER
+END

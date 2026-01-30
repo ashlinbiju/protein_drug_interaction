@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    18:
+HEADER 0  - Pocket Score                      : -0.1971
+HEADER 1  - Drug Score                        : 0.0015
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 4.1182
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6291
+HEADER 5  - Mean B-factor of pocket residues  : 0.0175
+HEADER 6  - Hydrophobicity Score              : 33.2857
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 289.3738
+HEADER 10 - Pocket volume (convex hull)       : 11.3123
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 11.0000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.4800
+ATOM    642  OE1 GLN A 529      80.103  37.755  65.721  0.00  0.00           O 0
+ATOM    530  CD2 LEU A 514      84.420  38.200  63.780  0.00  0.00           C 0
+ATOM   1149   NZ LYS A 590      80.167  35.643  68.299  0.43  8.75           N 0
+ATOM    643  NE2 GLN A 529      79.915  36.185  64.125  0.55  7.66           N 0
+ATOM    493   CA VAL A 510      82.764  36.266  71.718  0.00  0.00           C 0
+ATOM    529  CD1 LEU A 514      85.188  39.894  65.413  0.00  0.00           C 0
+ATOM    492    N VAL A 510      83.694  37.203  72.333  0.69  1.09           N 0
+ATOM    497  CG1 VAL A 510      84.410  34.424  71.960  0.00  0.00           C 0
+ATOM    476   CG ARG A 508      89.007  42.188  69.246  0.00  0.00           C 0
+ATOM    475   CB ARG A 508      88.438  41.736  70.588  0.00  0.00           C 0
+ATOM    480  NH1 ARG A 508      90.861  40.320  67.164  0.62  4.37           N 0
+ATOM    473    C ARG A 508      86.450  40.768  71.736  0.00  0.00           C 0
+ATOM    474    O ARG A 508      87.210  40.400  72.621  0.48  6.43           O 0
+ATOM    527   CB LEU A 514      82.747  39.535  64.963  0.00  0.00           C 0
+ATOM    485    O HIS A 509      82.797  38.946  71.258  0.51  3.21           O 0
+ATOM    510    O ILE A 512      80.961  40.292  69.166  0.00  0.00           O 0
+ATOM    482    N HIS A 509      85.206  40.328  71.645  0.56  3.28           N 0
+ATOM    484    C HIS A 509      83.651  38.488  72.013  0.00  0.00           C 0
+ATOM    472   CA ARG A 508      86.909  41.767  70.693  0.00  0.00           C 0
+ATOM    483   CA HIS A 509      84.705  39.392  72.637  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     5:
+HEADER 0  - Pocket Score                      : 0.1360
+HEADER 1  - Drug Score                        : 0.0041
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 4.0436
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5390
+HEADER 5  - Mean B-factor of pocket residues  : 0.1450
+HEADER 6  - Hydrophobicity Score              : 90.3333
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 5.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 285.7960
+HEADER 10 - Pocket volume (convex hull)       : 3.1285
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.8824
+ATOM    141   CB LEU A  22     -15.734 -21.788  34.292  0.00  0.00           C 0
+ATOM   3492  CG1 VAL A 307     -19.165 -26.999  27.314  0.00  0.00           C 0
+ATOM    143  CD1 LEU A  22     -17.474 -23.393  35.110  0.00  0.00           C 0
+ATOM   3459  CD1 ILE A 303     -19.660 -20.756  25.890  0.00  0.00           C 0
+ATOM   3457  CG1 ILE A 303     -18.863 -21.901  25.307  0.00  0.00           C 0
+ATOM   3458  CG2 ILE A 303     -20.904 -23.332  25.038  0.00  0.00           C 0
+ATOM    165   CA LEU A  26     -12.045 -19.904  28.357  0.00  0.00           C 0
+ATOM    195  CE3 TRP A  29     -11.771 -24.638  26.528  0.00  0.00           C 0
+ATOM    162  CG1 VAL A  25     -10.178 -23.193  30.789  0.00  0.00           C 0
+ATOM    164    N LEU A  26     -11.476 -20.101  29.683  0.00  0.00           N 0
+ATOM    140    O LEU A  22     -13.798 -20.495  31.920  0.00  0.00           O 0
+ATOM    197  CZ3 TRP A  29     -12.527 -25.796  26.593  0.00  0.00           C 0
+ATOM    144  CD2 LEU A  22     -15.264 -24.246  34.303  0.00  0.00           C 0
+ATOM   3493  CG2 VAL A 307     -16.956 -26.186  26.469  0.00  0.00           C 0
+ATOM    170  CD1 LEU A  26     -14.364 -20.919  26.575  0.00  0.00           C 0
+ATOM    168   CB LEU A  26     -13.519 -19.511  28.472  0.00  0.00           C 0
+ATOM    171  CD2 LEU A  26     -15.775 -19.063  27.482  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,49 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     3:
+HEADER 0  - Pocket Score                      : 0.0267
+HEADER 1  - Drug Score                        : 0.0073
+HEADER 2  - Number of alpha spheres           :    32
+HEADER 3  - Mean alpha-sphere radius          : 3.9989
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5423
+HEADER 5  - Mean B-factor of pocket residues  : 0.1328
+HEADER 6  - Hydrophobicity Score              : 45.0000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.2000
+HEADER 9  - Pocket volume (Monte Carlo)       : 447.7832
+HEADER 10 - Pocket volume (convex hull)       : 46.0245
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 13.7647
+HEADER 13 - Number of apolar alpha sphere     :    17
+HEADER 14 - Proportion of apolar alpha sphere : 0.5312
+ATOM   1204   OG SER A 456      94.003  23.690  91.509  0.24  1.07           O 0
+ATOM   1655  CD1 LEU A 511      96.957  29.805  90.784  0.00  0.00           C 0
+ATOM   1172  CG1 ILE A 452      97.508  26.781  93.636  0.00  0.00           C 0
+ATOM   1653   CB LEU A 511      98.207  28.400  89.171  0.00  0.00           C 0
+ATOM   1197  OD1 ASN A 455      91.981  26.877  90.032  0.00  0.00           O 0
+ATOM   1629   CB LEU A 508      96.989  33.395  87.108  0.00  0.00           C 0
+ATOM   1628    O LEU A 508      98.409  30.399  86.655  0.62  4.29           O 0
+ATOM   1657    N SER A 512      99.081  26.900  86.461  0.00  0.00           N 0
+ATOM   1686   CG ARG A 515      96.288  21.184  87.198  0.00  0.00           C 0
+ATOM   1658   CA SER A 512      98.768  25.898  85.471  0.00  0.00           C 0
+ATOM   1662   OG SER A 512      98.254  25.610  83.091  0.59  4.29           O 0
+ATOM   1690  NH1 ARG A 515      93.938  22.793  88.722  0.68  9.84           N 0
+ATOM   1685   CB ARG A 515      97.436  22.134  87.450  0.00  0.00           C 0
+ATOM   1195   CB ASN A 455      90.920  27.751  91.969  0.00  0.00           C 0
+ATOM   1196   CG ASN A 455      90.999  27.461  90.487  0.00  0.00           C 0
+ATOM   1198  ND2 ASN A 455      89.962  27.841  89.731  0.20  5.47           N 0
+ATOM   1165  CG2 ILE A 451      94.074  30.551  92.761  0.00  0.00           C 0
+ATOM   1392  CD2 LEU A 479      90.402  31.400  93.969  0.00  0.00           C 0
+ATOM   1391  CD1 LEU A 479      88.282  30.421  93.169  0.00  0.00           C 0
+ATOM   1389   CB LEU A 479      88.447  32.881  93.690  0.00  0.00           C 0
+ATOM   1423  OG1 THR A 483      91.488  37.020  91.779  0.50  7.50           O 0
+ATOM   1631  CD1 LEU A 508      95.092  34.892  87.815  0.00  0.00           C 0
+ATOM   1166  CD1 ILE A 451      95.045  33.470  93.509  0.00  0.00           C 0
+ATOM   1652    O LEU A 511      98.825  25.483  88.157  0.44  1.07           O 0
+ATOM   1651    C LEU A 511      99.108  26.595  87.742  0.00  0.00           C 0
+ATOM   1168   CA ILE A 452      95.177  26.603  94.507  0.00  0.00           C 0
+ATOM   1632  CD2 LEU A 508      96.168  33.428  89.508  0.00  0.00           C 0
+TER
+END

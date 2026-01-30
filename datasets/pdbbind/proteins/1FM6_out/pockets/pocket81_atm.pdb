@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    81:
+HEADER 0  - Pocket Score                      : -0.1730
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.7001
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5278
+HEADER 5  - Mean B-factor of pocket residues  : 0.1938
+HEADER 6  - Hydrophobicity Score              : -1.5000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 166.1366
+HEADER 10 - Pocket volume (convex hull)       : 1.4702
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 12.0000
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.6842
+ATOM   5921   NE ARG X 234      13.808  68.032  21.638  0.67  9.84           N 0
+ATOM   7042    O LEU X 379       9.789  63.252  19.969  0.78  4.29           O 0
+ATOM   5893   CE LYS X 230       9.953  65.354  22.597  0.00  0.00           C 0
+ATOM   7051   CB ASP X 380       9.618  64.896  16.504  0.00  0.00           C 0
+ATOM   5899   CB ALA X 231       8.713  71.536  17.891  0.00  0.00           C 0
+ATOM   5896   CA ALA X 231       9.120  71.215  19.320  0.00  0.00           C 0
+ATOM   7062  OD2 ASP X 381       6.553  68.993  17.968  0.76  1.07           O 0
+ATOM   5891   CG LYS X 230       8.453  67.337  22.252  0.00  0.00           C 0
+ATOM   5924  NH2 ARG X 234      15.553  68.373  20.182  0.00  0.00           N 0
+ATOM   5892   CD LYS X 230       8.636  65.845  22.027  0.00  0.00           C 0
+ATOM   5890   CB LYS X 230       7.210  67.870  21.550  0.00  0.00           C 0
+ATOM   5895    N ALA X 231       8.087  70.411  19.966  0.74  1.09           N 0
+ATOM   7048   CA ASP X 380       8.795  64.304  17.661  0.00  0.00           C 0
+TER
+END

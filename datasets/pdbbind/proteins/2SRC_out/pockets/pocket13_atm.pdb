@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : -0.0186
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.9790
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5649
+HEADER 5  - Mean B-factor of pocket residues  : 0.2442
+HEADER 6  - Hydrophobicity Score              : 0.8571
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 389.6005
+HEADER 10 - Pocket volume (convex hull)       : 19.9602
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2500
+ATOM    455    O SER A 140      34.599  59.162  60.984  0.00  0.00           O 0
+ATOM    456   CB SER A 140      36.221  58.053  58.509  0.00  0.00           C 0
+ATOM      1    N THR A  84      33.954  62.803  55.198  0.00  0.00           N 0
+ATOM    465  OD2 ASP A 141      38.715  61.128  61.853  0.00  0.00           O 0
+ATOM     11    O THR A  85      33.807  58.168  56.320  0.28  4.29           O 0
+ATOM      2   CA THR A  84      32.735  62.188  54.583  0.00  0.00           C 0
+ATOM     23  CE1 PHE A  86      29.218  57.039  55.432  0.00  0.00           C 0
+ATOM    449   CB PRO A 139      30.732  57.628  60.010  0.00  0.00           C 0
+ATOM      4    O THR A  84      32.021  60.068  53.678  0.55  2.14           O 0
+ATOM      3    C THR A  84      32.941  60.717  54.186  0.00  0.00           C 0
+ATOM     25   CZ PHE A  86      28.414  56.352  56.342  0.00  0.00           C 0
+ATOM    450   CG PRO A 139      29.443  56.905  60.121  0.00  0.00           C 0
+ATOM     13  OG1 THR A  85      36.671  58.783  55.036  0.30  3.21           O 0
+ATOM    200  NH1 ARG A 107      39.335  59.042  54.138  0.00  0.00           N 0
+ATOM    457   OG SER A 140      36.964  57.111  57.757  0.71  6.43           O 0
+ATOM    197   CD ARG A 107      40.393  56.476  54.722  0.00  0.00           C 0
+TER
+END

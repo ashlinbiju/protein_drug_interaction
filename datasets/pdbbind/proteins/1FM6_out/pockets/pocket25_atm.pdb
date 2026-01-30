@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    25:
+HEADER 0  - Pocket Score                      : -0.0051
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.6096
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3919
+HEADER 5  - Mean B-factor of pocket residues  : 0.1136
+HEADER 6  - Hydrophobicity Score              : 43.8333
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 88.5983
+HEADER 10 - Pocket volume (convex hull)       : 0.4919
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.5789
+ATOM   7465   CB ALA X 433       7.635  46.411  19.431  0.00  0.00           C 0
+ATOM   5349   CZ PHE U 415       6.380  42.931  17.708  0.00  0.00           C 0
+ATOM   7438   CG GLN X 430      12.763  45.571  17.609  0.00  0.00           C 0
+ATOM   5193   CB TYR U 397       9.619  42.929  20.358  0.00  0.00           C 0
+ATOM   5348  CE2 PHE U 415       6.070  43.862  16.724  0.00  0.00           C 0
+ATOM   5227  OE1 GLU U 401       9.404  43.067  13.768  0.24  9.64           O 0
+ATOM   5192    O TYR U 397       8.782  40.771  18.036  0.00  0.00           O 0
+ATOM   5228  OE2 GLU U 401       7.606  43.987  12.906  0.66  7.50           O 0
+ATOM   7461    N ALA X 433       7.189  48.566  18.369  0.00  0.00           N 0
+ATOM   5191    C TYR U 397       9.636  40.985  18.894  0.00  0.00           C 0
+ATOM   7434   CA GLN X 430      11.990  47.964  17.268  0.00  0.00           C 0
+ATOM   7437   CB GLN X 430      12.228  46.828  18.259  0.00  0.00           C 0
+ATOM   7454   CB PHE X 432       6.778  49.755  15.655  0.00  0.00           C 0
+ATOM   7457  CD2 PHE X 432       4.766  48.294  15.264  0.00  0.00           C 0
+TER
+END

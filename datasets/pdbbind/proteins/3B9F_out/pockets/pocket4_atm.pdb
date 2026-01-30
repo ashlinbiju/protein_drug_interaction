@@ -1,0 +1,63 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     4:
+HEADER 0  - Pocket Score                      : 0.2398
+HEADER 1  - Drug Score                        : 0.0911
+HEADER 2  - Number of alpha spheres           :    59
+HEADER 3  - Mean alpha-sphere radius          : 3.8298
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4763
+HEADER 5  - Mean B-factor of pocket residues  : 0.5974
+HEADER 6  - Hydrophobicity Score              : 10.9231
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 523.6094
+HEADER 10 - Pocket volume (convex hull)       : 75.2074
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 16.5000
+HEADER 13 - Number of apolar alpha sphere     :    24
+HEADER 14 - Proportion of apolar alpha sphere : 0.4068
+ATOM   3871   CD LYS I 187      -7.225 -11.316  -9.101  0.00  0.00           C 0
+ATOM   5071   CBAASP I 337      -6.399 -10.224 -14.778  0.00  0.00           C 0
+ATOM   5051   CB GLU I 335      -3.656  -9.875  -9.393  0.00  0.00           C 0
+ATOM   5054  OE1 GLU I 335      -4.331 -12.531  -8.208  0.48  4.29           O 0
+ATOM   5053   CD GLU I 335      -3.162 -12.181  -8.471  0.00  0.00           C 0
+ATOM   5093   OG SER I 339     -10.969 -11.911 -15.296  0.00  0.00           O 0
+ATOM   5077  OD2AASP I 337      -7.427 -11.904 -16.114  0.00  0.00           O 0
+ATOM   5075  OD1AASP I 337      -5.242 -11.710 -16.229  0.81  7.50           O 0
+ATOM   4700   OG SER I 288      -0.095 -11.163 -10.567  0.00  0.00           O 0
+ATOM   5055  OE2 GLU I 335      -2.260 -12.992  -8.767  0.00  0.00           O 0
+ATOM   5059    O VAL I 336      -3.330  -8.173 -14.485  0.79  2.14           O 0
+ATOM   3882   CG LYS I 189     -14.403  -9.094 -11.811  0.00  0.00           C 0
+ATOM   3870   CG LYS I 187      -7.779  -9.911  -8.909  0.00  0.00           C 0
+ATOM   3240  OE1 GLN I 107      -9.418 -12.227  -7.345  0.59  1.07           O 0
+ATOM   3885   NZ LYS I 189     -14.664 -11.933 -12.584  0.00  0.00           N 0
+ATOM   3874    C ALA I 188     -11.502  -6.646 -10.197  0.00  0.00           C 0
+ATOM   3868    O LYS I 187     -10.351  -8.641  -7.042  0.82  2.14           O 0
+ATOM   3239   CD GLN I 107     -10.232 -12.630  -6.514  0.00  0.00           C 0
+ATOM   3241  NE2 GLN I 107     -10.388 -13.918  -6.230  0.00  0.00           N 0
+ATOM   3884   CE LYS I 189     -15.703 -11.242 -11.767  0.00  0.00           C 0
+ATOM   3877    N LYS I 189     -12.746  -6.873 -10.602  0.00  0.00           N 0
+ATOM   5092   CB SER I 339     -11.470 -10.620 -14.996  0.00  0.00           C 0
+ATOM   3875    O ALA I 188     -10.564  -6.455 -10.972  0.29  8.57           O 0
+ATOM   5091    O SER I 339     -11.699  -7.561 -15.237  0.67  1.07           O 0
+ATOM   5063    NAASP I 337      -5.563  -7.982 -14.268  0.56  2.19           N 0
+ATOM   5069    OAASP I 337      -7.215  -7.104 -16.176  0.00  0.00           O 0
+ATOM   3238   CG GLN I 107     -11.113 -11.658  -5.751  0.00  0.00           C 0
+ATOM   3220    C GLY I 105     -15.463  -7.684  -7.416  0.00  0.00           C 0
+ATOM   3225    O PHE I 106     -13.897  -9.781  -4.513  0.31  9.64           O 0
+ATOM   3221    O GLY I 105     -14.733  -7.124  -8.236  0.00  0.00           O 0
+ATOM   3224    C PHE I 106     -13.182  -8.856  -4.897  0.00  0.00           C 0
+ATOM   3222    N PHE I 106     -15.087  -7.975  -6.173  0.78  1.09           N 0
+ATOM   3218    N GLY I 105     -17.355  -8.829  -6.605  0.61  1.09           N 0
+ATOM   3219   CA GLY I 105     -16.879  -8.094  -7.759  0.00  0.00           C 0
+ATOM   5073   CGAASP I 337      -6.354 -11.360 -15.778  0.00  0.00           C 0
+ATOM   4682   CG LYS I 286      -2.337  -9.830 -17.283  0.00  0.00           C 0
+ATOM   4683   CD LYS I 286      -2.715 -11.051 -18.106  0.00  0.00           C 0
+ATOM   4686    C PHE I 287       0.178  -8.286 -12.633  0.00  0.00           C 0
+ATOM   4687    O PHE I 287      -0.960  -7.958 -12.301  0.00  0.00           O 0
+ATOM   4684    N PHE I 287      -0.368  -7.827 -15.046  0.00  0.00           N 0
+ATOM   4685   CA PHE I 287       0.660  -8.154 -14.068  0.00  0.00           C 0
+TER
+END

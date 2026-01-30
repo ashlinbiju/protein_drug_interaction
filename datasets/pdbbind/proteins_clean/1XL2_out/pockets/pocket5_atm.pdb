@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     5:
+HEADER 0  - Pocket Score                      : 0.0521
+HEADER 1  - Drug Score                        : 0.0174
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.9107
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5107
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 38.2857
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.1429
+HEADER 9  - Pocket volume (Monte Carlo)       : 269.0677
+HEADER 10 - Pocket volume (convex hull)       : 16.7594
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 18.0000
+HEADER 13 - Number of apolar alpha sphere     :    19
+HEADER 14 - Proportion of apolar alpha sphere : 0.8261
+ATOM    665   CG ARG A  87      24.063   8.212  13.498  0.00  0.00           C 0
+ATOM    693  CD1 LEU A  90      25.950   6.046   9.825  0.00  0.00           C 0
+ATOM    211  CG2 THR A  26      21.808   6.001   8.594  0.00  0.00           C 0
+ATOM    691   CB LEU A  90      27.483   7.970   9.385  0.00  0.00           C 0
+ATOM    726    O CYS A  95      24.965  11.846   6.572  0.47  4.29           O 0
+ATOM    666   CD ARG A  87      22.837   9.043  13.924  0.00  0.00           C 0
+ATOM    744  CD1 LEU A  97      18.363   7.983   7.578  0.00  0.00           C 0
+ATOM    743   CG LEU A  97      19.169   8.179   6.308  0.00  0.00           C 0
+ATOM    701  CG2 THR A  91      27.070  12.698  11.721  0.00  0.00           C 0
+ATOM    664   CB ARG A  87      25.372   8.789  13.974  0.00  0.00           C 0
+ATOM    209   CB THR A  26      21.122   5.783   9.926  0.00  0.00           C 0
+ATOM    208    O THR A  26      21.161   6.008  12.970  0.00  0.00           O 0
+ATOM    210  OG1 THR A  26      20.005   4.923   9.623  0.00  0.00           O 0
+ATOM    738    N LEU A  97      20.561  10.587   4.838  0.76  1.09           N 0
+ATOM    732   CA THR A  96      22.733  11.617   4.944  0.00  0.00           C 0
+ATOM    733    C THR A  96      21.779  10.569   4.351  0.00  0.00           C 0
+ATOM    729   SGACYS A  95      25.653   7.962   5.071  0.00  0.00           S 0
+ATOM    727   CBACYS A  95      26.613   9.320   5.753  0.00  0.00           C 0
+TER
+END

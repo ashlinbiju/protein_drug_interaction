@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    18:
+HEADER 0  - Pocket Score                      : -0.0016
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    27
+HEADER 3  - Mean alpha-sphere radius          : 3.9406
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5071
+HEADER 5  - Mean B-factor of pocket residues  : 0.4175
+HEADER 6  - Hydrophobicity Score              : -9.5000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 426.3723
+HEADER 10 - Pocket volume (convex hull)       : 23.4482
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM    888   CZ ARG B 310      27.616  16.685 -42.660  0.00  0.00           C 0
+ATOM    863   CD LYS B 307      20.081  16.393 -40.036  0.00  0.00           C 0
+ATOM    890  NH2 ARG B 310      27.792  17.978 -42.904  0.00  0.00           N 0
+ATOM    889  NH1 ARG B 310      27.288  15.864 -43.650  0.00  0.00           N 0
+ATOM    845   CG GLU B 305      25.570   8.679 -39.965  0.00  0.00           C 0
+ATOM    844   CB GLU B 305      24.443   9.696 -39.785  0.00  0.00           C 0
+ATOM    884   CB ARG B 310      28.924  14.913 -39.154  0.00  0.00           C 0
+ATOM    847  OE1 GLU B 305      25.287   8.434 -42.316  0.00  0.00           O 0
+ATOM    876   CG GLU B 309      26.009  11.170 -36.476  0.00  0.00           C 0
+ATOM    880    N ARG B 310      28.158  13.954 -37.014  0.00  0.00           N 0
+ATOM    860    O LYS B 307      24.110  16.837 -38.039  0.53  9.64           O 0
+ATOM    887   NE ARG B 310      27.761  16.213 -41.426  0.00  0.00           N 0
+ATOM    881   CA ARG B 310      29.328  14.246 -37.834  0.00  0.00           C 0
+ATOM    914  CD1 LEU B 313      33.081  10.935 -37.739  0.00  0.00           C 0
+ATOM    874    O GLU B 309      29.363  12.900 -35.440  0.64  4.29           O 0
+ATOM    852    O ASP B 306      23.408  13.053 -38.083  0.62  6.43           O 0
+ATOM    843    O GLU B 305      21.451  10.813 -39.569  0.00  0.00           O 0
+ATOM    858   CA LYS B 307      22.126  15.527 -37.903  0.00  0.00           C 0
+ATOM    878  OE1 GLU B 309      26.606   8.867 -36.441  0.78  5.36           O 0
+TER
+END

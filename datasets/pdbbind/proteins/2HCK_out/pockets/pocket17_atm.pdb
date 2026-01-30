@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    17:
+HEADER 0  - Pocket Score                      : -0.0927
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9995
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6628
+HEADER 5  - Mean B-factor of pocket residues  : 0.3531
+HEADER 6  - Hydrophobicity Score              : -2.3333
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 222.0105
+HEADER 10 - Pocket volume (convex hull)       : 6.2986
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2667
+ATOM   6859   CB SER B 352      47.069  30.772 160.462  0.00  0.00           C 0
+ATOM   6815    O ASP B 348      47.763  34.496 159.371  0.74  3.21           O 0
+ATOM   6822   CA PHE B 349      45.120  34.151 158.410  0.00  0.00           C 0
+ATOM   6814    C ASP B 348      47.002  35.450 159.262  0.00  0.00           C 0
+ATOM   6827  CD1 PHE B 349      42.416  32.223 158.028  0.00  0.00           C 0
+ATOM   6879  OE1 GLU B 354      40.842  27.843 159.432  0.91  6.43           O 0
+ATOM   6860   OG SER B 352      46.137  30.183 159.565  0.79  3.21           O 0
+ATOM   6773   CG LYS B 343      39.374  32.372 161.181  0.00  0.00           C 0
+ATOM   6771    O LYS B 343      41.939  35.533 160.737  0.61  5.36           O 0
+ATOM   6821    N PHE B 349      45.751  35.395 158.782  0.00  0.00           N 0
+ATOM   6816   CB ASP B 348      46.878  37.370 160.796  0.00  0.00           C 0
+ATOM   6819  OD2 ASP B 348      47.397  38.058 163.002  0.00  0.00           O 0
+ATOM   6782   CA GLY B 344      41.857  38.059 161.633  0.00  0.00           C 0
+ATOM   6817   CG ASP B 348      47.848  37.923 161.853  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : 0.0309
+HEADER 1  - Drug Score                        : 0.0042
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 4.1499
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6497
+HEADER 5  - Mean B-factor of pocket residues  : 0.3395
+HEADER 6  - Hydrophobicity Score              : 49.1250
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 234.1128
+HEADER 10 - Pocket volume (convex hull)       : 3.0660
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.8824
+ATOM   1904   CB ALA A 265     -23.144  -2.550 -21.747  0.00  0.00           C 0
+ATOM   1824  CD2 PHE A 255     -23.487  -4.346 -25.880  0.00  0.00           C 0
+ATOM   1823  CD1 PHE A 255     -21.899  -5.145 -27.492  0.00  0.00           C 0
+ATOM   1825  CE1 PHE A 255     -21.747  -6.324 -26.758  0.00  0.00           C 0
+ATOM   1827   CZ PHE A 255     -22.471  -6.510 -25.577  0.00  0.00           C 0
+ATOM   1941  CD2 LEU A 269     -19.677  -0.387 -20.898  0.00  0.00           C 0
+ATOM   1822   CG PHE A 255     -22.767  -4.147 -27.062  0.00  0.00           C 0
+ATOM   1826  CE2 PHE A 255     -23.346  -5.520 -25.139  0.00  0.00           C 0
+ATOM   1893    O HIS A 264     -24.339  -6.122 -19.747  0.47  3.21           O 0
+ATOM   1887    O SER A 263     -24.395  -7.991 -22.254  0.00  0.00           O 0
+ATOM   1911   CD PRO A 266     -21.341  -4.039 -18.858  0.00  0.00           C 0
+ATOM   1889   OG SER A 263     -23.200 -10.378 -20.730  0.00  0.00           O 0
+ATOM   1800  CG1 ILE A 252     -21.628   1.536 -24.187  0.00  0.00           C 0
+ATOM   1796   CA ILE A 252     -23.069   1.013 -26.181  0.00  0.00           C 0
+ATOM   1821   CB PHE A 255     -22.932  -2.879 -27.857  0.00  0.00           C 0
+ATOM   1793  CG2 ILE A 251     -19.628   1.384 -29.257  0.00  0.00           C 0
+ATOM   1901   CA ALA A 265     -23.402  -3.740 -20.835  0.00  0.00           C 0
+TER
+END

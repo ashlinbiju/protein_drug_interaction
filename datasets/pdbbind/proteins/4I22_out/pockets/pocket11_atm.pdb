@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : 0.0158
+HEADER 1  - Drug Score                        : 0.0021
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 4.0954
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5415
+HEADER 5  - Mean B-factor of pocket residues  : 0.2559
+HEADER 6  - Hydrophobicity Score              : 28.6000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 5.3000
+HEADER 9  - Pocket volume (Monte Carlo)       : 302.1284
+HEADER 10 - Pocket volume (convex hull)       : 3.7988
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 7.7778
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.4737
+ATOM   1739   CD PRO A 934      35.993  -9.955  14.026  0.00  0.00           C 0
+ATOM   1518  CH2 TRP A 905      31.577 -11.940  12.573  0.00  0.00           C 0
+ATOM   1516  CZ2 TRP A 905      32.548 -11.019  12.278  0.00  0.00           C 0
+ATOM   1738   CG PRO A 934      36.739 -10.523  12.835  0.00  0.00           C 0
+ATOM   1575    O LYS A 913      30.791 -15.087  14.525  0.71  5.36           O 0
+ATOM   1604   CB ASP A 916      32.772 -17.910  15.444  0.00  0.00           C 0
+ATOM   1600    N ASP A 916      32.891 -16.094  17.072  0.00  0.00           N 0
+ATOM   1603    O ASP A 916      34.948 -17.978  17.610  0.31  6.43           O 0
+ATOM   1589   CA TYR A 915      32.981 -13.984  18.262  0.00  0.00           C 0
+ATOM   1588    N TYR A 915      32.134 -13.377  17.234  0.44  1.09           N 0
+ATOM   1717    O ARG A 932      37.144  -7.791  17.287  0.45  5.36           O 0
+ATOM   1673  CG2 ILE A 926      37.226  -9.714  23.240  0.00  0.00           C 0
+ATOM   1712  OE1 GLU A 931      40.406 -10.204  22.194  0.68  4.29           O 0
+ATOM   1709   CB GLU A 931      39.521  -7.701  21.580  0.00  0.00           C 0
+ATOM   1619  CD1 ILE A 918      36.464 -14.604  20.902  0.00  0.00           C 0
+ATOM   1594  CD1 TYR A 915      33.567 -11.117  19.722  0.00  0.00           C 0
+ATOM   1596  CE1 TYR A 915      33.427  -9.742  19.811  0.00  0.00           C 0
+ATOM   1732  CD2 LEU A 933      32.421 -10.091  16.261  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : 0.0634
+HEADER 1  - Drug Score                        : 0.0009
+HEADER 2  - Number of alpha spheres           :    28
+HEADER 3  - Mean alpha-sphere radius          : 3.6813
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4682
+HEADER 5  - Mean B-factor of pocket residues  : 0.2596
+HEADER 6  - Hydrophobicity Score              : -27.6667
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 125.0144
+HEADER 10 - Pocket volume (convex hull)       : 3.2885
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.3214
+ATOM    262    O GLN A 270      15.947  21.351  19.001  0.59  2.14           O 0
+ATOM   3998   CG ARG U 234      13.363  26.223  23.187  0.00  0.00           C 0
+ATOM    286    N LYS A 274      13.319  21.421  17.491  0.00  0.00           N 0
+ATOM    285  OD2 ASP A 273      11.243  21.049  20.834  0.34  1.07           O 0
+ATOM   1674  OD2 ASP A 448      14.535  21.219  23.383  0.74  2.14           O 0
+ATOM   3999   CD ARG U 234      14.741  26.647  23.658  0.00  0.00           C 0
+ATOM    729  CG2 THR A 328      18.406  24.991  16.916  0.00  0.00           C 0
+ATOM    267  NE2 GLN A 270      19.214  24.229  22.380  0.62  4.37           N 0
+ATOM   3991  OE1 GLU U 233      12.861  26.994  18.189  0.91  1.07           O 0
+ATOM    290   CB LYS A 274      14.184  23.514  16.573  0.00  0.00           C 0
+ATOM   3988   CB GLU U 233      10.299  25.956  19.024  0.00  0.00           C 0
+ATOM    287   CA LYS A 274      12.976  22.588  16.698  0.00  0.00           C 0
+ATOM    263   CB GLN A 270      18.303  21.823  21.317  0.00  0.00           C 0
+ATOM    264   CG GLN A 270      18.115  22.104  22.801  0.00  0.00           C 0
+ATOM   3944   CB ASN U 227      17.248  28.685  18.235  0.00  0.00           C 0
+ATOM   3940    N ASN U 227      17.800  29.084  20.617  0.26  1.09           N 0
+ATOM   3975   CG PRO U 231      14.245  29.076  21.305  0.00  0.00           C 0
+TER
+END

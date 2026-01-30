@@ -1,0 +1,62 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : 0.1100
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    58
+HEADER 3  - Mean alpha-sphere radius          : 4.0030
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5174
+HEADER 5  - Mean B-factor of pocket residues  : 0.3283
+HEADER 6  - Hydrophobicity Score              : 4.4000
+HEADER 7  - Polarity Score                    :    10
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 631.4404
+HEADER 10 - Pocket volume (convex hull)       : 134.5017
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.0345
+ATOM   1744  NE2 GLN H 151      -9.914   7.483 -44.971  0.00  0.00           N 0
+ATOM   1686  OD1 ASN H 143     -15.297   7.006 -44.393  0.66  5.36           O 0
+ATOM   2168  OE2 GLU H 192     -15.835   6.917 -39.402  0.60  5.36           O 0
+ATOM   1742   CD GLN H 151     -11.055   8.015 -45.394  0.00  0.00           C 0
+ATOM   5212   NE ARG I 357     -14.328   5.129 -38.043  0.71  1.09           N 0
+ATOM   1687  ND2 ASN H 143     -16.382   5.786 -42.845  0.56  7.66           N 0
+ATOM   5204   CB ALA I 356     -15.045  12.003 -39.168  0.00  0.00           C 0
+ATOM   1743  OE1 GLN H 151     -11.408   9.158 -45.093  0.00  0.00           O 0
+ATOM    582  OE2 GLU H  39      -8.655  11.748 -38.291  0.00  0.00           O 0
+ATOM   5210   CG ARG I 357     -13.526   7.150 -36.884  0.00  0.00           C 0
+ATOM   1713    C THR H 147     -17.323  -1.731 -44.235  0.00  0.00           C 0
+ATOM   5214  NH1 ARG I 357     -15.391   3.466 -39.221  0.72  3.28           N 0
+ATOM   1712   CA THR H 147     -18.196  -1.177 -43.111  0.00  0.00           C 0
+ATOM   1699    O LYS H 145     -18.947   2.628 -45.067  0.59  2.14           O 0
+ATOM   1730   CAAGLY H 150     -13.185   3.098 -48.132  0.00  0.00           C 0
+ATOM   5211   CD ARG I 357     -13.278   5.677 -37.187  0.00  0.00           C 0
+ATOM   5215  NH2 ARG I 357     -13.467   2.991 -38.059  0.00  0.00           N 0
+ATOM   5208    O ARG I 357     -13.253  10.089 -35.720  0.60  2.14           O 0
+ATOM    581  OE1 GLU H  39      -9.934  12.341 -36.614  0.55  1.07           O 0
+ATOM   5213   CZ ARG I 357     -14.394   3.862 -38.441  0.00  0.00           C 0
+ATOM   1705    O GLU H 146     -19.255   1.105 -41.968  0.55  6.43           O 0
+ATOM   1728    NAGLY H 150     -14.047   2.225 -48.908  0.38  3.28           N 0
+ATOM   1714    O THR H 147     -17.767  -1.865 -45.378  0.75  2.14           O 0
+ATOM    580   CD GLU H  39      -9.288  12.612 -37.647  0.00  0.00           C 0
+ATOM   1685   CG ASN H 143     -16.239   6.272 -44.071  0.00  0.00           C 0
+ATOM   1700   CB LYS H 145     -19.170   0.676 -47.662  0.00  0.00           C 0
+ATOM   2170   CA GLY H 193     -18.155  11.831 -42.426  0.00  0.00           C 0
+ATOM    982  NH2AARG H  73     -11.294  11.896 -44.467  0.39  6.56           N 0
+ATOM   1665    O TRP H 141     -15.410  11.579 -47.151  0.64  1.07           O 0
+ATOM    597  CD2ALEU H  40     -14.746  14.649 -43.069  0.00  0.00           C 0
+ATOM    980  NH1AARG H  73      -9.554  13.081 -45.378  0.00  0.00           N 0
+ATOM    578   CB GLU H  39      -8.473  14.216 -39.427  0.00  0.00           C 0
+ATOM   1741   CG GLN H 151     -11.913   7.145 -46.287  0.00  0.00           C 0
+ATOM   1734    OAGLY H 150     -14.767   4.886 -47.939  0.56  1.07           O 0
+ATOM   1684   CB ASN H 143     -17.292   5.883 -45.089  0.00  0.00           C 0
+ATOM   1732    CAGLY H 150     -13.608   4.553 -48.189  0.00  0.00           C 0
+ATOM   2163    O GLU H 192     -18.226   9.247 -43.323  0.00  0.00           O 0
+ATOM   1677   CA GLY H 142     -17.753  10.601 -46.051  0.00  0.00           C 0
+ATOM    589    OALEU H  40     -12.964  14.075 -40.371  0.54  3.21           O 0
+ATOM   5205    N ARG I 357     -15.526   9.448 -37.234  0.00  0.00           N 0
+TER
+END

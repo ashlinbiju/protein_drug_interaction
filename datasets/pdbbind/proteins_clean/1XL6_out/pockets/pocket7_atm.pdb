@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : -0.0146
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 3.9289
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5534
+HEADER 5  - Mean B-factor of pocket residues  : 0.2402
+HEADER 6  - Hydrophobicity Score              : -2.5556
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 3.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 291.1852
+HEADER 10 - Pocket volume (convex hull)       : 6.2985
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1500
+ATOM   1907  OD1 ASN A 253      58.037 -58.164 208.972  0.64  3.21           O 0
+ATOM   1846   CB HIS A 246      61.610 -57.330 209.656  0.00  0.00           C 0
+ATOM   1251  OE1 GLU A 173      60.529 -54.411 213.305  0.00  0.00           O 0
+ATOM   1842    N HIS A 246      61.290 -59.595 210.497  0.41  1.09           N 0
+ATOM   1839   CA GLY A 245      60.496 -61.382 211.837  0.00  0.00           C 0
+ATOM   1247    O GLU A 173      61.011 -59.261 215.169  0.20  2.14           O 0
+ATOM   1838    N GLY A 245      59.435 -62.354 211.899  0.67  1.09           N 0
+ATOM   1836  OG1 THR A 244      56.919 -62.471 214.428  0.00  0.00           O 0
+ATOM   1509  NH2 ARG A 204      59.329 -55.922 217.652  0.52  5.47           N 0
+ATOM   1248   CB GLU A 173      61.846 -56.852 214.565  0.00  0.00           C 0
+ATOM   1265  OD2 ASP A 175      58.412 -59.568 217.495  0.63  8.57           O 0
+ATOM   1835   CB THR A 244      56.809 -63.256 213.237  0.00  0.00           C 0
+ATOM   1912    O VAL A 254      58.196 -63.677 209.731  0.87  1.07           O 0
+ATOM   1905   CB ASN A 253      56.822 -59.509 207.416  0.00  0.00           C 0
+ATOM   1922  ND1 HIS A 255      54.350 -65.199 208.472  0.46  8.75           N 0
+ATOM   1906   CG ASN A 253      57.008 -58.300 208.298  0.00  0.00           C 0
+ATOM   1908  ND2 ASN A 253      56.015 -57.416 208.315  0.00  0.00           N 0
+ATOM   1837  CG2 THR A 244      55.615 -64.198 213.339  0.00  0.00           C 0
+TER
+END

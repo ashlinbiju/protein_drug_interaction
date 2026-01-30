@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : -0.0169
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.8603
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5476
+HEADER 5  - Mean B-factor of pocket residues  : 0.0581
+HEADER 6  - Hydrophobicity Score              : 40.2857
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.7143
+HEADER 9  - Pocket volume (Monte Carlo)       : 165.1855
+HEADER 10 - Pocket volume (convex hull)       : 3.4909
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1765
+ATOM    698    O THR A  91      30.173  13.599   8.519  0.00  0.00           O 0
+ATOM    815  CE2 TRP B   6      26.887  17.771  11.449  0.00  0.00           C 0
+ATOM    817  CZ2 TRP B   6      28.238  18.030  11.175  0.00  0.00           C 0
+ATOM    814  NE1 TRP B   6      25.787  18.100  10.747  0.00  0.00           N 0
+ATOM    699   CB THR A  91      28.460  13.063  11.240  0.00  0.00           C 0
+ATOM    720   CA GLY A  94      29.237  13.218   4.932  0.00  0.00           C 0
+ATOM    696   CA THR A  91      28.758  12.291   9.938  0.00  0.00           C 0
+ATOM    701  CG2 THR A  91      27.070  12.698  11.721  0.00  0.00           C 0
+ATOM    726    O CYS A  95      24.965  11.846   6.572  0.00  0.00           O 0
+ATOM    798    N LEU B   5      22.522  13.262  10.064  0.66  1.09           N 0
+ATOM    796  OG1 THR B   4      22.286  16.362   9.894  0.57  1.07           O 0
+ATOM    812  CD1 TRP B   6      24.658  17.641  11.386  0.00  0.00           C 0
+ATOM    737  CG2 THR A  96      23.213  14.143   4.918  0.00  0.00           C 0
+ATOM    721    C GLY A  94      27.950  12.504   4.611  0.00  0.00           C 0
+ATOM    722    O GLY A  94      27.259  12.885   3.661  0.00  0.00           O 0
+TER
+END

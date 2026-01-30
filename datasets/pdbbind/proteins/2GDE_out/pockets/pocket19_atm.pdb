@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    19:
+HEADER 0  - Pocket Score                      : -0.0597
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.8137
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4331
+HEADER 5  - Mean B-factor of pocket residues  : 0.2983
+HEADER 6  - Hydrophobicity Score              : -7.4286
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 167.0074
+HEADER 10 - Pocket volume (convex hull)       : 5.5743
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1333
+ATOM   1897  OD1 ASN H 205       1.202  16.762  26.230  0.67  7.50           O 0
+ATOM    105    O LEU L  12      -2.836  13.776  20.633  0.77  2.14           O 0
+ATOM     97   CA SER L  11      -3.288  18.351  20.666  0.00  0.00           C 0
+ATOM     70   CA GLU L   8       0.967  16.466  20.359  0.00  0.00           C 0
+ATOM   1858   NZ LYS H 202       1.293  13.296  24.891  0.63  2.19           N 0
+ATOM     72    O GLU L   8       0.352  18.767  20.089  0.60  6.43           O 0
+ATOM    101   OG SER L  11      -4.338  19.478  22.594  0.00  0.00           O 0
+ATOM    118  OE2 GLU L  13      -4.999  13.643  26.793  0.00  0.00           O 0
+ATOM    115   CG GLU L  13      -4.415  12.925  24.610  0.00  0.00           C 0
+ATOM     99    O SER L  11      -5.406  17.347  21.288  0.29  3.21           O 0
+ATOM     98    C SER L  11      -4.352  17.238  20.650  0.00  0.00           C 0
+ATOM    151  OE2 GLU L  14C     -0.703  11.606  25.082  0.54  3.21           O 0
+ATOM     74   CG GLU L   8       2.523  15.296  22.031  0.00  0.00           C 0
+TER
+END

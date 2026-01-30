@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : 0.1089
+HEADER 1  - Drug Score                        : 0.0016
+HEADER 2  - Number of alpha spheres           :    29
+HEADER 3  - Mean alpha-sphere radius          : 3.5844
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4762
+HEADER 5  - Mean B-factor of pocket residues  : 0.1437
+HEADER 6  - Hydrophobicity Score              : 57.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.1000
+HEADER 9  - Pocket volume (Monte Carlo)       : 102.3419
+HEADER 10 - Pocket volume (convex hull)       : 1.6339
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 12.0000
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.4483
+ATOM    934   CB CYS A 128       5.312  -7.932  35.585  0.00  0.00           C 0
+ATOM    344   OG SER A  47       0.587 -12.293  33.179  0.41  2.14           O 0
+ATOM    942  CD1 TRP A 129       3.890 -13.210  35.462  0.00  0.00           C 0
+ATOM    944  NE1 TRP A 129       2.559 -13.472  35.240  0.00  0.00           N 0
+ATOM    675   OG SER A  94      -0.766  -8.934  33.410  0.69  3.21           O 0
+ATOM    321  CD2 PHE A  44       1.631  -7.794  29.110  0.00  0.00           C 0
+ATOM    935   SG CYS A 128       5.681  -6.422  34.666  0.00  0.00           S 0
+ATOM    662    O PHE A  93       1.081  -4.513  33.444  0.62  3.21           O 0
+ATOM    323  CE2 PHE A  44       2.901  -7.392  28.744  0.00  0.00           C 0
+ATOM    696   CB ALA A  97       1.864  -4.311  30.080  0.00  0.00           C 0
+ATOM    910   CA ILE A 125       5.711 -10.423  31.906  0.00  0.00           C 0
+ATOM    914  CG1 ILE A 125       3.968 -10.635  30.100  0.00  0.00           C 0
+ATOM    915  CG2 ILE A 125       4.083 -12.342  31.938  0.00  0.00           C 0
+ATOM    661    C PHE A  93       0.677  -5.106  34.445  0.00  0.00           C 0
+ATOM    907  CG2 ILE A 124       6.796  -6.018  30.870  0.00  0.00           C 0
+ATOM    912    O ILE A 125       6.041 -11.143  34.173  0.00  0.00           O 0
+ATOM    671   CA SER A  94      -0.806  -6.519  33.127  0.00  0.00           C 0
+ATOM    644   OG SER A  90       0.525 -10.968  37.477  0.00  0.00           O 0
+ATOM    642    O SER A  90      -0.308  -7.917  36.717  0.00  0.00           O 0
+ATOM    670    N SER A  94      -0.221  -6.085  34.393  0.00  0.00           N 0
+TER
+END

@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    49:
+HEADER 0  - Pocket Score                      : -0.0733
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.9041
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5960
+HEADER 5  - Mean B-factor of pocket residues  : 0.2373
+HEADER 6  - Hydrophobicity Score              : 25.6667
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 201.7146
+HEADER 10 - Pocket volume (convex hull)       : 2.2187
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.2381
+ATOM   5492   CG GLU U 434      -8.018  48.379  44.130  0.00  0.00           C 0
+ATOM   5530   CG PHE U 438     -10.977  45.738  50.186  0.00  0.00           C 0
+ATOM   5529   CB PHE U 438      -9.943  45.062  49.326  0.00  0.00           C 0
+ATOM   5531  CD1 PHE U 438     -10.603  46.720  51.100  0.00  0.00           C 0
+ATOM   5495  OE2 GLU U 434      -9.807  49.727  43.291  0.47  9.64           O 0
+ATOM   5490    O GLU U 434      -7.743  45.431  46.382  0.50  5.36           O 0
+ATOM   5532  CD2 PHE U 438     -12.317  45.369  50.114  0.00  0.00           C 0
+ATOM   5502  ND1 HIS U 435     -12.531  43.533  43.811  0.54  6.56           N 0
+ATOM   5504  CE1 HIS U 435     -13.259  44.223  42.953  0.00  0.00           C 0
+ATOM   5505  NE2 HIS U 435     -12.489  44.574  41.939  0.86  2.19           N 0
+ATOM   5503  CD2 HIS U 435     -11.221  44.089  42.154  0.00  0.00           C 0
+ATOM   5501   CG HIS U 435     -11.240  43.432  43.337  0.00  0.00           C 0
+ATOM   5496    N HIS U 435      -8.478  44.474  44.478  0.00  0.00           N 0
+ATOM   5489    C GLU U 434      -7.703  45.315  45.156  0.00  0.00           C 0
+ATOM   5497   CA HIS U 435      -9.450  43.601  45.127  0.00  0.00           C 0
+TER
+END

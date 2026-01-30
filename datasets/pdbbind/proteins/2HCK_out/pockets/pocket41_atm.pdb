@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    41:
+HEADER 0  - Pocket Score                      : -0.2010
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.8955
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5516
+HEADER 5  - Mean B-factor of pocket residues  : 0.4597
+HEADER 6  - Hydrophobicity Score              : 5.8571
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.2857
+HEADER 9  - Pocket volume (Monte Carlo)       : 335.7847
+HEADER 10 - Pocket volume (convex hull)       : 26.0806
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.3684
+ATOM   5939  OE2 GLU B 255      20.600  48.875 172.627  0.64  2.14           O 0
+ATOM   4400  CD2 HIS B  97      17.273  48.580 177.252  0.00  0.00           C 0
+ATOM   6240  ND2 ASN B 287      23.860  49.287 175.490  0.00  0.00           N 0
+ATOM   4402  NE2 HIS B  97      17.916  49.314 178.106  0.00  0.00           N 0
+ATOM   6237   CB ASN B 287      25.064  47.178 175.674  0.00  0.00           C 0
+ATOM   6238   CG ASN B 287      24.853  48.637 176.067  0.00  0.00           C 0
+ATOM   4374    O ILE B  95      20.016  43.462 174.552  0.63  5.36           O 0
+ATOM   4393    N HIS B  97      17.002  46.968 174.209  0.00  0.00           N 0
+ATOM   4381   CA HIS B  96      18.302  45.176 173.279  0.00  0.00           C 0
+ATOM   6234   CA ASN B 287      26.399  46.560 176.108  0.00  0.00           C 0
+ATOM   6235    C ASN B 287      26.169  45.100 176.406  0.00  0.00           C 0
+ATOM   6250   CD LYS B 288      25.831  44.311 181.226  0.00  0.00           C 0
+ATOM   4387  CD2 HIS B  96      20.797  45.311 171.488  0.00  0.00           C 0
+ATOM   6239  OD1 ASN B 287      25.554  49.244 176.874  0.56  8.57           O 0
+ATOM   4401  CE1 HIS B  97      17.946  50.576 177.686  0.00  0.00           C 0
+ATOM   6248   CB LYS B 288      26.296  43.241 178.860  0.00  0.00           C 0
+ATOM   6263  ND1 HIS B 289      22.708  41.437 176.357  0.56  2.19           N 0
+ATOM   6265  CE1 HIS B 289      21.934  40.719 177.142  0.00  0.00           C 0
+ATOM   6251   CE LYS B 288      25.127  43.180 182.010  0.00  0.00           C 0
+ATOM   6236    O ASN B 287      25.217  44.453 175.970  0.59  2.14           O 0
+TER
+END

@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    22:
+HEADER 0  - Pocket Score                      : -0.1108
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 4.1544
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5292
+HEADER 5  - Mean B-factor of pocket residues  : 0.3754
+HEADER 6  - Hydrophobicity Score              : 1.4000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.2000
+HEADER 9  - Pocket volume (Monte Carlo)       : 289.9348
+HEADER 10 - Pocket volume (convex hull)       : 8.2968
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0588
+ATOM   1306  OE1 GLU A 160      34.991  26.057  -3.154  0.37  9.64           O 0
+ATOM   3115   CGAGLU B 160      33.201  26.966   3.248  0.00  0.00           C 0
+ATOM   3113   CBAGLU B 160      34.411  26.784   4.150  0.00  0.00           C 0
+ATOM   3121  OE2AGLU B 160      32.438  28.855   1.997  0.52  3.21           O 0
+ATOM   3107   CAAGLU B 160      34.959  25.354   4.214  0.00  0.00           C 0
+ATOM   1307  OE2 GLU A 160      36.788  24.913  -3.691  0.00  0.00           O 0
+ATOM   3144   CA SER B 163      38.619  22.099   3.593  0.00  0.00           C 0
+ATOM   3147   CB SER B 163      40.136  22.308   3.634  0.00  0.00           C 0
+ATOM   3148   OG SER B 163      40.454  23.597   4.124  0.47  7.50           O 0
+ATOM   3111    OAGLU B 160      37.125  25.215   5.231  0.53  5.36           O 0
+ATOM   3146    O SER B 163      39.224  19.981   2.628  0.00  0.00           O 0
+ATOM   3165  OE2 GLU B 165      37.943  19.351  -2.504  0.24  8.57           O 0
+ATOM   3152    O LEU B 164      35.499  20.280   0.879  0.59  2.14           O 0
+ATOM   3145    C SER B 163      38.322  20.712   3.058  0.00  0.00           C 0
+ATOM   3104   NZ LYS B 159      33.653  22.139  -0.938  0.49  5.47           N 0
+ATOM   3099    O LYS B 159      35.235  22.611   4.156  0.00  0.00           O 0
+TER
+END

@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    54:
+HEADER 0  - Pocket Score                      : -0.0866
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.9190
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5311
+HEADER 5  - Mean B-factor of pocket residues  : 0.3645
+HEADER 6  - Hydrophobicity Score              : 37.2222
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 3.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 193.5635
+HEADER 10 - Pocket volume (convex hull)       : 7.9220
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.5000
+ATOM   4167  CG1 VAL U 265     -12.697  35.660  46.322  0.00  0.00           C 0
+ATOM   5604  CG2 ILE U 447      -6.947  34.084  49.813  0.00  0.00           C 0
+ATOM   5540   CB PHE U 439      -9.649  39.614  49.418  0.00  0.00           C 0
+ATOM   4174  OG1 THR U 266     -11.985  31.444  49.673  0.48  3.21           O 0
+ATOM   5579    O ASP U 444     -11.477  34.051  54.710  0.00  0.00           O 0
+ATOM   5594    O PRO U 446      -8.162  32.136  52.453  0.67  1.07           O 0
+ATOM   5571  CD1 ILE U 442     -12.322  40.047  53.224  0.00  0.00           C 0
+ATOM   5541   CG PHE U 439     -10.698  39.748  48.360  0.00  0.00           C 0
+ATOM   5542  CD1 PHE U 439     -11.919  40.350  48.643  0.00  0.00           C 0
+ATOM   4197   SG CYS U 269      -8.196  34.776  46.059  0.00  0.00           S 0
+ATOM   5593    C PRO U 446      -7.379  32.919  52.984  0.00  0.00           C 0
+ATOM   5592   CA PRO U 446      -7.752  33.697  54.242  0.00  0.00           C 0
+ATOM   5543  CD2 PHE U 439     -10.480  39.232  47.088  0.00  0.00           C 0
+ATOM   5539    O PHE U 439      -9.288  39.558  52.569  0.60  3.21           O 0
+ATOM   5576    N ASP U 444     -11.301  36.459  55.721  0.67  4.37           N 0
+ATOM   5605  CD1 ILE U 447      -5.291  35.726  51.505  0.00  0.00           C 0
+ATOM   5573   CA GLY U 443      -9.867  38.304  55.122  0.00  0.00           C 0
+TER
+END

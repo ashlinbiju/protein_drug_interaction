@@ -1,0 +1,57 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     2:
+HEADER 0  - Pocket Score                      : 0.6093
+HEADER 1  - Drug Score                        : 0.5911
+HEADER 2  - Number of alpha spheres           :    41
+HEADER 3  - Mean alpha-sphere radius          : 4.2416
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5983
+HEADER 5  - Mean B-factor of pocket residues  : 0.1498
+HEADER 6  - Hydrophobicity Score              : 18.9286
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.3571
+HEADER 9  - Pocket volume (Monte Carlo)       : 621.7512
+HEADER 10 - Pocket volume (convex hull)       : 106.0896
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 13.1765
+HEADER 13 - Number of apolar alpha sphere     :    17
+HEADER 14 - Proportion of apolar alpha sphere : 0.4146
+ATOM    411    NAILE A  50      -8.157  10.652  27.872  0.00  0.00           N 0
+ATOM   1236    NAILE B  50      -3.922  12.454  27.776  0.00  0.00           N 0
+ATOM    417    OAILE A  50      -6.342  11.154  25.381  0.00  0.00           O 0
+ATOM    419   CBAILE A  50      -9.111  11.353  25.737  0.00  0.00           C 0
+ATOM    423  CG2AILE A  50      -8.881  11.212  24.239  0.00  0.00           C 0
+ATOM   1226    OAGLY B  48      -4.794  13.689  23.078  0.00  0.00           O 0
+ATOM   1069  CG2 VAL B  32     -11.991  14.314  19.760  0.00  0.00           C 0
+ATOM   1039   CB ALA B  28     -11.625  19.570  22.981  0.00  0.00           C 0
+ATOM   1533  CG2 ILE B  84     -14.423  17.441  23.014  0.00  0.00           C 0
+ATOM   1534  CD1 ILE B  84     -13.641  15.016  24.814  0.00  0.00           C 0
+ATOM   1047  OD2 ASP B  29      -6.292  20.797  20.930  0.24  1.07           O 0
+ATOM   1036   CA ALA B  28     -10.485  20.595  23.015  0.00  0.00           C 0
+ATOM   1218  CD1AILE B  47      -8.700  12.216  20.052  0.00  0.00           C 0
+ATOM   1055  OD2 ASP B  30      -7.909  17.950  17.127  0.00  0.00           O 0
+ATOM   1212   CBAILE B  47      -6.401  12.818  19.187  0.00  0.00           C 0
+ATOM   1216  CG2AILE B  47      -7.105  13.165  17.876  0.00  0.00           C 0
+ATOM    425  CD1AILE A  50     -11.454  11.890  24.973  0.00  0.00           C 0
+ATOM   1051    O ASP B  30     -12.346  18.467  19.773  0.00  0.00           O 0
+ATOM   1228    NAGLY B  49      -3.234  12.657  24.278  0.65  1.09           N 0
+ATOM    685   CG PRO A  81      -0.813  16.378  27.700  0.00  0.00           C 0
+ATOM   1224    CAGLY B  48      -3.699  13.119  23.135  0.00  0.00           C 0
+ATOM   1222   CAAGLY B  48      -2.798  12.917  21.916  0.00  0.00           C 0
+ATOM   1052   CB ASP B  30     -10.232  18.028  17.402  0.00  0.00           C 0
+ATOM   1040    N ASP B  29      -9.273  21.178  20.992  0.00  0.00           N 0
+ATOM   1230   CAAGLY B  49      -4.039  12.822  25.453  0.00  0.00           C 0
+ATOM   1232    CAGLY B  49      -3.210  12.735  26.706  0.00  0.00           C 0
+ATOM   1250  CD1AILE B  50      -3.645  15.253  31.137  0.00  0.00           C 0
+ATOM   1234    OAGLY B  49      -1.994  12.907  26.704  0.43  6.43           O 0
+ATOM    684   CB PRO A  81       0.490  17.119  27.451  0.00  0.00           C 0
+ATOM    692  CG1 VAL A  82      -2.998  20.283  28.436  0.00  0.00           C 0
+ATOM     72  NH2 ARG A   8      -4.585  21.898  23.913  0.00  0.00           N 0
+ATOM   1034    O GLY B  27      -8.498  21.557  24.784  0.00  0.00           O 0
+ATOM    198  OD2 ASP A  25      -9.473  20.954  29.860  0.00  0.00           O 0
+ATOM   1048    N ASP B  30     -10.242  20.004  18.751  0.00  0.00           N 0
+ATOM    686   CD PRO A  81      -0.994  16.320  29.208  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : -0.0741
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.9566
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4406
+HEADER 5  - Mean B-factor of pocket residues  : 0.6303
+HEADER 6  - Hydrophobicity Score              : 15.6000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.2000
+HEADER 9  - Pocket volume (Monte Carlo)       : 244.9679
+HEADER 10 - Pocket volume (convex hull)       : 7.4424
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.4444
+ATOM    407    O LEU H  40      13.544  -9.881   9.080  0.52  6.43           O 0
+ATOM   1768   CA GLY H 193      11.180 -10.443  15.220  0.00  0.00           C 0
+ATOM    410  CD1 LEU H  40      10.569  -7.616  11.037  0.00  0.00           C 0
+ATOM   1411  NE2 GLN H 151       7.231 -14.371   9.725  0.00  0.00           N 0
+ATOM   2256  CE1 PHE I  56       8.304  -9.543   5.162  0.00  0.00           C 0
+ATOM    748  NH1 ARG H  73       5.607 -10.742   7.195  0.45  2.19           N 0
+ATOM   2246  OD1 ASP I  55       5.551 -12.131   3.804  0.00  0.00           O 0
+ATOM    408   CB LEU H  40      10.966  -8.153   8.618  0.00  0.00           C 0
+ATOM    745   CD ARG H  73       5.169  -8.704   9.375  0.00  0.00           C 0
+ATOM   1350    O TRP H 141       6.426  -8.807  12.672  0.73  2.14           O 0
+ATOM   1408   CG GLN H 151       5.697 -13.022  11.015  0.00  0.00           C 0
+ATOM   1362   CA GLY H 142       7.153  -9.831  15.217  0.00  0.00           C 0
+ATOM   1371  OD1 ASN H 143       7.517 -14.568  14.380  0.48  9.64           O 0
+ATOM    404    N LEU H  40      12.294  -8.956   6.749  0.00  0.00           N 0
+ATOM    402  OE1 GLU H  39      14.494 -13.130   6.198  0.00  0.00           O 0
+ATOM    399   CB GLU H  39      13.477 -11.117   4.728  0.00  0.00           C 0
+TER
+END

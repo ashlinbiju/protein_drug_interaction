@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     5:
+HEADER 0  - Pocket Score                      : -0.0112
+HEADER 1  - Drug Score                        : 0.0014
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.9524
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4900
+HEADER 5  - Mean B-factor of pocket residues  : 0.1611
+HEADER 6  - Hydrophobicity Score              : 32.0000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.3000
+HEADER 9  - Pocket volume (Monte Carlo)       : 286.4198
+HEADER 10 - Pocket volume (convex hull)       : 15.7432
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.6111
+ATOM   3987  CE1 TYR B 225      31.629 -58.871 240.582  0.00  0.00           C 0
+ATOM   3991    N GLY B 226      28.108 -56.900 238.491  0.71  3.28           N 0
+ATOM   3985  CD1 TYR B 225      31.565 -58.074 239.444  0.00  0.00           C 0
+ATOM   3425   CG PRO B 157      29.536 -64.325 237.562  0.00  0.00           C 0
+ATOM   3928  CG2 ILE B 218      30.936 -59.280 235.428  0.00  0.00           C 0
+ATOM   3998    O GLU B 227      24.385 -57.948 235.336  0.47  7.50           O 0
+ATOM   3992   CA GLY B 226      26.816 -56.664 239.104  0.00  0.00           C 0
+ATOM   3925    O ILE B 218      32.921 -61.219 237.280  0.74  1.07           O 0
+ATOM   3974    O ILE B 224      28.658 -56.666 234.994  0.00  0.00           O 0
+ATOM   3929  CD1 ILE B 218      29.640 -60.742 233.213  0.00  0.00           C 0
+ATOM   3424   CB PRO B 157      29.434 -64.073 236.090  0.00  0.00           C 0
+ATOM   3371  CG2 ILE B 150      27.058 -63.530 232.280  0.00  0.00           C 0
+ATOM   4331  CE3 TRP B 267      23.108 -62.089 232.764  0.00  0.00           C 0
+ATOM   4333  CZ3 TRP B 267      23.730 -60.953 233.275  0.00  0.00           C 0
+ATOM   3368    O ILE B 150      25.718 -66.352 231.463  0.43  5.36           O 0
+ATOM   3374   CA SER B 151      27.675 -68.123 232.150  0.00  0.00           C 0
+ATOM   3385  OD1 ASP B 152      27.511 -69.178 236.396  0.44  6.43           O 0
+TER
+END

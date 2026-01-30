@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    12:
+HEADER 0  - Pocket Score                      : 0.0330
+HEADER 1  - Drug Score                        : 0.0010
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8313
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5240
+HEADER 5  - Mean B-factor of pocket residues  : 0.4817
+HEADER 6  - Hydrophobicity Score              : -15.3333
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 185.7626
+HEADER 10 - Pocket volume (convex hull)       : 3.3309
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3750
+ATOM    111  NE2 HIS A  15      12.945  -8.342  15.428  0.70  2.19           N 0
+ATOM     58    O LYS A   9      11.603 -10.515  13.707  0.38  3.21           O 0
+ATOM     62   CE LYS A   9      12.260 -14.731  14.815  0.00  0.00           C 0
+ATOM     63   NZ LYS A   9      11.600 -15.338  16.005  0.00  0.00           N 0
+ATOM     56   CA LYS A   9      10.204 -11.719  12.172  0.00  0.00           C 0
+ATOM     61   CD LYS A   9      11.258 -14.112  13.850  0.00  0.00           C 0
+ATOM     54    O GLY A   8       8.316  -9.701  12.515  0.70  6.43           O 0
+ATOM     97   CB GLU A  14       9.467  -8.739  19.695  0.00  0.00           C 0
+ATOM    109  CD2 HIS A  15      11.781  -7.616  15.492  0.00  0.00           C 0
+ATOM     83   CA GLY A  12       7.372  -7.305  14.220  0.00  0.00           C 0
+ATOM     98   CG GLU A  14       8.417  -9.793  20.037  0.00  0.00           C 0
+ATOM     92   CD PRO A  13       5.051  -7.761  15.878  0.00  0.00           C 0
+ATOM     93    N GLU A  14       7.808  -7.270  18.643  0.00  0.00           N 0
+ATOM     86    N PRO A  13       6.139  -6.858  16.292  0.00  0.00           N 0
+TER
+END

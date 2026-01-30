@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     5:
+HEADER 0  - Pocket Score                      : 0.0658
+HEADER 1  - Drug Score                        : 0.0018
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.9489
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6938
+HEADER 5  - Mean B-factor of pocket residues  : 0.0711
+HEADER 6  - Hydrophobicity Score              : 9.5714
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 244.5497
+HEADER 10 - Pocket volume (convex hull)       : 10.6258
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.4348
+ATOM   3441   CG GLU A 510      -0.791  38.878  33.022  0.00  0.00           C 0
+ATOM   2343   CB ALA A 375       4.341  36.528  34.609  0.00  0.00           C 0
+ATOM   3444  OE2 GLU A 510      -2.651  37.411  32.841  0.00  0.00           O 0
+ATOM   3472  OE1 GLN A 513       4.501  36.175  31.163  0.68  7.50           O 0
+ATOM   2321    O GLU A 372       7.077  34.343  33.912  0.00  0.00           O 0
+ATOM   2323   CG GLU A 372       7.388  33.743  30.592  0.00  0.00           C 0
+ATOM   1910  NE2 HIS A 319       7.125  30.158  32.850  0.76  2.19           N 0
+ATOM   2345   CA PHE A 376       5.060  32.747  37.036  0.00  0.00           C 0
+ATOM   2348   CB PHE A 376       6.134  31.765  36.543  0.00  0.00           C 0
+ATOM   2350  CD1 PHE A 376       5.070  29.534  37.038  0.00  0.00           C 0
+ATOM   2377   CG GLN A 379       0.359  33.552  37.345  0.00  0.00           C 0
+ATOM   2344    N PHE A 376       5.299  34.080  36.468  0.73  1.09           N 0
+ATOM   2342    O ALA A 375       3.392  34.933  37.286  0.00  0.00           O 0
+ATOM   1908  CD2 HIS A 319       7.036  29.359  33.964  0.00  0.00           C 0
+ATOM   2376   CB GLN A 379       0.855  32.733  38.501  0.00  0.00           C 0
+ATOM   2341    C ALA A 375       4.442  35.078  36.662  0.00  0.00           C 0
+ATOM   3437   CA GLU A 510       1.565  39.553  33.723  0.00  0.00           C 0
+ATOM   3440   CB GLU A 510       0.160  39.149  34.191  0.00  0.00           C 0
+ATOM   2379  OE1 GLN A 379      -1.336  35.241  37.161  0.32  3.21           O 0
+TER
+END

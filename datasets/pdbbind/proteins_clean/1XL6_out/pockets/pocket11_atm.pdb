@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : -0.0326
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.8502
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5072
+HEADER 5  - Mean B-factor of pocket residues  : 0.2435
+HEADER 6  - Hydrophobicity Score              : 18.5000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 312.3165
+HEADER 10 - Pocket volume (convex hull)       : 15.6276
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.2000
+ATOM   2250    O HIS A 296      71.494 -90.064 231.146  0.56  4.29           O 0
+ATOM   2263  ND1 HIS A 297      71.954 -93.135 228.009  0.60  6.56           N 0
+ATOM   2267    N HIS A 298      72.262 -93.641 232.972  0.67  7.66           N 0
+ATOM   2273  ND1 HIS A 298      69.774 -92.179 234.400  0.00  0.00           N 0
+ATOM   2258   CA HIS A 297      72.984 -92.383 231.036  0.00  0.00           C 0
+ATOM   2251   CB HIS A 296      73.277 -88.034 232.535  0.00  0.00           C 0
+ATOM   2276  NE2 HIS A 298      70.312 -90.711 235.867  0.69  5.47           N 0
+ATOM   2254  CD2 HIS A 296      72.946 -89.999 234.198  0.00  0.00           C 0
+ATOM   2252   CG HIS A 296      73.640 -88.983 233.633  0.00  0.00           C 0
+ATOM   2246  NE2 GLN A 295      67.736 -88.500 228.371  0.00  0.00           N 0
+ATOM   2275  CE1 HIS A 298      69.579 -90.931 234.789  0.00  0.00           C 0
+ATOM   2017    O TRP A 267      66.118 -86.069 230.466  0.47  3.21           O 0
+ATOM   2243   CG GLN A 295      69.663 -87.163 227.791  0.00  0.00           C 0
+ATOM   2247    N HIS A 296      72.689 -87.790 230.174  0.52  2.19           N 0
+ATOM   2029   CA GLY A 268      67.702 -83.991 231.288  0.00  0.00           C 0
+ATOM   2031    O GLY A 268      69.799 -83.305 230.356  0.27  3.21           O 0
+TER
+END

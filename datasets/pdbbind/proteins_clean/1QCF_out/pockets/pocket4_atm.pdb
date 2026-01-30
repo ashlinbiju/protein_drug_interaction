@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     4:
+HEADER 0  - Pocket Score                      : 0.0687
+HEADER 1  - Drug Score                        : 0.0254
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.5578
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3794
+HEADER 5  - Mean B-factor of pocket residues  : 0.2186
+HEADER 6  - Hydrophobicity Score              : 23.1429
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 126.4212
+HEADER 10 - Pocket volume (convex hull)       : 3.0786
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 17.0000
+HEADER 13 - Number of apolar alpha sphere     :    18
+HEADER 14 - Proportion of apolar alpha sphere : 0.7200
+ATOM   3136    C LEU A 475      12.464  59.468  46.177  0.00  0.00           C 0
+ATOM   3137    O LEU A 475      11.368  59.612  45.631  0.60  3.21           O 0
+ATOM   2793   CG PRO A 431      10.847  53.676  47.259  0.00  0.00           C 0
+ATOM   3142    N GLU A 476      12.691  59.804  47.444  0.00  0.00           N 0
+ATOM   3143   CA GLU A 476      11.648  60.401  48.267  0.00  0.00           C 0
+ATOM   3147   CG GLU A 476      12.211  59.143  50.440  0.00  0.00           C 0
+ATOM   3362  OD1 ASN A 501       7.114  56.397  47.368  0.00  0.00           O 0
+ATOM   2792   CB PRO A 431      10.275  53.581  48.647  0.00  0.00           C 0
+ATOM   3113    O ILE A 472      15.042  58.401  49.333  0.00  0.00           O 0
+ATOM   3149  OE1 GLU A 476      12.869  58.168  52.523  0.42  7.50           O 0
+ATOM   3116  CG2 ILE A 472      15.953  56.388  51.608  0.00  0.00           C 0
+ATOM   2816  CD1 ILE A 434      15.513  50.931  49.786  0.00  0.00           C 0
+ATOM   2823  OD1 ASN A 435      12.474  53.794  54.076  0.65  4.29           O 0
+ATOM   2789   CA PRO A 431      10.904  52.283  49.150  0.00  0.00           C 0
+ATOM   3115  CG1 ILE A 472      17.703  54.873  50.616  0.00  0.00           C 0
+ATOM   3111   CA ILE A 472      16.892  56.868  49.320  0.00  0.00           C 0
+ATOM   2824  ND2 ASN A 435      10.589  54.308  52.954  0.68  8.75           N 0
+ATOM   3140  CD1 LEU A 475      14.879  55.133  45.336  0.00  0.00           C 0
+ATOM   2813   CB ILE A 434      14.144  50.434  51.871  0.00  0.00           C 0
+ATOM   3138   CB LEU A 475      13.737  57.369  45.685  0.00  0.00           C 0
+TER
+END

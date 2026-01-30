@@ -1,0 +1,44 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    43:
+HEADER 0  - Pocket Score                      : -0.0590
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.7966
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5652
+HEADER 5  - Mean B-factor of pocket residues  : 0.4763
+HEADER 6  - Hydrophobicity Score              : -3.8889
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.2222
+HEADER 9  - Pocket volume (Monte Carlo)       : 199.3530
+HEADER 10 - Pocket volume (convex hull)       : 10.2125
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1429
+ATOM    195    O PRO A 258      21.698  29.303  24.511  0.31  7.50           O 0
+ATOM   3943    O ASN U 227      19.796  31.100  19.159  0.56  1.07           O 0
+ATOM   3941   CA ASN U 227      18.304  29.210  19.219  0.00  0.00           C 0
+ATOM    192    N PRO A 258      20.860  31.308  22.873  0.00  0.00           N 0
+ATOM    169   CA ALA A 252      24.081  29.371  17.463  0.00  0.00           C 0
+ATOM    189   CA ASN A 257      22.764  32.124  21.623  0.00  0.00           C 0
+ATOM    267  NE2 GLN A 270      19.214  24.229  22.380  0.62  4.37           N 0
+ATOM    243  OD1 ASN A 267      24.130  21.634  23.081  0.40  4.29           O 0
+ATOM    242   CG ASN A 267      24.495  21.848  21.923  0.00  0.00           C 0
+ATOM    244  ND2 ASN A 267      25.425  22.750  21.626  0.27  6.56           N 0
+ATOM    728  OG1 THR A 328      20.786  24.637  16.898  0.60  3.21           O 0
+ATOM    727   CB THR A 328      19.766  25.609  16.648  0.00  0.00           C 0
+ATOM    740  CD1 LEU A 330      25.209  23.654  19.190  0.00  0.00           C 0
+ATOM    241   CB ASN A 267      23.887  21.057  20.756  0.00  0.00           C 0
+ATOM    739   CG LEU A 330      25.821  24.516  18.117  0.00  0.00           C 0
+ATOM    738   CB LEU A 330      24.929  24.413  16.880  0.00  0.00           C 0
+ATOM    240    O ASN A 267      20.913  20.617  19.266  0.58  2.14           O 0
+ATOM    238   CA ASN A 267      22.486  20.528  21.099  0.00  0.00           C 0
+ATOM    726    O THR A 328      21.554  27.654  15.883  0.44  1.07           O 0
+ATOM   3940    N ASN U 227      17.800  29.084  20.617  0.26  1.09           N 0
+ATOM    204    N PRO A 261      23.987  25.591  27.465  0.23  1.09           N 0
+ATOM    266  OE1 GLN A 270      19.246  23.402  24.468  0.46  5.36           O 0
+TER
+END

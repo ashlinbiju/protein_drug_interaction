@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    27:
+HEADER 0  - Pocket Score                      : -0.0134
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.8204
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5473
+HEADER 5  - Mean B-factor of pocket residues  : 0.1609
+HEADER 6  - Hydrophobicity Score              : -8.3333
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 208.5320
+HEADER 10 - Pocket volume (convex hull)       : 1.8307
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.5333
+ATOM   7584    C GLU X 448      -3.597  56.035  39.813  0.00  0.00           C 0
+ATOM   6935   CG PRO X 366       2.911  58.433  40.278  0.00  0.00           C 0
+ATOM   7585    O GLU X 448      -3.745  56.247  41.018  0.55  4.29           O 0
+ATOM   7586   CB GLU X 448      -1.667  54.695  38.969  0.00  0.00           C 0
+ATOM   6945   NZ LYS X 367      -0.689  60.940  38.426  0.32  4.37           N 0
+ATOM   7587   CG GLU X 448      -0.764  54.081  40.014  0.00  0.00           C 0
+ATOM   7621   CB LEU X 452      -3.604  59.034  43.570  0.00  0.00           C 0
+ATOM   7588   CD GLU X 448       0.614  53.768  39.462  0.00  0.00           C 0
+ATOM   7589  OE1 GLU X 448       1.319  54.713  39.038  0.82  8.57           O 0
+ATOM   7624  CD2 LEU X 452      -2.018  60.835  43.269  0.00  0.00           C 0
+ATOM   7592   CA HIS X 449      -4.224  58.314  39.253  0.00  0.00           C 0
+ATOM   7591    N HIS X 449      -3.802  56.966  38.885  0.00  0.00           N 0
+ATOM   6897    O ASP X 362       2.424  61.116  43.140  0.70  3.21           O 0
+ATOM   7623  CD1 LEU X 452      -2.681  60.245  45.605  0.00  0.00           C 0
+ATOM   6900  OD1 ASP X 362       0.836  61.385  46.369  0.00  0.00           O 0
+TER
+END

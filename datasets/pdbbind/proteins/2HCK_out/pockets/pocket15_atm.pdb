@@ -1,0 +1,44 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    15:
+HEADER 0  - Pocket Score                      : -0.0879
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.8910
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5959
+HEADER 5  - Mean B-factor of pocket residues  : 0.3584
+HEADER 6  - Hydrophobicity Score              : 4.7778
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 5.2222
+HEADER 9  - Pocket volume (Monte Carlo)       : 337.5403
+HEADER 10 - Pocket volume (convex hull)       : 30.7503
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   8127   CA ARG B 497      48.524  44.844 134.265  0.00  0.00           C 0
+ATOM   8172   CD LYS B 500      50.095  50.184 131.242  0.00  0.00           C 0
+ATOM   8120    O MET B 496      50.940  45.020 135.179  0.00  0.00           O 0
+ATOM   8131   CG ARG B 497      47.631  43.692 132.119  0.00  0.00           C 0
+ATOM   8227    O GLU B 505      46.425  49.632 131.752  0.49  3.21           O 0
+ATOM   8129    O ARG B 497      47.789  47.017 134.869  0.00  0.00           O 0
+ATOM   8231  OE1 GLU B 505      44.306  51.198 127.723  0.62  5.36           O 0
+ATOM   8228   CB GLU B 505      46.435  51.876 129.872  0.00  0.00           C 0
+ATOM   8200  NH2 ARG B 502      49.464  51.886 127.995  0.33  5.47           N 0
+ATOM   8153    O TRP B 499      52.976  47.635 135.379  0.00  0.00           O 0
+ATOM   8174   NZ LYS B 500      52.009  50.585 129.697  0.70  9.84           N 0
+ATOM   8173   CE LYS B 500      51.460  50.850 131.018  0.00  0.00           C 0
+ATOM   8133   NE ARG B 497      45.455  44.364 131.165  0.66  7.66           N 0
+ATOM   4033  OE2 GLU A 510      42.283  47.350 127.762  0.65  9.64           O 0
+ATOM   8136  NH2 ARG B 497      43.342  45.237 130.779  0.35  3.28           N 0
+ATOM   8134   CZ ARG B 497      44.174  44.174 130.796  0.00  0.00           C 0
+ATOM   8170   CB LYS B 500      49.870  49.701 133.867  0.00  0.00           C 0
+ATOM   8122   CG MET B 496      53.131  42.027 134.391  0.00  0.00           C 0
+ATOM    954    O THR A 179      52.943  40.881 128.151  0.40  8.57           O 0
+ATOM   8095  ND2 ASN B 493      48.720  39.981 131.412  0.61  2.19           N 0
+ATOM   8121   CB MET B 496      51.782  41.718 135.018  0.00  0.00           C 0
+ATOM   8119    C MET B 496      50.435  43.898 135.276  0.00  0.00           C 0
+TER
+END

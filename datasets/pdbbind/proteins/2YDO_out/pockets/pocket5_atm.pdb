@@ -1,0 +1,47 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     5:
+HEADER 0  - Pocket Score                      : 0.1272
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    31
+HEADER 3  - Mean alpha-sphere radius          : 3.8871
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5469
+HEADER 5  - Mean B-factor of pocket residues  : 0.4705
+HEADER 6  - Hydrophobicity Score              : 18.6667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 393.3793
+HEADER 10 - Pocket volume (convex hull)       : 28.2369
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 5.7143
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.2258
+ATOM   1486  CD1 LEU A 202      -5.784  20.760 -47.598  0.00  0.00           C 0
+ATOM   1514   CG ARG A 206      -3.708  25.132 -49.373  0.00  0.00           C 0
+ATOM   1508  NH2 ARG A 205      -2.636  18.564 -47.810  0.00  0.00           N 0
+ATOM   1517   CZ ARG A 206      -5.341  23.121 -51.422  0.00  0.00           C 0
+ATOM   1570  OE1 GLU A 212       6.945  24.403 -48.746  0.75  7.50           O 0
+ATOM   1542   CG LYS A 209       3.049  24.585 -49.934  0.00  0.00           C 0
+ATOM   1544   CE LYS A 209       3.050  22.920 -51.804  0.00  0.00           C 0
+ATOM   1571  OE2 GLU A 212       7.121  23.930 -46.607  0.00  0.00           O 0
+ATOM   1545   NZ LYS A 209       2.238  22.036 -52.690  0.00  0.00           N 0
+ATOM   1518  NH1 ARG A 206      -4.276  23.185 -52.214  0.63  5.47           N 0
+ATOM   1543   CD LYS A 209       2.193  23.679 -50.799  0.00  0.00           C 0
+ATOM   1505   NE ARG A 205      -1.796  20.111 -46.328  0.00  0.00           N 0
+ATOM   1537    N LYS A 209       2.268  26.612 -46.785  0.00  0.00           N 0
+ATOM   1531    C LEU A 208       2.844  27.137 -45.705  0.00  0.00           C 0
+ATOM   1533   CB LEU A 208       1.741  26.476 -43.544  0.00  0.00           C 0
+ATOM   1532    O LEU A 208       4.062  27.270 -45.593  0.53  2.14           O 0
+ATOM   1536  CD2 LEU A 208       2.565  25.144 -41.599  0.00  0.00           C 0
+ATOM   1534   CG LEU A 208       2.816  26.371 -42.458  0.00  0.00           C 0
+ATOM   1506   CZ ARG A 205      -2.134  18.856 -46.617  0.00  0.00           C 0
+ATOM   1541   CB LYS A 209       2.221  25.319 -48.887  0.00  0.00           C 0
+ATOM   1503   CG ARG A 205      -0.841  22.010 -45.061  0.00  0.00           C 0
+ATOM   1501    O ARG A 205      -0.045  25.064 -46.349  0.00  0.00           O 0
+ATOM   1500    C ARG A 205      -1.232  25.054 -46.019  0.00  0.00           C 0
+ATOM   1510   CA ARG A 206      -1.898  26.312 -48.003  0.00  0.00           C 0
+ATOM   1538   CA LYS A 209       3.041  26.229 -47.966  0.00  0.00           C 0
+TER
+END

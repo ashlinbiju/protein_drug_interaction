@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     5:
+HEADER 0  - Pocket Score                      : 0.1527
+HEADER 1  - Drug Score                        : 0.0215
+HEADER 2  - Number of alpha spheres           :    31
+HEADER 3  - Mean alpha-sphere radius          : 3.6504
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3798
+HEADER 5  - Mean B-factor of pocket residues  : 0.1566
+HEADER 6  - Hydrophobicity Score              : 23.3846
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 214.3455
+HEADER 10 - Pocket volume (convex hull)       : 12.7790
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 10.6667
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.3871
+ATOM    744   CB HIS H  71       1.268   2.273   8.891  0.00  0.00           C 0
+ATOM    804  OE1 GLU H  77       1.713   1.706   5.460  0.73  8.57           O 0
+ATOM    747  CD2 HIS H  71      -1.024   1.174   9.411  0.00  0.00           C 0
+ATOM    287  CD1 ILE H  24      -2.533   4.544   9.420  0.00  0.00           C 0
+ATOM    832  CD1 ILE H  79       0.534   6.623   3.028  0.00  0.00           C 0
+ATOM    734    O LYS H  70       4.763   3.030   9.907  0.57  5.36           O 0
+ATOM    300    N SER H  27       3.780   6.590  15.976  0.42  1.09           N 0
+ATOM   1463  CD2 LEU H 155       4.421   1.526  14.052  0.00  0.00           C 0
+ATOM    303    O SER H  27       6.705   5.893  14.420  0.51  3.21           O 0
+ATOM    302    C SER H  27       6.043   6.735  15.073  0.00  0.00           C 0
+ATOM    289   CA GLY H  25       1.456   8.513  12.913  0.00  0.00           C 0
+ATOM   1163    O TYR H 117       6.306   8.777  10.142  0.77  3.21           O 0
+ATOM    746  ND1 HIS H  71       0.129   1.927  11.105  0.00  0.00           N 0
+ATOM    274    O GLU H  23      -0.482   4.767  14.139  0.35  3.21           O 0
+ATOM    288    N GLY H  25       0.606   7.451  12.339  0.53  5.47           N 0
+ATOM    286  CG2 ILE H  24      -1.551   7.491   9.751  0.00  0.00           C 0
+ATOM   1167  CD2 TYR H 117       1.521   9.449   8.134  0.00  0.00           C 0
+ATOM    307   CA PRO H  28       6.703   8.554  13.559  0.00  0.00           C 0
+ATOM    292    N MET H  26       1.313   7.351  15.048  0.00  0.00           N 0
+ATOM    831  CG2 ILE H  79       3.144   7.139   4.862  0.00  0.00           C 0
+ATOM   1169  CE2 TYR H 117       0.369   9.918   7.562  0.00  0.00           C 0
+ATOM    730    O GLY H  69       5.019   5.725   7.242  0.00  0.00           O 0
+ATOM   1164   CB TYR H 117       4.061   9.290   8.220  0.00  0.00           C 0
+TER
+END

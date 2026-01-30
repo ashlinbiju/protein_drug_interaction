@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    15:
+HEADER 0  - Pocket Score                      : -0.0192
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 4.1859
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6539
+HEADER 5  - Mean B-factor of pocket residues  : 0.3759
+HEADER 6  - Hydrophobicity Score              : 46.4000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.8000
+HEADER 9  - Pocket volume (Monte Carlo)       : 203.5893
+HEADER 10 - Pocket volume (convex hull)       : 2.1699
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3000
+ATOM   2110  NE2 HIS H 230      18.933   2.844  32.857  0.81  6.56           N 0
+ATOM   1263    O ALA H 129      14.981   7.928  34.652  0.00  0.00           O 0
+ATOM   1287    O LEU H 130      13.891   3.996  36.556  0.44  9.64           O 0
+ATOM   1266   CA ALA H 129A     16.162   9.426  36.677  0.00  0.00           C 0
+ATOM   2109  CE1 HIS H 230      19.348   3.838  32.095  0.00  0.00           C 0
+ATOM   1262    C ALA H 129      15.726   8.862  34.339  0.00  0.00           C 0
+ATOM   1265    N ALA H 129A     16.306   9.662  35.245  0.74  1.09           N 0
+ATOM   2125  CD2 PHE H 232      21.392   8.206  31.849  0.00  0.00           C 0
+ATOM   1242  NH1 ARG H 126      23.847   9.902  36.185  0.00  0.00           N 0
+ATOM   1264   CB ALA H 129      17.449   8.927  32.511  0.00  0.00           C 0
+ATOM   1236    O ARG H 126      18.407  11.482  34.613  0.64  2.14           O 0
+ATOM   1238   CG ARG H 126      21.509  12.216  35.225  0.00  0.00           C 0
+ATOM   1269   CB ALA H 129A     16.990  10.448  37.503  0.00  0.00           C 0
+ATOM   2127  CE2 PHE H 232      22.215   9.168  32.448  0.00  0.00           C 0
+ATOM   1288   CB LEU H 130      14.491   4.791  34.017  0.00  0.00           C 0
+ATOM   1290  CD1 LEU H 130      15.932   3.134  32.993  0.00  0.00           C 0
+TER
+END

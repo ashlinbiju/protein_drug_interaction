@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : 0.0175
+HEADER 1  - Drug Score                        : 0.0048
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.0215
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5715
+HEADER 5  - Mean B-factor of pocket residues  : 0.2939
+HEADER 6  - Hydrophobicity Score              : 6.5714
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.7143
+HEADER 9  - Pocket volume (Monte Carlo)       : 250.1582
+HEADER 10 - Pocket volume (convex hull)       : 9.3132
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.7333
+ATOM     10   CB ASP L   1A     10.858  19.931  16.476  0.00  0.00           C 0
+ATOM   1195   CG PRO H 120      13.172  14.271  15.154  0.00  0.00           C 0
+ATOM   1189  NE2 HIS H 119       9.104  16.370  15.571  0.00  0.00           N 0
+ATOM   1144  CE2 PHE H 114      13.407  16.337  11.571  0.00  0.00           C 0
+ATOM    475   CA SER H  48      17.508  13.172  13.874  0.00  0.00           C 0
+ATOM      5   CB ALA L   1B     15.435  18.986  18.530  0.00  0.00           C 0
+ATOM    478   CB SER H  48      18.941  13.700  14.027  0.00  0.00           C 0
+ATOM    480    N ASP H  49      17.388  14.004  11.571  0.00  0.00           N 0
+ATOM     18   CB CYS L   1      13.179  15.376  19.599  0.00  0.00           C 0
+ATOM    469    O ILE H  47      17.373  12.637  16.610  0.00  0.00           O 0
+ATOM    485   CG ASP H  49      18.275  15.981   9.428  0.00  0.00           C 0
+ATOM    486  OD1 ASP H  49      18.263  17.136   8.991  0.50  5.36           O 0
+ATOM    487  OD2 ASP H  49      19.307  15.460   9.878  0.00  0.00           O 0
+ATOM   1145   CZ PHE H 114      14.091  15.141  11.334  0.00  0.00           C 0
+ATOM      6    N ASP L   1A     12.788  19.828  17.920  0.61  1.09           N 0
+TER
+END

@@ -1,0 +1,46 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    24:
+HEADER 0  - Pocket Score                      : 0.0089
+HEADER 1  - Drug Score                        : 0.0110
+HEADER 2  - Number of alpha spheres           :    35
+HEADER 3  - Mean alpha-sphere radius          : 3.7477
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4396
+HEADER 5  - Mean B-factor of pocket residues  : 0.3283
+HEADER 6  - Hydrophobicity Score              : 39.5455
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.4545
+HEADER 9  - Pocket volume (Monte Carlo)       : 252.7955
+HEADER 10 - Pocket volume (convex hull)       : 15.8114
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 29.0000
+HEADER 13 - Number of apolar alpha sphere     :    30
+HEADER 14 - Proportion of apolar alpha sphere : 0.8571
+ATOM   4692   CA VAL U 332     -17.228  29.931  37.229  0.00  0.00           C 0
+ATOM   4731   CB SER U 336     -21.333  31.786  39.936  0.00  0.00           C 0
+ATOM   4732   OG SER U 336     -22.234  30.817  39.421  0.67  5.36           O 0
+ATOM   4684    O HIS U 331     -18.252  27.403  36.833  0.00  0.00           O 0
+ATOM   4695   CB VAL U 332     -16.197  30.799  38.013  0.00  0.00           C 0
+ATOM   4159   CB PRO U 264     -17.078  31.733  44.148  0.00  0.00           C 0
+ATOM   4183  ND2 ASN U 267     -15.338  27.438  44.161  0.69  4.37           N 0
+ATOM   4679  CD1 LEU U 330     -15.836  24.624  39.876  0.00  0.00           C 0
+ATOM   4160   CG PRO U 264     -17.927  32.844  44.720  0.00  0.00           C 0
+ATOM   4734   CA ALA U 337     -19.553  36.073  39.949  0.00  0.00           C 0
+ATOM   4769  CG2 VAL U 342     -16.384  38.224  41.749  0.00  0.00           C 0
+ATOM   4758   CB ALA U 340     -18.746  36.274  44.406  0.00  0.00           C 0
+ATOM   4168  CG2 VAL U 265     -14.818  35.791  45.034  0.00  0.00           C 0
+ATOM   4678   CG LEU U 330     -14.618  25.509  40.129  0.00  0.00           C 0
+ATOM   4730    O SER U 336     -20.594  34.211  41.756  0.71  2.14           O 0
+ATOM   4189  CG1 ILE U 268     -12.110  32.516  40.693  0.00  0.00           C 0
+ATOM   4191  CD1 ILE U 268     -12.824  33.781  40.294  0.00  0.00           C 0
+ATOM   4729    C SER U 336     -20.978  34.182  40.586  0.00  0.00           C 0
+ATOM   4162    N VAL U 265     -14.587  32.778  44.772  0.00  0.00           N 0
+ATOM   4696  CG1 VAL U 332     -14.892  30.040  38.155  0.00  0.00           C 0
+ATOM   4180   CB ASN U 267     -13.121  28.309  43.678  0.00  0.00           C 0
+ATOM   4697  CG2 VAL U 332     -15.971  32.124  37.333  0.00  0.00           C 0
+ATOM   4733    N ALA U 337     -20.544  35.035  39.658  0.00  0.00           N 0
+ATOM   4737   CB ALA U 337     -18.708  36.353  38.707  0.00  0.00           C 0
+TER
+END

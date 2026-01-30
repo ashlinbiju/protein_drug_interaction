@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    18:
+HEADER 0  - Pocket Score                      : -0.0562
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.1841
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6474
+HEADER 5  - Mean B-factor of pocket residues  : 0.7824
+HEADER 6  - Hydrophobicity Score              : -7.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 295.8947
+HEADER 10 - Pocket volume (convex hull)       : 5.2806
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.3889
+ATOM   3516    N SER A 522      22.296  35.148  88.716  0.78  1.09           N 0
+ATOM   3511    C THR A 521      22.976  34.394  89.582  0.00  0.00           C 0
+ATOM   3513   CB THR A 521      22.816  33.268  91.806  0.00  0.00           C 0
+ATOM   3510   CA THR A 521      22.146  33.422  90.430  0.00  0.00           C 0
+ATOM   3527  OG1 THR A 523      19.960  39.985  88.818  0.36  6.43           O 0
+ATOM   3528  CG2 THR A 523      18.219  38.376  88.335  0.00  0.00           C 0
+ATOM   3549   CB GLN A 526      27.460  42.231  89.715  0.00  0.00           C 0
+ATOM   3553  NE2 GLN A 526      27.991  41.050  92.145  0.00  0.00           N 0
+ATOM   3544   CD PRO A 525      23.332  40.507  87.620  0.00  0.00           C 0
+ATOM   3512    O THR A 521      24.205  34.460  89.717  0.00  0.00           O 0
+ATOM   3522    N THR A 523      21.198  37.815  87.552  0.00  0.00           N 0
+ATOM   3517   CA SER A 522      22.951  36.125  87.842  0.00  0.00           C 0
+ATOM   3520   CB SER A 522      23.986  35.423  86.951  0.00  0.00           C 0
+ATOM   3543   CG PRO A 525      22.875  41.297  88.855  0.00  0.00           C 0
+ATOM   3541    O PRO A 525      26.136  42.001  87.120  0.44  5.36           O 0
+TER
+END

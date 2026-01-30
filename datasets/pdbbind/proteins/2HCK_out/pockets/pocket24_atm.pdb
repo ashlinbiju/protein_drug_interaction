@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    24:
+HEADER 0  - Pocket Score                      : -0.1193
+HEADER 1  - Drug Score                        : 0.0010
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.8643
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5819
+HEADER 5  - Mean B-factor of pocket residues  : 0.9414
+HEADER 6  - Hydrophobicity Score              : 44.1667
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 265.9003
+HEADER 10 - Pocket volume (convex hull)       : 10.2445
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.5333
+ATOM   7850   CG PRO B 469      64.843  54.477 150.539  0.00  0.00           C 0
+ATOM   7837    O ASN B 468      62.000  51.960 148.799  0.79  4.29           O 0
+ATOM   7443  CG2 ILE B 426      57.721  53.416 150.436  0.00  0.00           C 0
+ATOM   7876  CG2 ILE B 472      61.364  55.054 145.572  0.00  0.00           C 0
+ATOM   7836    C ASN B 468      62.642  51.795 149.830  0.00  0.00           C 0
+ATOM   7846   CA PRO B 469      64.366  53.149 148.714  0.00  0.00           C 0
+ATOM   7851   CD PRO B 469      64.378  53.114 151.073  0.00  0.00           C 0
+ATOM   7422   CB PHE B 424      54.619  55.329 155.509  0.00  0.00           C 0
+ATOM   7421    O PHE B 424      55.404  52.643 154.013  0.53  1.07           O 0
+ATOM   7406    N ALA B 422      58.091  56.118 156.996  0.00  0.00           N 0
+ATOM   7442  CG1 ILE B 426      57.393  51.531 152.112  0.00  0.00           C 0
+ATOM   7841  ND2 ASN B 468      59.999  50.920 154.118  0.68  3.28           N 0
+ATOM   7424  CD1 PHE B 424      53.730  55.893 153.185  0.00  0.00           C 0
+ATOM   7838   CB ASN B 468      61.581  51.395 152.179  0.00  0.00           C 0
+ATOM   7409    O ALA B 422      59.645  53.099 157.510  0.64  5.36           O 0
+ATOM   7407   CA ALA B 422      58.971  55.401 157.913  0.00  0.00           C 0
+TER
+END

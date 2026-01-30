@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     1:
+HEADER 0  - Pocket Score                      : 0.4194
+HEADER 1  - Drug Score                        : 0.1825
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.8794
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4516
+HEADER 5  - Mean B-factor of pocket residues  : 0.0000
+HEADER 6  - Hydrophobicity Score              : 43.4545
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.0909
+HEADER 9  - Pocket volume (Monte Carlo)       : 272.3395
+HEADER 10 - Pocket volume (convex hull)       : 14.1987
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 15.0000
+HEADER 13 - Number of apolar alpha sphere     :    16
+HEADER 14 - Proportion of apolar alpha sphere : 0.6957
+ATOM   1570    N THR A 199      -2.776   0.266  18.937  0.00  0.00           N 0
+ATOM   1563   CA LEU A 198      -3.143   2.563  19.720  0.00  0.00           C 0
+ATOM   1569  CD2 LEU A 198      -4.521   4.935  18.247  0.00  0.00           C 0
+ATOM   1654  CZ2 TRP A 209      -7.316  -0.354  20.813  0.00  0.00           C 0
+ATOM    737  NE2 GLN A  92      -7.764   4.144  11.430  0.64  3.28           N 0
+ATOM    973  CG1 VAL A 121      -9.560   5.592  15.789  0.00  0.00           C 0
+ATOM    974  CG2 VAL A 121      -9.860   3.320  14.786  0.00  0.00           C 0
+ATOM   1057   CZ PHE A 131      -5.725   8.980  14.837  0.00  0.00           C 0
+ATOM   1566   CB LEU A 198      -2.497   3.576  18.775  0.00  0.00           C 0
+ATOM   1582  OG1 THR A 200      -1.075   1.054  14.283  0.00  0.00           O 0
+ATOM   1138  CG1 VAL A 143     -10.713   0.990  18.568  0.00  0.00           C 0
+HETATM 2090   ZN ZN  A 262      -6.719  -1.760  15.219  0.00  0.00          ZN 0
+ATOM   1139  CG2 VAL A 143      -9.566   3.110  19.232  0.00  0.00           C 0
+ATOM   1656  CH2 TRP A 209      -8.266  -0.999  20.059  0.00  0.00           C 0
+ATOM    956  ND1 HIS A 119      -8.157  -2.415  16.528  0.00  0.00           N 0
+ATOM   1575  OG1 THR A 199      -3.694  -2.135  17.526  0.00  0.00           O 0
+ATOM   1568  CD1 LEU A 198      -2.228   5.924  17.977  0.00  0.00           C 0
+ATOM    757  CE1 HIS A  94      -7.938   0.443  13.354  0.00  0.00           C 0
+ATOM    758  NE2 HIS A  94      -7.392  -0.744  13.547  0.00  0.00           N 0
+TER
+END

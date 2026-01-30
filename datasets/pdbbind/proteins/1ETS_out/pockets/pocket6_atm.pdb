@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     6:
+HEADER 0  - Pocket Score                      : 0.0055
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.7468
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5222
+HEADER 5  - Mean B-factor of pocket residues  : 0.5160
+HEADER 6  - Hydrophobicity Score              : -9.4000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 168.9453
+HEADER 10 - Pocket volume (convex hull)       : 2.8846
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2353
+ATOM    892    O ASP H  62     -21.361 -17.029  31.234  0.66  1.07           O 0
+ATOM    552   CD LYS H  36     -20.136 -19.341  28.768  0.00  0.00           C 0
+ATOM    904  OD1 ASP H  63     -21.019 -17.703  34.828  0.00  0.00           O 0
+ATOM    551   CG LYS H  36     -21.290 -20.290  29.148  0.00  0.00           C 0
+ATOM    562    O SER H  36A    -19.573 -24.033  31.041  0.79  2.14           O 0
+ATOM    902   CB ASP H  63     -23.046 -18.897  34.172  0.00  0.00           C 0
+ATOM    534   CG ARG H  35     -23.484 -24.195  32.491  0.00  0.00           C 0
+ATOM    901    O ASP H  63     -23.981 -20.364  31.650  0.00  0.00           O 0
+ATOM    537   CZ ARG H  35     -22.123 -26.233  34.911  0.00  0.00           C 0
+ATOM    905  OD2 ASP H  63     -21.849 -19.116  36.195  0.00  0.00           O 0
+ATOM    538  NH1 ARG H  35     -23.079 -25.824  35.757  0.30  2.19           N 0
+ATOM    903   CG ASP H  63     -21.883 -18.541  35.116  0.00  0.00           C 0
+ATOM    868  CE1 PHE H  60H    -24.726 -22.512  37.061  0.00  0.00           C 0
+ATOM    899   CA ASP H  63     -22.978 -18.450  32.693  0.00  0.00           C 0
+ATOM    536   NE ARG H  35     -22.236 -26.124  33.579  0.00  0.00           N 0
+TER
+END

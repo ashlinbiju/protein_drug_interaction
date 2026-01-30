@@ -1,0 +1,46 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    29:
+HEADER 0  - Pocket Score                      : -0.0885
+HEADER 1  - Drug Score                        : 0.0053
+HEADER 2  - Number of alpha spheres           :    40
+HEADER 3  - Mean alpha-sphere radius          : 4.0892
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5841
+HEADER 5  - Mean B-factor of pocket residues  : 0.3499
+HEADER 6  - Hydrophobicity Score              : 44.2857
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 401.2544
+HEADER 10 - Pocket volume (convex hull)       : 18.6389
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 29.0000
+HEADER 13 - Number of apolar alpha sphere     :    30
+HEADER 14 - Proportion of apolar alpha sphere : 0.7500
+ATOM     25   CB SER A   6     -20.418 -17.860  58.278  0.00  0.00           C 0
+ATOM     45   CG TYR A   9     -18.146 -15.294  53.694  0.00  0.00           C 0
+ATOM     47  CD2 TYR A   9     -17.176 -16.176  54.155  0.00  0.00           C 0
+ATOM     44   CB TYR A   9     -19.614 -15.550  53.949  0.00  0.00           C 0
+ATOM   3181  CD2 TYR A 271     -16.364 -10.632  57.287  0.00  0.00           C 0
+ATOM     20    O GLY A   5     -22.728 -14.954  57.146  0.00  0.00           O 0
+ATOM   3142  CD1 LEU A 267     -17.136  -9.895  62.602  0.00  0.00           C 0
+ATOM   3140   CB LEU A 267     -18.089  -8.438  60.811  0.00  0.00           C 0
+ATOM   3145   CA TRP A 268     -20.738  -7.305  57.358  0.00  0.00           C 0
+ATOM   3179   CG TYR A 271     -16.272 -10.942  55.937  0.00  0.00           C 0
+ATOM   3178   CB TYR A 271     -17.221 -10.332  54.931  0.00  0.00           C 0
+ATOM   3139    O LEU A 267     -18.049  -7.843  57.628  0.00  0.00           O 0
+ATOM     22   CA SER A   6     -21.405 -17.393  57.205  0.00  0.00           C 0
+ATOM   3144    N TRP A 268     -19.953  -7.112  58.574  0.66  1.09           N 0
+ATOM   3148   CB TRP A 268     -22.226  -7.020  57.600  0.00  0.00           C 0
+ATOM   3183  CE2 TYR A 271     -15.489 -11.181  58.206  0.00  0.00           C 0
+ATOM   3185   OH TYR A 271     -13.631 -12.599  58.686  0.48  8.57           O 0
+ATOM    477    O SER A  67     -12.965 -16.281  60.404  0.00  0.00           O 0
+ATOM   3180  CD1 TYR A 271     -15.270 -11.813  55.531  0.00  0.00           C 0
+ATOM   3184   CZ TYR A 271     -14.505 -12.048  57.777  0.00  0.00           C 0
+ATOM   3182  CE1 TYR A 271     -14.392 -12.366  56.441  0.00  0.00           C 0
+ATOM    479   OG SER A  67     -13.478 -17.289  57.319  0.83  8.57           O 0
+ATOM    478   CB SER A  67     -12.936 -15.987  57.459  0.00  0.00           C 0
+ATOM   3138    C LEU A 267     -18.657  -7.409  58.606  0.00  0.00           C 0
+TER
+END

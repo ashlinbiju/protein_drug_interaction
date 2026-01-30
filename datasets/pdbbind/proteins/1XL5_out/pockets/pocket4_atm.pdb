@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     4:
+HEADER 0  - Pocket Score                      : -0.0177
+HEADER 1  - Drug Score                        : 0.0009
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.9310
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6037
+HEADER 5  - Mean B-factor of pocket residues  : 0.1697
+HEADER 6  - Hydrophobicity Score              : 29.1429
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 246.7927
+HEADER 10 - Pocket volume (convex hull)       : 4.9638
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.4118
+ATOM    911  CD2 LEU B  19      11.071  25.360 -18.636  0.00  0.00           C 0
+ATOM    877   CE LYS B  14      15.480  23.178 -20.637  0.00  0.00           C 0
+ATOM    876   CD LYS B  14      14.090  23.013 -20.070  0.00  0.00           C 0
+ATOM    878   NZ LYS B  14      15.477  23.422 -22.122  0.36  7.66           N 0
+ATOM   1269  OE1 GLU B  65      18.002  25.899 -18.912  0.00  0.00           O 0
+ATOM   1285    N GLY B  68      17.757  29.105 -15.734  0.62  3.28           N 0
+ATOM    861  CG2 THR B  12      10.831  27.835 -15.130  0.00  0.00           C 0
+ATOM    858    O THR B  12      14.043  27.917 -13.224  0.54  4.29           O 0
+ATOM    859   CB THR B  12      11.289  28.884 -14.126  0.00  0.00           C 0
+ATOM   1280   CA CYS B  67      16.854  30.036 -13.674  0.00  0.00           C 0
+ATOM   1281    C CYS B  67      17.808  30.103 -14.871  0.00  0.00           C 0
+ATOM    874   CB LYS B  14      14.424  23.335 -17.563  0.00  0.00           C 0
+ATOM   1266   CB GLU B  65      18.225  24.666 -16.504  0.00  0.00           C 0
+ATOM    870    N LYS B  14      14.299  23.621 -15.105  0.00  0.00           N 0
+ATOM    864    C ILE B  13      13.350  24.306 -14.488  0.00  0.00           C 0
+TER
+END

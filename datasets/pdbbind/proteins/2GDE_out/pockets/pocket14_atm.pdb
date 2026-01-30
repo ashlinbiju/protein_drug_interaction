@@ -1,0 +1,44 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : 0.0026
+HEADER 1  - Drug Score                        : 0.0047
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 4.1124
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7245
+HEADER 5  - Mean B-factor of pocket residues  : 0.3524
+HEADER 6  - Hydrophobicity Score              : -4.5000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.6250
+HEADER 9  - Pocket volume (Monte Carlo)       : 326.8881
+HEADER 10 - Pocket volume (convex hull)       : 14.8884
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.4000
+ATOM   1583   CA SER H 171      13.748 -14.232  36.032  0.00  0.00           C 0
+ATOM   1555    O VAL H 167      13.470 -10.966  37.902  0.62  1.07           O 0
+ATOM   1577    O ASP H 170      14.779 -15.570  38.226  0.38  5.36           O 0
+ATOM   1576    C ASP H 170      15.003 -14.369  38.117  0.00  0.00           C 0
+ATOM   1582    N SER H 171      14.608 -13.657  37.058  0.00  0.00           N 0
+ATOM   1552    N VAL H 167      13.777  -8.688  40.523  0.71  1.09           N 0
+ATOM   1547    C PRO H 166      14.983  -9.126  40.870  0.00  0.00           C 0
+ATOM   1549   CB PRO H 166      15.462  -7.880  42.982  0.00  0.00           C 0
+ATOM   1580  OD1 ASP H 170      15.613 -13.078  42.781  0.62  9.64           O 0
+ATOM   1557  CG1 VAL H 167      10.446  -9.770  39.044  0.00  0.00           C 0
+ATOM   1578   CB ASP H 170      15.070 -13.625  40.555  0.00  0.00           C 0
+ATOM   1553   CA VAL H 167      12.870  -9.499  39.716  0.00  0.00           C 0
+ATOM   1558  CG2 VAL H 167      11.015  -8.342  41.005  0.00  0.00           C 0
+ATOM   1548    O PRO H 166      15.362 -10.268  40.653  0.00  0.00           O 0
+ATOM   2066   OH TYR H 225       7.693 -10.549  36.776  0.96  2.14           O 0
+ATOM   1717   CD PRO H 186       4.926 -12.707  37.363  0.00  0.00           C 0
+ATOM   1708   CD LYS H 185       5.979  -8.227  39.821  0.00  0.00           C 0
+ATOM   1716   CG PRO H 186       4.877 -14.205  37.305  0.00  0.00           C 0
+ATOM   2043   CA GLY H 223       7.668 -14.930  35.102  0.00  0.00           C 0
+ATOM   2045    O GLY H 223      10.056 -14.744  34.853  0.38  4.29           O 0
+ATOM   1586   CB SER H 171      12.869 -13.148  35.370  0.00  0.00           C 0
+ATOM   2063  CE1 TYR H 225       9.660 -11.066  35.432  0.00  0.00           C 0
+TER
+END

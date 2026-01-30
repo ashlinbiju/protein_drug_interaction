@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     5:
+HEADER 0  - Pocket Score                      : -0.0279
+HEADER 1  - Drug Score                        : 0.0046
+HEADER 2  - Number of alpha spheres           :    28
+HEADER 3  - Mean alpha-sphere radius          : 3.7723
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4755
+HEADER 5  - Mean B-factor of pocket residues  : 0.1568
+HEADER 6  - Hydrophobicity Score              : 10.7778
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.2222
+HEADER 9  - Pocket volume (Monte Carlo)       : 373.5431
+HEADER 10 - Pocket volume (convex hull)       : 30.0796
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 15.0000
+HEADER 13 - Number of apolar alpha sphere     :    16
+HEADER 14 - Proportion of apolar alpha sphere : 0.5714
+ATOM   1379   CA PRO A 412      21.526   6.631 -16.590  0.00  0.00           C 0
+ATOM   1320   CE LYS A 405      14.684   6.834 -17.113  0.00  0.00           C 0
+ATOM   1318   CG LYS A 405      15.628   9.149 -17.073  0.00  0.00           C 0
+ATOM   1382   CB PRO A 412      21.948   5.638 -17.670  0.00  0.00           C 0
+ATOM   1383   CG PRO A 412      22.720   6.488 -18.609  0.00  0.00           C 0
+ATOM   1356    O PRO A 409      22.262  10.519 -19.645  0.00  0.00           O 0
+ATOM   1381    O PRO A 412      20.019   5.629 -15.019  0.00  0.00           O 0
+ATOM   1372    O GLN A 411      22.052   8.914 -14.838  0.00  0.00           O 0
+ATOM   1319   CD LYS A 405      14.572   8.245 -17.679  0.00  0.00           C 0
+ATOM   1354   CA PRO A 409      20.836  12.361 -19.075  0.00  0.00           C 0
+ATOM   1317   CB LYS A 405      15.558  10.571 -17.605  0.00  0.00           C 0
+ATOM   1357   CB PRO A 409      20.477  13.177 -20.310  0.00  0.00           C 0
+ATOM   1316    O LYS A 405      17.645  13.151 -18.328  0.56  2.14           O 0
+ATOM   1411    N ALA A 416      18.697   4.879  -9.626  0.52  2.19           N 0
+ATOM   1407  CD2 PHE A 415      14.859   5.203 -10.955  0.00  0.00           C 0
+ATOM   1415   CB ALA A 416      19.584   2.609  -9.465  0.00  0.00           C 0
+ATOM   1404   CB PHE A 415      16.821   6.734 -11.238  0.00  0.00           C 0
+ATOM   1289  OE2 GLU A 401      12.982   4.726 -14.517  0.00  0.00           O 0
+ATOM   1314   CA LYS A 405      16.599  11.482 -16.956  0.00  0.00           C 0
+ATOM   1344    O TYR A 408      21.294  11.889 -16.372  0.00  0.00           O 0
+ATOM   1313    N LYS A 405      16.296  11.644 -15.540  0.00  0.00           N 0
+ATOM   1311   CB CYS A 404      17.013  11.069 -12.555  0.00  0.00           C 0
+ATOM   1309    C CYS A 404      17.137  12.281 -14.735  0.00  0.00           C 0
+TER
+END

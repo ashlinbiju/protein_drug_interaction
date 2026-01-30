@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     9:
+HEADER 0  - Pocket Score                      : 0.1271
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.5703
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3960
+HEADER 5  - Mean B-factor of pocket residues  : 0.0836
+HEADER 6  - Hydrophobicity Score              : 9.1250
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 80.7686
+HEADER 10 - Pocket volume (convex hull)       : 0.6625
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2353
+ATOM   1175    N LEU A 365      16.927  49.595  79.460  0.00  0.00           N 0
+ATOM   1500   CB TRP A 406      20.077  55.194  79.855  0.00  0.00           C 0
+ATOM   1168   CA ASP A 364      16.525  49.553  81.854  0.00  0.00           C 0
+ATOM   1178    O LEU A 365      18.890  51.262  77.916  0.00  0.00           O 0
+ATOM   1169    C ASP A 364      17.347  49.131  80.643  0.00  0.00           C 0
+ATOM   1173  OD1 ASP A 364      18.708  49.787  83.588  0.64  4.29           O 0
+ATOM   1189   CD ARG A 366      21.837  50.451  81.752  0.00  0.00           C 0
+ATOM   1477   CG PRO A 403      20.004  54.381  85.228  0.00  0.00           C 0
+ATOM   1159    O ARG A 363      14.706  51.449  82.549  0.47  2.14           O 0
+ATOM   1668   OGASER A 425      15.830  54.179  77.733  0.45  6.43           O 0
+ATOM   1478   CD PRO A 403      18.570  54.812  85.510  0.00  0.00           C 0
+ATOM   1515  OG1 THR A 407      16.532  56.543  82.605  0.44  2.14           O 0
+ATOM   1499    O TRP A 406      17.543  56.176  78.529  0.00  0.00           O 0
+TER
+END

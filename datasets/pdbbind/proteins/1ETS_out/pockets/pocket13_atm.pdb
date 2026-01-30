@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : -0.0815
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.8897
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5838
+HEADER 5  - Mean B-factor of pocket residues  : 0.4269
+HEADER 6  - Hydrophobicity Score              : 60.1667
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 4.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 219.2545
+HEADER 10 - Pocket volume (convex hull)       : 7.3569
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3529
+ATOM    869  CE2 PHE H  60H    -27.069 -22.907  37.212  0.00  0.00           C 0
+ATOM    610   CG LEU H  41     -28.671 -24.785  34.065  0.00  0.00           C 0
+ATOM    611  CD1 LEU H  41     -27.669 -25.840  33.638  0.00  0.00           C 0
+ATOM    843   CE LYS H  60F    -29.293 -24.384  40.763  0.00  0.00           C 0
+ATOM    594  OE2 GLU H  39     -26.163 -28.762  34.507  0.00  0.00           O 0
+ATOM    608    O LEU H  41     -32.559 -26.804  34.188  0.38  8.57           O 0
+ATOM    844   NZ LYS H  60F    -30.719 -24.603  40.740  0.67  6.56           N 0
+ATOM    821  CE3 TRP H  60D    -29.947 -28.296  43.815  0.00  0.00           C 0
+ATOM    823  CZ3 TRP H  60D    -31.157 -28.845  43.475  0.00  0.00           C 0
+ATOM    761    O CYS H  58     -30.295 -21.777  37.832  0.65  2.14           O 0
+ATOM    759   CA CYS H  58     -32.627 -22.048  38.248  0.00  0.00           C 0
+ATOM    619   SG CYS H  42     -34.172 -24.232  35.749  0.00  0.00           S 0
+ATOM    606   CA LEU H  41     -30.707 -26.119  33.017  0.00  0.00           C 0
+ATOM    870   CZ PHE H  60H    -25.789 -23.388  37.073  0.00  0.00           C 0
+ATOM    599    O LEU H  40     -29.815 -28.642  32.175  0.70  7.50           O 0
+TER
+END

@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    75:
+HEADER 0  - Pocket Score                      : -0.1404
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.9406
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5325
+HEADER 5  - Mean B-factor of pocket residues  : 0.1721
+HEADER 6  - Hydrophobicity Score              : 38.5000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 216.2583
+HEADER 10 - Pocket volume (convex hull)       : 5.3129
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.8333
+ATOM   4914   CA GLN U 361      -7.945  33.366  17.636  0.00  0.00           C 0
+ATOM   4597  CG1 ILE U 318      -9.906  29.765  23.935  0.00  0.00           C 0
+ATOM   4887   CA ARG U 358     -11.269  34.467  21.014  0.00  0.00           C 0
+ATOM   4889    O ARG U 358     -11.135  34.205  18.618  0.48  5.36           O 0
+ATOM   4596   CB ILE U 318     -10.815  30.995  24.006  0.00  0.00           C 0
+ATOM   4598  CG2 ILE U 318      -9.997  32.248  24.262  0.00  0.00           C 0
+ATOM   4599  CD1 ILE U 318     -10.499  28.579  23.192  0.00  0.00           C 0
+ATOM   4918   CG GLN U 361      -9.645  32.681  15.791  0.00  0.00           C 0
+ATOM   4917   CB GLN U 361      -8.201  32.634  16.301  0.00  0.00           C 0
+ATOM   4920  OE1 GLN U 361      -9.832  30.772  14.325  0.00  0.00           O 0
+ATOM   4891   CG ARG U 358     -13.506  33.227  21.068  0.00  0.00           C 0
+ATOM   4925    O MET U 362      -4.904  31.891  20.166  0.00  0.00           O 0
+ATOM   4573  CE1 HIS U 315      -4.962  30.175  23.666  0.00  0.00           C 0
+ATOM   4916    O GLN U 361      -5.702  32.668  17.211  0.42  5.36           O 0
+ATOM   4881    O MET U 357      -8.686  35.166  20.383  0.53  1.07           O 0
+TER
+END

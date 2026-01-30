@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    10:
+HEADER 0  - Pocket Score                      : 0.0483
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.6191
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5371
+HEADER 5  - Mean B-factor of pocket residues  : 0.3565
+HEADER 6  - Hydrophobicity Score              : -0.5000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 113.3954
+HEADER 10 - Pocket volume (convex hull)       : 0.1155
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0588
+ATOM   1708   OG SER A 219     -18.618 -16.109   5.234  0.78  2.14           O 0
+ATOM   1722  OE1 GLU A 221     -18.165 -19.149   3.890  0.00  0.00           O 0
+ATOM   1721   CD GLU A 221     -17.915 -19.625   2.759  0.00  0.00           C 0
+ATOM   1719   CB GLU A 221     -16.520 -17.554   2.232  0.00  0.00           C 0
+ATOM   1756   NZ LYS A 225     -15.372 -13.154  -1.894  0.54  2.19           N 0
+ATOM   1717    C GLU A 221     -15.098 -15.789   3.285  0.00  0.00           C 0
+ATOM   1230  NE2 GLN A 158     -19.133 -11.064  -0.108  0.00  0.00           N 0
+ATOM   1718    O GLU A 221     -14.285 -15.230   2.549  0.71  1.07           O 0
+ATOM   1252  CG1 VAL A 161     -15.867 -10.566   0.964  0.00  0.00           C 0
+ATOM   1229  OE1 GLN A 158     -19.885 -11.545   1.941  0.50  5.36           O 0
+ATOM   1729   CG GLN A 222     -18.079 -12.989   4.607  0.00  0.00           C 0
+ATOM   1724    N GLN A 222     -15.819 -15.138   4.197  0.00  0.00           N 0
+ATOM   1725   CA GLN A 222     -15.640 -13.710   4.398  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,72 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     1:
+HEADER 0  - Pocket Score                      : 0.6705
+HEADER 1  - Drug Score                        : 0.7339
+HEADER 2  - Number of alpha spheres           :    81
+HEADER 3  - Mean alpha-sphere radius          : 3.9194
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4633
+HEADER 5  - Mean B-factor of pocket residues  : 0.1001
+HEADER 6  - Hydrophobicity Score              : 32.0000
+HEADER 7  - Polarity Score                    :    11
+HEADER 8  - Amino Acid based volume Score     : 3.9130
+HEADER 9  - Pocket volume (Monte Carlo)       : 682.1456
+HEADER 10 - Pocket volume (convex hull)       : 214.4707
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 26.6667
+HEADER 13 - Number of apolar alpha sphere     :    33
+HEADER 14 - Proportion of apolar alpha sphere : 0.4074
+ATOM    634  CH2 TRP B  86      18.306 -14.744  17.499  0.00  0.00           C 0
+ATOM    570  CD2 HIS B  79      19.482  -8.995  17.982  0.00  0.00           C 0
+ATOM    605   CZ TYR B  83      23.265 -13.771  19.703  0.00  0.00           C 0
+ATOM    604  CE2 TYR B  83      22.768 -14.123  18.456  0.00  0.00           C 0
+ATOM   1042  CD2 LEU B 132      20.798  -9.806  22.626  0.00  0.00           C 0
+ATOM    633  CZ3 TRP B  86      18.695 -13.958  16.403  0.00  0.00           C 0
+ATOM   1806   CBAGLU B 232      11.697 -13.244  16.277  0.00  0.00           C 0
+ATOM   1808   CGAGLU B 232      12.846 -13.534  15.332  0.00  0.00           C 0
+ATOM   1812  OE1AGLU B 232      12.479 -15.890  15.339  0.17  4.29           O 0
+ATOM   1802   CAAGLU B 232      11.682 -11.827  16.886  0.00  0.00           C 0
+ATOM   1801    N GLU B 232      10.786 -11.845  18.052  0.00  0.00           N 0
+ATOM   2000    O SER B 256      17.117  -8.413  22.049  0.00  0.00           O 0
+ATOM   2007   CB TRP B 257      17.537 -10.454  24.532  0.00  0.00           C 0
+ATOM   2004   CA TRP B 257      16.148  -9.855  24.125  0.00  0.00           C 0
+ATOM   1833   OG SER B 235      15.391  -8.226  18.430  0.00  0.00           O 0
+ATOM   2017    N GLY B 258      14.903 -11.687  24.954  0.00  0.00           N 0
+ATOM   1798    O CYS B 231      10.612  -9.579  18.361  0.00  0.00           O 0
+ATOM   1797    C CYS B 231      10.308 -10.727  18.687  0.00  0.00           C 0
+ATOM   2020    O GLY B 258      15.159 -14.297  24.868  0.00  0.00           O 0
+ATOM    632  CZ2 TRP B  86      19.000 -15.879  17.858  0.00  0.00           C 0
+ATOM   2033    O GLY B 260      10.733 -14.692  23.920  0.00  0.00           O 0
+ATOM   1816    N GLY B 233      12.018  -9.958  15.333  0.74  2.19           N 0
+ATOM    460   SG CYS B  64      16.765  -6.164  14.302  0.00  0.00           S 0
+ATOM    450    O LEU B  63      15.816  -7.541  11.852  0.48  5.36           O 0
+ATOM    606   OH TYR B  83      23.061 -14.590  20.785  0.32  8.57           O 0
+ATOM   1796   CA CYS B 231       9.321 -10.922  19.828  0.00  0.00           C 0
+ATOM   1800   SG CYS B 231       8.333 -13.516  19.308  0.00  0.00           S 0
+ATOM   1428    O GLU B 182       8.145 -18.194  17.847  0.48  5.36           O 0
+ATOM   2031   CA GLY B 260      10.794 -17.094  23.927  0.00  0.00           C 0
+ATOM   2039   SG CYS B 261       9.068 -14.029  21.144  0.00  0.00           S 0
+ATOM   2030    N GLY B 260      12.094 -16.872  24.528  0.00  0.00           N 0
+ATOM   1995  CG1 VAL B 255      12.513  -5.927  21.241  0.00  0.00           C 0
+ATOM   1795    N CYS B 231       8.895  -9.595  20.285  0.00  0.00           N 0
+ATOM    651   NZ LYS B  88      19.616 -10.533  13.633  0.66  6.56           N 0
+ATOM   1430   CG GLU B 182       8.253 -18.428  21.221  0.00  0.00           C 0
+ATOM   1793    O ALA B 230       8.487 -10.312  22.348  0.00  0.00           O 0
+ATOM   1792    C ALA B 230       8.500  -9.400  21.532  0.00  0.00           C 0
+ATOM   2018   CA GLY B 258      13.961 -12.441  25.772  0.00  0.00           C 0
+ATOM   2006    O TRP B 257      14.447  -9.649  25.777  0.00  0.00           O 0
+ATOM   1789  OD2 ASP B 229       8.139 -11.538  25.691  0.37  4.29           O 0
+ATOM   1788  OD1 ASP B 229       8.311  -9.327  25.619  0.00  0.00           O 0
+ATOM    572  NE2 HIS B  79      18.223  -8.634  18.401  0.71  1.09           N 0
+ATOM   1794   CB ALA B 230       9.312  -7.109  22.145  0.00  0.00           C 0
+ATOM   2099    O PHE B 269      14.851  -6.264  25.970  0.66  1.07           O 0
+ATOM   2003    N TRP B 257      16.206  -8.395  24.084  0.00  0.00           N 0
+ATOM   2005    C TRP B 257      15.076 -10.384  25.026  0.00  0.00           C 0
+ATOM   2093   CA GLY B 268      11.126  -8.740  27.747  0.00  0.00           C 0
+ATOM   1832   CB SER B 235      15.540  -7.006  17.731  0.00  0.00           C 0
+ATOM   2117   CZ TYR B 270      10.437  -4.519  26.041  0.00  0.00           C 0
+ATOM   2096    N PHE B 269      13.424  -7.942  27.683  0.00  0.00           N 0
+TER
+END

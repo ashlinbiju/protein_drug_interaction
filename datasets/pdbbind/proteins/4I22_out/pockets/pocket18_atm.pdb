@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    18:
+HEADER 0  - Pocket Score                      : -0.0929
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 4.0496
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6148
+HEADER 5  - Mean B-factor of pocket residues  : 0.3397
+HEADER 6  - Hydrophobicity Score              : 29.3333
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 168.5111
+HEADER 10 - Pocket volume (convex hull)       : 1.7540
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1250
+ATOM   2086   CB GLN A 976      32.066   0.273  -6.623  0.00  0.00           C 0
+ATOM   2087   CG GLN A 976      31.129  -0.680  -7.338  0.00  0.00           C 0
+ATOM   2088   CD GLN A 976      31.661  -1.104  -8.696  0.00  0.00           C 0
+ATOM   2117    O LEU A 979      32.988  -2.355  -2.665  0.64  1.07           O 0
+ATOM   2129    N ILE A 981      33.424  -6.052  -3.589  0.66  1.09           N 0
+ATOM   2085    O GLN A 976      34.106   0.389  -4.322  0.00  0.00           O 0
+ATOM   2127  CG1 VAL A 980      37.012  -5.264  -3.240  0.00  0.00           C 0
+ATOM   2090  NE2 GLN A 976      32.633  -0.358  -9.210  0.00  0.00           N 0
+ATOM   2157  OD2 ASP A 984      29.799  -3.606  -5.676  0.00  0.00           O 0
+ATOM   2132    O ILE A 981      32.830  -7.111  -6.193  0.80  4.29           O 0
+ATOM   2154   CB ASP A 984      30.414  -5.398  -7.119  0.00  0.00           C 0
+ATOM   2089  OE1 GLN A 976      31.208  -2.092  -9.272  0.54  2.14           O 0
+ATOM   2123   CA VAL A 980      34.790  -4.445  -2.397  0.00  0.00           C 0
+ATOM   2128  CG2 VAL A 980      36.882  -3.126  -1.944  0.00  0.00           C 0
+ATOM   2165  OE1 GLU A 985      32.402  -5.878 -11.235  0.28  4.29           O 0
+TER
+END

@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     8:
+HEADER 0  - Pocket Score                      : 0.1353
+HEADER 1  - Drug Score                        : 0.0020
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.8562
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4970
+HEADER 5  - Mean B-factor of pocket residues  : 0.3288
+HEADER 6  - Hydrophobicity Score              : 23.5556
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 5.1111
+HEADER 9  - Pocket volume (Monte Carlo)       : 167.1973
+HEADER 10 - Pocket volume (convex hull)       : 4.5612
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.3636
+ATOM    107    O HIS A  15      11.324  -2.325  17.979  0.00  0.00           O 0
+ATOM    108   CB HIS A  15      11.337  -4.832  16.240  0.00  0.00           C 0
+ATOM    123  CD1 TRP A  16       6.878  -2.792  15.879  0.00  0.00           C 0
+ATOM    166  OD2 ASP A  19      12.372   1.634  14.744  0.26  7.50           O 0
+ATOM    106    C HIS A  15      10.507  -3.250  17.908  0.00  0.00           C 0
+ATOM    154   NZ LYS A  18      15.266  -4.054  16.645  0.00  0.00           N 0
+ATOM     61    O HIS A  10      12.669  -6.350  12.348  0.29  5.36           O 0
+ATOM    153   CE LYS A  18      14.520  -3.217  17.621  0.00  0.00           C 0
+ATOM    110  ND1 HIS A  15      13.393  -6.205  15.737  0.00  0.00           N 0
+ATOM     72   CA ASN A  11      10.068  -5.512  12.093  0.00  0.00           C 0
+ATOM     75   CB ASN A  11       9.876  -4.718  10.801  0.00  0.00           C 0
+ATOM      6   CA TRP A   5       7.458  -1.244  11.509  0.00  0.00           C 0
+ATOM      4    O HIS A   4       9.202  -1.697   9.411  0.71  4.29           O 0
+ATOM      5    N TRP A   5       8.054  -0.223  10.669  0.74  4.37           N 0
+ATOM      3    C HIS A   4       8.897  -0.532   9.696  0.00  0.00           C 0
+ATOM      9   CB TRP A   5       6.721  -0.585  12.678  0.00  0.00           C 0
+ATOM     74    O ASN A  11       8.004  -4.585  12.900  0.67  1.07           O 0
+ATOM    118   CA TRP A  16       8.612  -1.731  18.077  0.00  0.00           C 0
+ATOM    177  CE2 PHE A  20       7.455   3.004  15.544  0.00  0.00           C 0
+TER
+END

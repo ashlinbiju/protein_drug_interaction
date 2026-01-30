@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : 0.0413
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 4.0882
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6245
+HEADER 5  - Mean B-factor of pocket residues  : 0.2455
+HEADER 6  - Hydrophobicity Score              : 7.0000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.3750
+HEADER 9  - Pocket volume (Monte Carlo)       : 297.3322
+HEADER 10 - Pocket volume (convex hull)       : 9.3321
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1765
+ATOM    804    N GLY A 102      -8.040 -19.476  14.606  0.00  0.00           N 0
+ATOM    805   CA GLY A 102      -7.773 -19.438  16.035  0.00  0.00           C 0
+ATOM    798    C ASP A 101      -9.041 -18.784  14.068  0.00  0.00           C 0
+ATOM    800   CB ASP A 101     -10.403 -19.926  12.321  0.00  0.00           C 0
+ATOM    799    O ASP A 101      -9.762 -18.028  14.720  0.62  7.50           O 0
+ATOM    889    O LYS A 113      -9.876 -16.766  19.741  0.44  6.43           O 0
+ATOM    885   NZ LYS A 112     -13.478 -17.832  20.935  0.31  3.28           N 0
+ATOM    907    N ALA A 115     -11.052 -14.824  15.809  0.66  1.09           N 0
+ATOM    896   CA TYR A 114     -10.898 -14.648  18.242  0.00  0.00           C 0
+ATOM   1164   CA LYS A 149     -15.783 -15.391  15.385  0.00  0.00           C 0
+ATOM   1172    N VAL A 150     -15.689 -17.107  13.656  0.00  0.00           N 0
+ATOM   1167   CB LYS A 149     -16.554 -16.006  16.557  0.00  0.00           C 0
+ATOM   1170   CE LYS A 149     -18.951 -17.743  17.663  0.00  0.00           C 0
+ATOM   1175    O VAL A 150     -17.385 -19.451  13.543  0.00  0.00           O 0
+ATOM   1176   CB VAL A 150     -14.927 -18.604  11.842  0.00  0.00           C 0
+ATOM    901  CD1 TYR A 114     -14.096 -14.436  19.373  0.00  0.00           C 0
+TER
+END

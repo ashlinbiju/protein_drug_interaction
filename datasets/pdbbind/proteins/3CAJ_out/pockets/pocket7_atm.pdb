@@ -1,0 +1,47 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : 0.1537
+HEADER 1  - Drug Score                        : 0.5132
+HEADER 2  - Number of alpha spheres           :    34
+HEADER 3  - Mean alpha-sphere radius          : 3.6818
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4328
+HEADER 5  - Mean B-factor of pocket residues  : 0.3010
+HEADER 6  - Hydrophobicity Score              : 10.3333
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.2222
+HEADER 9  - Pocket volume (Monte Carlo)       : 286.2237
+HEADER 10 - Pocket volume (convex hull)       : 21.9827
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 20.0000
+HEADER 13 - Number of apolar alpha sphere     :    21
+HEADER 14 - Proportion of apolar alpha sphere : 0.6176
+ATOM    276    OAASP A  34     -11.224 -10.485  34.008  0.50  1.07           O 0
+ATOM   2044   CB ILE A 256     -10.560  -4.717  32.608  0.00  0.00           C 0
+ATOM    307   CB THR A  37      -9.548  -9.893  37.360  0.00  0.00           C 0
+ATOM   2047  CD1 ILE A 256      -8.856  -5.860  31.084  0.00  0.00           C 0
+ATOM    310    N ALA A  38     -12.351  -8.585  36.086  0.00  0.00           N 0
+ATOM    282  OD1AASP A  34      -8.498 -13.973  34.122  0.54  6.43           O 0
+ATOM    278   CBAASP A  34      -8.635 -11.628  33.735  0.00  0.00           C 0
+ATOM    280   CGAASP A  34      -8.753 -12.854  34.617  0.00  0.00           C 0
+ATOM    892   NZ LYS A 111      -3.396 -14.392  30.687  0.61  6.56           N 0
+ATOM    284  OD2AASP A  34      -9.103 -12.701  35.804  0.00  0.00           O 0
+ATOM    308  OG1 THR A  37      -8.954 -11.126  37.780  0.80  5.36           O 0
+ATOM    260  OD1 ASP A  32      -6.077 -12.723  30.094  0.34  4.29           O 0
+ATOM    309  CG2 THR A  37      -8.902  -8.749  38.120  0.00  0.00           C 0
+ATOM   2040    N ILE A 256      -9.798  -3.365  34.532  0.68  3.28           N 0
+ATOM   2045  CG1 ILE A 256      -9.172  -4.671  31.961  0.00  0.00           C 0
+ATOM   2036   CG GLN A 255      -8.220  -1.862  38.640  0.00  0.00           C 0
+ATOM   2032   CA GLN A 255      -8.363  -2.212  36.099  0.00  0.00           C 0
+ATOM   2023    O ARG A 254      -5.689  -2.917  36.185  0.32  3.21           O 0
+ATOM   2035   CB GLN A 255      -9.053  -1.716  37.373  0.00  0.00           C 0
+ATOM    305    C THR A  37     -11.707  -8.621  37.247  0.00  0.00           C 0
+ATOM    306    O THR A  37     -11.622  -7.644  37.987  0.17  7.50           O 0
+ATOM   2039  NE2 GLN A 255      -8.965  -2.489  40.861  0.19  5.47           N 0
+ATOM   2002  CD2 LEU A 251      -5.006  -5.953  34.290  0.00  0.00           C 0
+ATOM    270    NAASP A  34      -9.340 -10.575  31.637  0.37  1.09           N 0
+ATOM    257    O ASP A  32      -6.729  -8.814  29.905  0.47  7.50           O 0
+TER
+END

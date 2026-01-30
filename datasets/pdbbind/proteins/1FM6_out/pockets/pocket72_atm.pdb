@@ -1,0 +1,63 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    72:
+HEADER 0  - Pocket Score                      : -0.1308
+HEADER 1  - Drug Score                        : 0.0045
+HEADER 2  - Number of alpha spheres           :    44
+HEADER 3  - Mean alpha-sphere radius          : 4.0258
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6044
+HEADER 5  - Mean B-factor of pocket residues  : 0.2468
+HEADER 6  - Hydrophobicity Score              : 24.5000
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 625.9475
+HEADER 10 - Pocket volume (convex hull)       : 117.0542
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 23.6923
+HEADER 13 - Number of apolar alpha sphere     :    26
+HEADER 14 - Proportion of apolar alpha sphere : 0.5909
+ATOM   7705  OD2 ASP X 462     -16.789  68.096  48.506  0.00  0.00           O 0
+ATOM   7703   CG ASP X 462     -17.002  68.526  49.661  0.00  0.00           C 0
+ATOM   7704  OD1 ASP X 462     -18.143  68.613  50.166  0.56  6.43           O 0
+ATOM   7694    O THR X 461     -14.899  66.195  52.318  0.00  0.00           O 0
+ATOM   7715   CA SER X 464     -14.477  68.799  44.256  0.00  0.00           C 0
+ATOM   7769  NE2 GLN X 470     -17.803  67.814  40.068  0.24  5.47           N 0
+ATOM   7719   OG SER X 464     -15.901  70.237  45.599  0.65  9.64           O 0
+ATOM   7720    N LEU X 465     -14.070  68.178  41.962  0.65  1.09           N 0
+ATOM   7766   CG GLN X 470     -16.950  65.906  38.857  0.00  0.00           C 0
+ATOM   7724   CB LEU X 465     -13.236  66.677  40.236  0.00  0.00           C 0
+ATOM   7713   CE MET X 463     -12.476  64.538  43.896  0.00  0.00           C 0
+ATOM   7662   CG LYS X 457     -13.535  61.881  47.141  0.00  0.00           C 0
+ATOM   7714    N SER X 464     -13.828  68.098  45.365  0.73  2.19           N 0
+ATOM   7710   CB MET X 463     -11.907  66.451  46.659  0.00  0.00           C 0
+ATOM   7664   CE LYS X 457     -15.752  60.757  47.633  0.00  0.00           C 0
+ATOM   7706    N MET X 463     -13.214  67.551  48.402  0.50  3.28           N 0
+ATOM   7762   CA GLN X 470     -16.257  64.623  36.785  0.00  0.00           C 0
+ATOM   7764    O GLN X 470     -16.968  62.462  36.047  0.53  2.14           O 0
+ATOM   7791   CB TYR X 473     -13.351  60.713  36.920  0.00  0.00           C 0
+ATOM   7767   CD GLN X 470     -18.086  66.628  39.537  0.00  0.00           C 0
+ATOM   7699   CA ASP X 462     -14.613  68.051  50.306  0.00  0.00           C 0
+ATOM   7641  NE2 GLN X 454     -12.420  55.409  43.422  0.00  0.00           N 0
+ATOM   7640  OE1 GLN X 454     -12.704  57.115  44.865  0.00  0.00           O 0
+ATOM   7639   CD GLN X 454     -11.962  56.385  44.204  0.00  0.00           C 0
+ATOM   7790    O TYR X 473     -14.861  57.974  36.565  0.08  8.57           O 0
+ATOM   7629   CB LEU X 453      -8.629  60.760  42.134  0.00  0.00           C 0
+ATOM   7661   CB LYS X 457     -12.027  61.669  47.077  0.00  0.00           C 0
+ATOM   7628    O LEU X 453      -9.349  61.132  45.285  0.00  0.00           O 0
+ATOM   7606  CG1 VAL X 450      -9.925  55.929  39.643  0.00  0.00           C 0
+ATOM   7793  CD1 TYR X 473     -10.911  60.275  36.390  0.00  0.00           C 0
+ATOM   7792   CG TYR X 473     -11.919  61.181  36.732  0.00  0.00           C 0
+ATOM   7727  CD2 LEU X 465     -11.941  64.575  39.964  0.00  0.00           C 0
+ATOM   7630   CG LEU X 453      -8.601  62.068  41.334  0.00  0.00           C 0
+ATOM   7632  CD2 LEU X 453      -8.822  61.766  39.866  0.00  0.00           C 0
+ATOM   7627    C LEU X 453      -8.789  60.288  44.589  0.00  0.00           C 0
+ATOM   7663   CD LYS X 457     -14.232  60.684  47.782  0.00  0.00           C 0
+ATOM   7604    O VAL X 450      -8.573  57.450  42.035  0.00  0.00           O 0
+ATOM   7800   CA LYS X 474     -17.481  58.786  36.394  0.00  0.00           C 0
+ATOM   7789    C TYR X 473     -15.090  59.098  36.124  0.00  0.00           C 0
+ATOM   7799    N LYS X 474     -16.322  59.574  35.988  0.00  0.00           N 0
+ATOM   7660    O LYS X 457     -12.440  62.664  50.151  0.46  6.43           O 0
+TER
+END

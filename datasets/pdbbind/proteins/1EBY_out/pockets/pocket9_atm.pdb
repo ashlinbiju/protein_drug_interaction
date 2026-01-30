@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     9:
+HEADER 0  - Pocket Score                      : -0.1604
+HEADER 1  - Drug Score                        : 0.0009
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 4.1255
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5481
+HEADER 5  - Mean B-factor of pocket residues  : 0.2511
+HEADER 6  - Hydrophobicity Score              : 42.0000
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 3.6250
+HEADER 9  - Pocket volume (Monte Carlo)       : 286.7596
+HEADER 10 - Pocket volume (convex hull)       : 10.2158
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.4706
+ATOM   1248  CG2 ILE B 162      18.914  15.054 -13.273  0.00  0.00           C 0
+ATOM   1062   CG PRO B 139      17.413   9.776 -16.909  0.00  0.00           C 0
+ATOM   1063   CD PRO B 139      16.181  10.267 -16.156  0.00  0.00           C 0
+ATOM   1253    O LEU B 163      19.139  17.874 -15.439  0.74  4.29           O 0
+ATOM   1249  CD1 ILE B 162      19.439  12.053 -13.118  0.00  0.00           C 0
+ATOM    889    N GLY B 116      14.770  17.405 -17.692  0.39  3.28           N 0
+ATOM    886  CG1 ILE B 115      15.430  17.466 -14.363  0.00  0.00           C 0
+ATOM   1056  CD2 LEU B 138      14.933  13.178 -13.593  0.00  0.00           C 0
+ATOM   1254   CB LEU B 163      21.589  17.351 -17.229  0.00  0.00           C 0
+ATOM   1257  CD2 LEU B 163      21.583  18.461 -19.462  0.00  0.00           C 0
+ATOM    890   CA GLY B 116      14.035  16.478 -18.530  0.00  0.00           C 0
+ATOM    893    N GLY B 117      13.803  18.324 -20.084  0.00  0.00           N 0
+ATOM   1250    N LEU B 163      21.317  16.114 -15.120  0.71  2.19           N 0
+ATOM   1236    O GLN B 161      23.422  12.910 -14.368  0.00  0.00           O 0
+ATOM   1243   CA ILE B 162      21.359  14.448 -13.359  0.00  0.00           C 0
+TER
+END

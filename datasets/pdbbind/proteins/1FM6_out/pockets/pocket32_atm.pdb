@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    32:
+HEADER 0  - Pocket Score                      : -0.0216
+HEADER 1  - Drug Score                        : 0.0009
+HEADER 2  - Number of alpha spheres           :    26
+HEADER 3  - Mean alpha-sphere radius          : 3.7418
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4080
+HEADER 5  - Mean B-factor of pocket residues  : 0.2303
+HEADER 6  - Hydrophobicity Score              : 33.6000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.1000
+HEADER 9  - Pocket volume (Monte Carlo)       : 133.2669
+HEADER 10 - Pocket volume (convex hull)       : 3.0810
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.3077
+ATOM   2096  CD1 ILE D 249       9.281 -30.186  11.540  0.00  0.00           C 0
+ATOM   2863   CA GLY D 346       9.429 -30.415   6.039  0.00  0.00           C 0
+ATOM   2833  CD1 ILE D 341      11.860 -28.313   9.094  0.00  0.00           C 0
+ATOM   2166    O GLY D 258      12.273 -34.767  11.418  0.61  4.29           O 0
+ATOM   2229   NZ LYS D 265      13.650 -36.588   8.119  0.67  3.28           N 0
+ATOM   2075   CB PHE D 247       7.179 -34.139   7.295  0.00  0.00           C 0
+ATOM   2190   CD LYS D 261      10.790 -37.922   8.444  0.00  0.00           C 0
+ATOM   2839   OG SER D 342      15.201 -29.965   7.531  0.88  9.64           O 0
+ATOM   2200  CD1 ILE D 262      15.925 -35.487   9.727  0.00  0.00           C 0
+ATOM   2838   CB SER D 342      15.266 -30.376   6.177  0.00  0.00           C 0
+ATOM   2164   CA GLY D 258       9.940 -34.438  11.884  0.00  0.00           C 0
+ATOM   2078  CD2 PHE D 247       6.858 -34.094   9.783  0.00  0.00           C 0
+ATOM   2862    N GLY D 346      10.417 -30.777   5.046  0.85  1.09           N 0
+ATOM   2856    O GLN D 345       9.591 -32.857   4.807  0.89  4.29           O 0
+ATOM   2855    C GLN D 345      10.409 -31.987   4.502  0.00  0.00           C 0
+ATOM   2857   CB GLN D 345      12.598 -33.072   4.156  0.00  0.00           C 0
+ATOM   2074    O PHE D 247       6.826 -31.199   7.594  0.00  0.00           O 0
+TER
+END

@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    26:
+HEADER 0  - Pocket Score                      : -0.1409
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.9430
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5561
+HEADER 5  - Mean B-factor of pocket residues  : 0.4711
+HEADER 6  - Hydrophobicity Score              : 0.5714
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 177.0956
+HEADER 10 - Pocket volume (convex hull)       : 2.7086
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.5882
+ATOM   2092   CA LYS A 298      27.581  60.679  93.646  0.00  0.00           C 0
+ATOM   2084    C MET A 297      29.893  59.910  94.241  0.00  0.00           C 0
+ATOM   2091    N LYS A 298      28.553  59.807  94.331  0.00  0.00           N 0
+ATOM   2424   CB PRO A 333      31.699  61.401  90.611  0.00  0.00           C 0
+ATOM   1914  OE1 GLU A 280      27.821  54.623  90.560  0.71  5.36           O 0
+ATOM   2110   CD PRO A 299      27.030  62.860  91.441  0.00  0.00           C 0
+ATOM   2096   CG LYS A 298      25.568  59.131  93.562  0.00  0.00           C 0
+ATOM   2425   CG PRO A 333      32.148  61.175  89.200  0.00  0.00           C 0
+ATOM   2109   CG PRO A 299      27.911  63.548  90.405  0.00  0.00           C 0
+ATOM   2077   CB THR A 296      31.310  55.248  92.042  0.00  0.00           C 0
+ATOM   2447   OH TYR A 335      33.430  56.222  88.073  0.75  5.36           O 0
+ATOM   2444  CE1 TYR A 335      33.848  57.023  90.290  0.00  0.00           C 0
+ATOM   2082    N MET A 297      31.468  57.907  94.161  0.00  0.00           N 0
+ATOM   2078  OG1 THR A 296      30.049  54.669  92.337  0.57  2.14           O 0
+TER
+END

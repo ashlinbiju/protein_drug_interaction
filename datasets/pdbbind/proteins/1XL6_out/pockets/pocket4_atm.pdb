@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     4:
+HEADER 0  - Pocket Score                      : 0.0052
+HEADER 1  - Drug Score                        : 0.0018
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.9498
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4975
+HEADER 5  - Mean B-factor of pocket residues  : 0.4474
+HEADER 6  - Hydrophobicity Score              : 61.2500
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 224.9180
+HEADER 10 - Pocket volume (convex hull)       : 3.8789
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.6250
+ATOM   2682  CD2 TYR B  57      38.877 -51.690 175.121  0.00  0.00           C 0
+ATOM   2694  CD2 LEU B  58      35.616 -51.213 173.263  0.00  0.00           C 0
+ATOM    798    O THR A 114      39.614 -55.138 172.571  0.71  1.07           O 0
+ATOM    831  CD2 LEU A 118      38.568 -55.023 177.206  0.00  0.00           C 0
+ATOM    808  CD1 LEU A 115      36.401 -58.951 174.498  0.00  0.00           C 0
+ATOM   2693  CD1 LEU B  58      33.515 -51.717 174.507  0.00  0.00           C 0
+ATOM   2662  CG2 THR B  54      34.165 -53.879 177.776  0.00  0.00           C 0
+ATOM    778  OG1 THR A 111      33.241 -55.974 168.043  0.48  8.57           O 0
+ATOM    806   CB LEU A 115      37.033 -58.500 172.151  0.00  0.00           C 0
+ATOM    809  CD2 LEU A 115      35.508 -60.393 172.680  0.00  0.00           C 0
+ATOM    803   CA LEU A 115      38.238 -57.638 172.519  0.00  0.00           C 0
+ATOM    776    O THR A 111      36.257 -57.024 168.988  0.64  2.14           O 0
+ATOM    787  CD2 LEU A 112      35.291 -62.001 169.062  0.00  0.00           C 0
+ATOM    779  CG2 THR A 111      33.445 -57.826 166.516  0.00  0.00           C 0
+ATOM    800  OG1 THR A 114      37.105 -54.467 170.097  0.50  6.43           O 0
+TER
+END

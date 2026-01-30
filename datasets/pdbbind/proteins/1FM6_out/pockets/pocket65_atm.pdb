@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    65:
+HEADER 0  - Pocket Score                      : -0.1131
+HEADER 1  - Drug Score                        : 0.0025
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.8250
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4778
+HEADER 5  - Mean B-factor of pocket residues  : 0.0932
+HEADER 6  - Hydrophobicity Score              : 37.5714
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.1429
+HEADER 9  - Pocket volume (Monte Carlo)       : 219.5349
+HEADER 10 - Pocket volume (convex hull)       : 8.3780
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 18.0000
+HEADER 13 - Number of apolar alpha sphere     :    19
+HEADER 14 - Proportion of apolar alpha sphere : 0.8636
+ATOM   3396   CB ASN D 412      27.683  -3.424 -14.727  0.00  0.00           C 0
+ATOM   1820  CD2 LEU D 214      26.062  -7.648 -15.471  0.00  0.00           C 0
+ATOM   3370    O ILE D 409      28.122  -3.901 -11.110  0.00  0.00           O 0
+ATOM   3407  CD2 LEU D 413      25.894  -7.758 -11.621  0.00  0.00           C 0
+ATOM   2543   CD PRO D 304      30.318 -11.703 -12.611  0.00  0.00           C 0
+ATOM   2535  CG2 ILE D 303      29.121 -10.207  -9.258  0.00  0.00           C 0
+ATOM   2540    O PRO D 304      32.483  -8.747 -11.030  0.62  3.21           O 0
+ATOM   2541   CB PRO D 304      31.962 -10.330 -13.622  0.00  0.00           C 0
+ATOM   1819  CD1 LEU D 214      27.099  -9.894 -15.056  0.00  0.00           C 0
+ATOM   3399  ND2 ASN D 412      29.460  -3.192 -16.359  0.30  7.66           N 0
+ATOM   3373  CG2 ILE D 409      30.360  -5.836  -9.967  0.00  0.00           C 0
+ATOM   3372  CG1 ILE D 409      32.519  -4.591  -9.930  0.00  0.00           C 0
+ATOM   3368   CA ILE D 409      30.385  -3.386 -10.520  0.00  0.00           C 0
+ATOM   3362    O ASP D 408      30.148  -1.161 -12.110  0.58  3.21           O 0
+ATOM   3361    C ASP D 408      30.763  -1.054 -11.051  0.00  0.00           C 0
+ATOM   3363   CB ASP D 408      32.820   0.342 -11.126  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : 0.1713
+HEADER 1  - Drug Score                        : 0.0016
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.9830
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6229
+HEADER 5  - Mean B-factor of pocket residues  : 0.2594
+HEADER 6  - Hydrophobicity Score              : 15.8333
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 2.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 240.2560
+HEADER 10 - Pocket volume (convex hull)       : 6.0108
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.2400
+ATOM   1452  OD1 ASN E 223     -13.001  19.782  23.995  0.64  9.64           O 0
+ATOM   1097    O SER E 170      -8.961  18.686  31.067  0.70  9.64           O 0
+ATOM   1450   CB ASN E 223     -12.570  17.534  24.782  0.00  0.00           C 0
+ATOM   1101   CA ALA E 171      -7.964  17.670  28.656  0.00  0.00           C 0
+ATOM   1451   CG ASN E 223     -13.458  18.707  24.375  0.00  0.00           C 0
+ATOM   1104   CB ALA E 171      -7.317  17.648  27.262  0.00  0.00           C 0
+ATOM   1449    O ASN E 223     -10.066  16.349  25.372  0.53  1.07           O 0
+ATOM   1219  CD2 LEU E 185      -8.594  20.008  22.871  0.00  0.00           C 0
+ATOM   1100    N ALA E 171      -7.499  18.860  29.345  0.00  0.00           N 0
+ATOM   1098   CB SER E 170      -8.109  21.686  30.581  0.00  0.00           C 0
+ATOM   1096    C SER E 170      -8.032  19.256  30.500  0.00  0.00           C 0
+ATOM   1076    O SER E 167      -6.039  20.904  27.653  0.50  2.14           O 0
+ATOM   1218  CD1 LEU E 185      -9.161  22.398  22.910  0.00  0.00           C 0
+ATOM   1078   OG SER E 167      -6.123  25.021  25.934  0.59  7.50           O 0
+ATOM   1069    C SER E 166      -4.269  23.903  29.395  0.00  0.00           C 0
+ATOM   1072   OG SER E 166      -3.594  26.770  29.157  0.64  4.29           O 0
+ATOM   1099   OG SER E 170      -7.537  22.802  31.260  0.00  0.00           O 0
+ATOM   1073    N SER E 167      -4.443  24.014  28.069  0.00  0.00           N 0
+ATOM   1071   CB SER E 166      -3.558  26.070  30.391  0.00  0.00           C 0
+ATOM   1074   CA SER E 167      -5.458  23.218  27.395  0.00  0.00           C 0
+ATOM   1077   CB SER E 167      -5.588  23.695  25.947  0.00  0.00           C 0
+TER
+END

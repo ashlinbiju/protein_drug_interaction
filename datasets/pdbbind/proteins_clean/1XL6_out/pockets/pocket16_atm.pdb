@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    16:
+HEADER 0  - Pocket Score                      : -0.0688
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 4.1410
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6036
+HEADER 5  - Mean B-factor of pocket residues  : 1.0000
+HEADER 6  - Hydrophobicity Score              : 1.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 282.6718
+HEADER 10 - Pocket volume (convex hull)       : 2.7648
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 11.0000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.5000
+ATOM    172  CD2 TRP A  33      37.307 -63.347 195.567  0.00  0.00           C 0
+ATOM    149   NZ LYS A  30      31.618 -66.932 199.314  0.00  0.00           N 0
+ATOM    174  CE2 TRP A  33      36.569 -62.148 195.446  0.00  0.00           C 0
+ATOM    173  NE1 TRP A  33      35.965 -62.161 194.217  0.66  4.37           N 0
+ATOM    171  CD1 TRP A  33      36.298 -63.321 193.567  0.00  0.00           C 0
+ATOM    178  CH2 TRP A  33      37.243 -61.432 197.603  0.00  0.00           C 0
+ATOM    176  CZ2 TRP A  33      36.529 -61.182 196.459  0.00  0.00           C 0
+ATOM    177  CZ3 TRP A  33      37.989 -62.614 197.758  0.00  0.00           C 0
+ATOM    148   CE LYS A  30      32.347 -67.510 200.474  0.00  0.00           C 0
+ATOM    175  CE3 TRP A  33      38.026 -63.576 196.750  0.00  0.00           C 0
+ATOM    170   CG TRP A  33      37.116 -64.088 194.345  0.00  0.00           C 0
+ATOM    153    O ARG A  31      34.171 -68.867 198.377  0.00  0.00           O 0
+ATOM    162   CA GLY A  32      36.550 -67.526 198.116  0.00  0.00           C 0
+ATOM    165    N TRP A  33      37.666 -66.313 196.271  0.00  0.00           N 0
+ATOM    163    C GLY A  32      37.376 -67.495 196.827  0.00  0.00           C 0
+ATOM    169   CB TRP A  33      37.688 -65.436 193.961  0.00  0.00           C 0
+ATOM    202  OD2 ASP A  36      37.474 -70.736 194.076  0.00  0.00           O 0
+ATOM    164    O GLY A  32      37.760 -68.557 196.338  0.73  2.14           O 0
+TER
+END

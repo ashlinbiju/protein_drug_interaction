@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    43:
+HEADER 0  - Pocket Score                      : -0.2201
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 3.9919
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4565
+HEADER 5  - Mean B-factor of pocket residues  : 0.7936
+HEADER 6  - Hydrophobicity Score              : 21.7143
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 350.8245
+HEADER 10 - Pocket volume (convex hull)       : 21.0858
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.2500
+ATOM    638  OE2 GLU A 147      59.412  26.622 105.188  0.00  0.00           O 0
+ATOM    637  OE1 GLU A 147      59.568  28.780 105.310  0.46  9.64           O 0
+ATOM    218   CD LYS A 104      59.576  30.906  99.198  0.00  0.00           C 0
+ATOM    219   CE LYS A 104      58.167  30.814  98.503  0.00  0.00           C 0
+ATOM   1598   OG SER A 247      55.273  29.562 105.709  0.59  9.64           O 0
+ATOM     58    O LEU A  89      59.989  33.356 101.879  0.45  6.43           O 0
+ATOM     70  CD1 TYR A  90      56.256  34.105 102.022  0.00  0.00           C 0
+ATOM   1589   CG MET A 246      50.249  26.225 104.806  0.00  0.00           C 0
+ATOM   1593    N SER A 247      52.715  29.415 105.739  0.00  0.00           N 0
+ATOM   1591   CE MET A 246      52.407  24.524 105.145  0.00  0.00           C 0
+ATOM   1596    O SER A 247      52.264  31.211 103.405  0.64  9.64           O 0
+ATOM   1597   CB SER A 247      54.602  30.745 105.232  0.00  0.00           C 0
+ATOM     72  CE1 TYR A  90      55.814  34.199 103.349  0.00  0.00           C 0
+ATOM    220   NZ LYS A 104      57.341  32.024  98.459  0.00  0.00           N 0
+ATOM   1614   CG LYS A 249      53.486  35.144  99.243  0.00  0.00           C 0
+ATOM   1616   CE LYS A 249      54.699  34.468  97.162  0.00  0.00           C 0
+ATOM   1609    N LYS A 249      51.364  34.354 102.048  0.64  2.19           N 0
+ATOM   1613   CB LYS A 249      52.088  35.252  99.839  0.00  0.00           C 0
+TER
+END

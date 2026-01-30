@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    31:
+HEADER 0  - Pocket Score                      : -0.0416
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.8736
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4759
+HEADER 5  - Mean B-factor of pocket residues  : 0.6346
+HEADER 6  - Hydrophobicity Score              : 12.0000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.2857
+HEADER 9  - Pocket volume (Monte Carlo)       : 275.5784
+HEADER 10 - Pocket volume (convex hull)       : 15.8238
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0588
+ATOM   3735   CD LYS I 170      11.640 -12.398   1.538  0.00  0.00           C 0
+ATOM   3716    O LEU I 168       7.397 -11.154   4.851  0.25  2.14           O 0
+ATOM   3737   NZ LYS I 170       9.288 -11.894   0.857  0.55  2.19           N 0
+ATOM   3734   CG LYS I 170      11.189 -13.118   2.799  0.00  0.00           C 0
+ATOM   4726   CB SER I 292       7.500  -7.228   1.480  0.00  0.00           C 0
+ATOM   4747  OE1 GLN I 294      11.076  -7.160   7.139  0.00  0.00           O 0
+ATOM   3745  ND2 ASN I 171      15.953 -12.145   5.033  0.00  0.00           N 0
+ATOM   3733   CB LYS I 170      12.288 -13.134   3.854  0.00  0.00           C 0
+ATOM   3742   CB ASN I 171      15.525 -12.304   7.408  0.00  0.00           C 0
+ATOM   3741    O ASN I 171      13.828 -11.189   9.398  0.35  6.43           O 0
+ATOM   4774   NZ LYS I 297      16.032  -4.275   7.231  0.00  0.00           N 0
+ATOM   3738    N ASN I 171      13.217 -13.049   7.035  0.39  1.09           N 0
+ATOM   5007  CG1 VAL I 329       6.275  -7.229   6.805  0.00  0.00           C 0
+ATOM   3729    N LYS I 170      10.815 -13.060   5.808  0.42  2.19           N 0
+ATOM   4725    O SER I 292       8.996  -4.636   1.570  0.00  0.00           O 0
+ATOM   4724    C SER I 292       7.885  -4.836   2.060  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    46:
+HEADER 0  - Pocket Score                      : -0.2407
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.1922
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5667
+HEADER 5  - Mean B-factor of pocket residues  : 0.7008
+HEADER 6  - Hydrophobicity Score              : 9.7143
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 5.1429
+HEADER 9  - Pocket volume (Monte Carlo)       : 317.7226
+HEADER 10 - Pocket volume (convex hull)       : 7.5057
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.5333
+ATOM   1220    O THR A 206      63.831  34.991 130.741  0.58  9.64           O 0
+ATOM   1204   CB ARG A 205      60.067  31.405 130.793  0.00  0.00           C 0
+ATOM   1280  CE1 TYR A 213      61.848  28.657 132.204  0.00  0.00           C 0
+ATOM   1232  CD1 LEU A 207      66.799  34.348 135.334  0.00  0.00           C 0
+ATOM   1230   CB LEU A 207      66.942  33.501 132.954  0.00  0.00           C 0
+ATOM   1227   CA LEU A 207      66.372  34.564 131.948  0.00  0.00           C 0
+ATOM   7989    O ARG B 483      57.656  33.011 139.684  0.69  3.21           O 0
+ATOM   1283   OH TYR A 213      60.433  28.399 134.163  0.00  0.00           O 0
+ATOM   8017  OE1 GLU B 485      59.239  28.612 138.832  0.48  9.64           O 0
+ATOM   7995  NH1 ARG B 483      56.002  30.212 135.516  0.79  3.28           N 0
+ATOM   7983   CB PRO B 482      60.168  37.040 139.151  0.00  0.00           C 0
+ATOM   1205   CG ARG A 205      58.875  32.102 131.526  0.00  0.00           C 0
+ATOM   7990   CB ARG B 483      55.904  34.237 137.535  0.00  0.00           C 0
+ATOM   7986    N ARG B 483      57.445  35.846 138.580  0.73  3.28           N 0
+ATOM   1219    C THR A 206      64.520  34.086 130.262  0.00  0.00           C 0
+ATOM   1226    N LEU A 207      65.733  33.820 130.820  0.00  0.00           N 0
+ATOM   1217    N THR A 206      62.561  32.883 129.307  0.69  4.37           N 0
+TER
+END

@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     9:
+HEADER 0  - Pocket Score                      : 0.0793
+HEADER 1  - Drug Score                        : 0.0079
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.0171
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6515
+HEADER 5  - Mean B-factor of pocket residues  : 0.0730
+HEADER 6  - Hydrophobicity Score              : 0.6667
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.1111
+HEADER 9  - Pocket volume (Monte Carlo)       : 215.5694
+HEADER 10 - Pocket volume (convex hull)       : 4.0687
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.5556
+ATOM   1551   CD PRO A 195      -8.149   2.105  31.547  0.00  0.00           C 0
+ATOM   1545    N PRO A 195      -8.288   2.011  30.082  0.00  0.00           N 0
+ATOM   1642  CG2 THR A 208     -12.474   4.822  27.274  0.00  0.00           C 0
+ATOM   1549   CB PRO A 195      -7.019   3.919  30.562  0.00  0.00           C 0
+ATOM   1641  OG1 THR A 208     -10.937   6.677  27.216  0.14  6.43           O 0
+ATOM   1546   CA PRO A 195      -7.457   3.018  29.411  0.00  0.00           C 0
+ATOM   1531  OG1 THR A 193     -13.695   1.523  28.908  0.79  1.07           O 0
+ATOM    660   CB PRO A  83     -15.945   4.526  30.214  0.00  0.00           C 0
+ATOM   1535    C TYR A 194      -9.204   1.288  29.420  0.00  0.00           C 0
+ATOM   1534   CA TYR A 194      -9.997   0.269  30.227  0.00  0.00           C 0
+ATOM   1532  CG2 THR A 193     -14.947   0.536  30.726  0.00  0.00           C 0
+ATOM    364  CD2 LEU A  44     -18.046   2.892  32.553  0.00  0.00           C 0
+ATOM    342  OD1 ASP A  41     -16.654   2.242  36.423  0.33  8.57           O 0
+ATOM   2053   CG LYS A 257     -13.828  -0.362  35.473  0.00  0.00           C 0
+ATOM   1529    O THR A 193     -12.250  -0.927  31.317  0.59  1.07           O 0
+ATOM   2034    O GLN A 255      -9.697  -1.129  34.440  0.00  0.00           O 0
+TER
+END

@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     6:
+HEADER 0  - Pocket Score                      : -0.0695
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.9270
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6236
+HEADER 5  - Mean B-factor of pocket residues  : 0.2791
+HEADER 6  - Hydrophobicity Score              : -1.0000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 5.6000
+HEADER 9  - Pocket volume (Monte Carlo)       : 116.5723
+HEADER 10 - Pocket volume (convex hull)       : 0.6831
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3750
+ATOM    316    N TRP A  42       1.425  34.991  23.405  0.63  1.09           N 0
+ATOM    469  OD2 ASP A  60       2.117  38.005  17.221  0.30  8.57           O 0
+ATOM    318    C TRP A  42       0.376  33.364  21.891  0.00  0.00           C 0
+ATOM    309   CB ARG A  41       0.627  37.832  24.165  0.00  0.00           C 0
+ATOM    319    O TRP A  42      -0.610  33.392  22.621  0.45  7.50           O 0
+ATOM    336   CD LYS A  43      -1.842  34.167  17.123  0.00  0.00           C 0
+ATOM    334   CB LYS A  43      -1.563  32.845  19.207  0.00  0.00           C 0
+ATOM    307    C ARG A  41       2.217  36.031  23.591  0.00  0.00           C 0
+ATOM    308    O ARG A  41       3.230  36.286  22.947  0.42  5.36           O 0
+ATOM    335   CG LYS A  43      -0.852  33.393  17.992  0.00  0.00           C 0
+ATOM    444    O GLN A  58       3.047  33.829  19.595  0.70  1.07           O 0
+ATOM    317   CA TRP A  42       1.672  34.043  22.328  0.00  0.00           C 0
+ATOM    330    N LYS A  43       0.406  32.764  20.707  0.00  0.00           N 0
+TER
+END

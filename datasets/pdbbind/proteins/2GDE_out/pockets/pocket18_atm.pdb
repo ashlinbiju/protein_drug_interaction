@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    18:
+HEADER 0  - Pocket Score                      : -0.0487
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.8270
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4457
+HEADER 5  - Mean B-factor of pocket residues  : 0.4756
+HEADER 6  - Hydrophobicity Score              : 5.5000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 129.3037
+HEADER 10 - Pocket volume (convex hull)       : 0.9537
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0588
+ATOM   1307   CA GLY H 133       6.010   0.393  37.979  0.00  0.00           C 0
+ATOM   1507   CB PRO H 161       4.959  -2.089  34.381  0.00  0.00           C 0
+ATOM   1513    O ILE H 162       8.658  -1.913  36.183  0.69  2.14           O 0
+ATOM   1734  OE2 GLU H 186B      2.044  -5.041  38.126  0.69  9.64           O 0
+ATOM   1733  OE1 GLU H 186B      3.001  -6.641  36.975  0.77  1.07           O 0
+ATOM   1306    N GLY H 133       7.405  -0.040  37.893  0.50  1.09           N 0
+ATOM   1532  OE1 GLU H 164       9.392  -4.868  40.355  0.00  0.00           O 0
+ATOM   1533  OE2 GLU H 164       8.700  -3.133  41.539  0.00  0.00           O 0
+ATOM   1710   NZ LYS H 185       7.230  -6.771  41.413  0.81  9.84           N 0
+ATOM   1709   CE LYS H 185       6.866  -6.996  39.999  0.00  0.00           C 0
+ATOM   1524  CG2 VAL H 163       8.863  -5.817  35.216  0.00  0.00           C 0
+ATOM   1689    O GLY H 184       6.256  -6.436  33.744  0.85  1.07           O 0
+ATOM   1508   CG PRO H 161       4.434  -3.396  33.889  0.00  0.00           C 0
+TER
+END

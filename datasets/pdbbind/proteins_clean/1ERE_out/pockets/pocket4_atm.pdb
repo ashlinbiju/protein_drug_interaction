@@ -1,0 +1,47 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     4:
+HEADER 0  - Pocket Score                      : 0.0312
+HEADER 1  - Drug Score                        : 0.0178
+HEADER 2  - Number of alpha spheres           :    40
+HEADER 3  - Mean alpha-sphere radius          : 4.0604
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5260
+HEADER 5  - Mean B-factor of pocket residues  : 0.0428
+HEADER 6  - Hydrophobicity Score              : 37.8750
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.3750
+HEADER 9  - Pocket volume (Monte Carlo)       : 303.9562
+HEADER 10 - Pocket volume (convex hull)       : 14.9770
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 22.0000
+HEADER 13 - Number of apolar alpha sphere     :    23
+HEADER 14 - Proportion of apolar alpha sphere : 0.5750
+ATOM   1630   CE MET A 517      15.401  54.009 137.346  0.00  0.00           C 0
+ATOM   1583   CB HIS A 513      18.604  56.417 138.732  0.00  0.00           C 0
+ATOM    921   SD MET A 427      16.870  49.639 140.649  0.00  0.00           S 0
+ATOM   1582    O HIS A 513      18.646  53.790 136.644  0.00  0.00           O 0
+ATOM   1588  CD2AHIS A 513      20.322  56.227 140.676  0.00  0.00           C 0
+ATOM    920   CG MET A 427      15.467  50.239 141.617  0.00  0.00           C 0
+ATOM   1620  CD2 HIS A 516      20.608  50.321 139.453  0.00  0.00           C 0
+ATOM    919   CB MET A 427      14.476  50.885 140.655  0.00  0.00           C 0
+ATOM    943   CB ALA A 430      12.642  55.300 143.679  0.00  0.00           C 0
+ATOM    916   CA MET A 427      13.396  51.606 141.438  0.00  0.00           C 0
+ATOM   1592  NE2AHIS A 513      20.919  57.143 141.514  0.62  8.75           N 0
+ATOM   1584   CGAHIS A 513      19.490  56.911 139.845  0.00  0.00           C 0
+ATOM    949  OG1 THR A 431      13.421  55.921 138.929  0.69  2.14           O 0
+ATOM   1562  CG1 ILE A 510      16.335  61.760 138.439  0.00  0.00           C 0
+ATOM    950  CG2 THR A 431      12.973  57.967 137.624  0.00  0.00           C 0
+ATOM   1563  CG2 ILE A 510      15.874  60.297 136.573  0.00  0.00           C 0
+ATOM    941    C ALA A 430      11.554  56.960 142.217  0.00  0.00           C 0
+ATOM    942    O ALA A 430      11.573  58.158 142.539  0.64  3.21           O 0
+ATOM    944    N THR A 431      11.794  56.562 140.959  0.00  0.00           N 0
+ATOM    945   CA THR A 431      12.075  57.589 139.956  0.00  0.00           C 0
+ATOM    918    O MET A 427      12.679  53.726 140.504  0.00  0.00           O 0
+ATOM   1586  ND1AHIS A 513      19.619  58.233 140.201  0.65  1.09           N 0
+ATOM   1590  CE1AHIS A 513      20.479  58.344 141.205  0.00  0.00           C 0
+ATOM    969   CD ARG A 434      15.066  62.762 142.412  0.00  0.00           C 0
+ATOM    967   CB ARG A 434      12.833  61.553 141.945  0.00  0.00           C 0
+TER
+END

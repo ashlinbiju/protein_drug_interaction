@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    20:
+HEADER 0  - Pocket Score                      : -0.0087
+HEADER 1  - Drug Score                        : 0.0011
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.9150
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6537
+HEADER 5  - Mean B-factor of pocket residues  : 0.0836
+HEADER 6  - Hydrophobicity Score              : 62.7500
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 337.0684
+HEADER 10 - Pocket volume (convex hull)       : 27.3368
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 15.0000
+HEADER 13 - Number of apolar alpha sphere     :    16
+HEADER 14 - Proportion of apolar alpha sphere : 0.7273
+ATOM   2757  CZ2 TRP A1158      -9.697  19.236   5.878  0.00  0.00           C 0
+ATOM   2236  CG2 VAL A1094     -13.044  20.266   4.102  0.00  0.00           C 0
+ATOM   2754  NE1 TRP A1158     -11.733  19.056   7.331  0.00  0.00           N 0
+ATOM   2229   CB ALA A1093     -11.436  24.833   2.498  0.00  0.00           C 0
+ATOM   2227    C ALA A1093     -11.005  22.653   1.338  0.00  0.00           C 0
+ATOM   2194   OH TYR A1088      -5.434  25.874  -2.622  0.50  5.36           O 0
+ATOM   2254   CD ARG A1096      -9.190  25.245  -2.515  0.00  0.00           C 0
+ATOM   2257  NH1 ARG A1096      -9.019  28.057  -2.464  0.00  0.00           N 0
+ATOM   1518    N ILE A1003      -5.659  19.468   6.674  0.00  0.00           N 0
+ATOM   1524  CG2 ILE A1003      -3.629  21.163   5.277  0.00  0.00           C 0
+ATOM   1522   CB ILE A1003      -4.386  20.024   4.604  0.00  0.00           C 0
+ATOM   2260   CA ALA A1097      -6.936  19.342   0.261  0.00  0.00           C 0
+ATOM   2263   CB ALA A1097      -7.363  19.191   1.716  0.00  0.00           C 0
+ATOM   2284  CD1 ILE A1100      -3.812  22.147  -1.216  0.00  0.00           C 0
+ATOM   2259    N ALA A1097      -7.891  20.168  -0.465  0.00  0.00           N 0
+ATOM   1525  CD1 ILE A1003      -3.351  20.344   2.295  0.00  0.00           C 0
+ATOM   2226   CA ALA A1093     -11.363  24.127   1.150  0.00  0.00           C 0
+ATOM   2228    O ALA A1093      -9.847  22.264   1.177  0.52  5.36           O 0
+ATOM   2252   CB ARG A1096      -8.597  22.850  -2.024  0.00  0.00           C 0
+ATOM   2759  CH2 TRP A1158      -8.781  18.477   5.201  0.00  0.00           C 0
+TER
+END

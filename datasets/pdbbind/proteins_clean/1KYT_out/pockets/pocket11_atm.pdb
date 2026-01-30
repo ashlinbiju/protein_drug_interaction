@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : 0.0501
+HEADER 1  - Drug Score                        : 0.0025
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.2235
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5025
+HEADER 5  - Mean B-factor of pocket residues  : 0.1099
+HEADER 6  - Hydrophobicity Score              : 36.1818
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.2727
+HEADER 9  - Pocket volume (Monte Carlo)       : 274.7553
+HEADER 10 - Pocket volume (convex hull)       : 6.0275
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.5556
+ATOM    186   CB ILE A  20      17.232  36.652 -26.644  0.00  0.00           C 0
+ATOM    423  CD2 LEU A  52      20.813  32.224 -26.278  0.00  0.00           C 0
+ATOM    189  CD1 ILE A  20      18.315  35.937 -24.474  0.00  0.00           C 0
+ATOM    166    O ARG A  18      12.184  33.815 -25.878  0.41  3.21           O 0
+ATOM    182    N ILE A  20      14.764  36.536 -26.874  0.65  5.47           N 0
+ATOM    124  CG2 THR A  14      14.025  34.795 -22.768  0.00  0.00           C 0
+ATOM    350   OG SER A  42      17.690  27.383 -19.974  0.74  3.21           O 0
+ATOM    422  CD1 LEU A  52      20.606  31.283 -23.958  0.00  0.00           C 0
+ATOM    390  CG1 VAL A  48      19.012  26.675 -25.847  0.00  0.00           C 0
+ATOM     88  CG1 VAL A   9      18.166  32.229 -21.232  0.00  0.00           C 0
+ATOM    393   CA VAL A  49      22.841  27.520 -23.599  0.00  0.00           C 0
+ATOM   1138  CE1 TYR A 140      12.046  28.262 -24.964  0.00  0.00           C 0
+ATOM     97  OD2 ASP A  10      14.269  29.615 -21.236  0.62  1.07           O 0
+ATOM    362  ND2 ASN A  44      15.696  25.675 -24.413  0.56  2.19           N 0
+ATOM    359   CB ASN A  44      17.207  25.135 -22.589  0.00  0.00           C 0
+TER
+END

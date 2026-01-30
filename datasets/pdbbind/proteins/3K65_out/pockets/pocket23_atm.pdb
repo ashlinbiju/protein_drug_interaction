@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    23:
+HEADER 0  - Pocket Score                      : -0.0767
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.2728
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7292
+HEADER 5  - Mean B-factor of pocket residues  : 0.2742
+HEADER 6  - Hydrophobicity Score              : 37.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.7143
+HEADER 9  - Pocket volume (Monte Carlo)       : 205.5070
+HEADER 10 - Pocket volume (convex hull)       : 2.3076
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   2047  CD2ALEU B 450      37.337   7.896 -20.183  0.00  0.00           C 0
+ATOM   2756  NE2 HIS B 562      38.253   6.461 -17.610  0.25  6.56           N 0
+ATOM   2012    O ALA B 446      39.104   4.827 -23.697  0.57  3.21           O 0
+ATOM   2039    OALEU B 450      40.333   8.683 -23.078  0.00  0.00           O 0
+ATOM   2041   CBALEU B 450      37.838   7.651 -22.611  0.00  0.00           C 0
+ATOM   2014    N ALA B 447      39.976   2.769 -23.905  0.73  1.09           N 0
+ATOM   2773  CE2 PHE B 564      38.669  -0.257 -18.008  0.00  0.00           C 0
+ATOM   2018   CB ALA B 447      42.292   2.099 -24.324  0.00  0.00           C 0
+ATOM   2015   CA ALA B 447      41.307   3.263 -24.253  0.00  0.00           C 0
+ATOM   2013   CB ALA B 446      37.640   2.558 -21.818  0.00  0.00           C 0
+ATOM   2011    C ALA B 446      38.976   3.606 -23.647  0.00  0.00           C 0
+ATOM   1989    O ARG B 443      39.881  -0.058 -23.063  0.83  1.07           O 0
+ATOM   1993   NE ARG B 443      42.348  -2.216 -18.707  0.73  4.37           N 0
+ATOM   1991   CG ARG B 443      41.384  -2.171 -20.995  0.00  0.00           C 0
+ATOM   2771  CD2 PHE B 564      37.889   0.895 -18.077  0.00  0.00           C 0
+ATOM   2755  CE1 HIS B 562      37.368   5.489 -17.749  0.00  0.00           C 0
+ATOM   2781   CD ARG B 565      39.464   4.109 -13.748  0.00  0.00           C 0
+TER
+END

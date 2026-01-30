@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : 0.0868
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.2112
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6310
+HEADER 5  - Mean B-factor of pocket residues  : 0.0895
+HEADER 6  - Hydrophobicity Score              : -8.8750
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 189.7204
+HEADER 10 - Pocket volume (convex hull)       : 2.2283
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1875
+ATOM    686   NEAARG H  50     -20.451  39.203 -42.383  0.47  1.09           N 0
+ATOM   1165  OE1 GLU H  86     -16.035  37.743 -36.370  0.66  5.36           O 0
+ATOM   1395    O LYS H 109     -12.986  37.249 -39.770  0.33  3.21           O 0
+ATOM   1413   CD PRO H 111     -14.560  38.548 -44.083  0.00  0.00           C 0
+ATOM    684   CDAARG H  50     -20.544  38.128 -41.398  0.00  0.00           C 0
+ATOM    682   CGAARG H  50     -19.789  36.875 -41.829  0.00  0.00           C 0
+ATOM   1382   CE LYS H 107     -19.332  37.515 -37.582  0.00  0.00           C 0
+ATOM   1383   NZ LYS H 107     -19.550  38.535 -36.517  0.00  0.00           N 0
+ATOM   2672  OXT GLU H 247     -19.995  42.562 -37.616  0.52  4.29           O 0
+ATOM   2662    O GLY H 246     -21.767  39.573 -38.687  0.00  0.00           O 0
+ATOM   1387    O LEU H 108     -15.874  35.199 -39.938  0.00  0.00           O 0
+ATOM    690  NH1AARG H  50     -20.989  41.274 -43.244  0.40  6.56           N 0
+ATOM    688   CZAARG H  50     -21.128  40.347 -42.304  0.00  0.00           C 0
+TER
+END

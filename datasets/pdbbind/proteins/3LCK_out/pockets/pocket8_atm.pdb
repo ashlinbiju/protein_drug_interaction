@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     8:
+HEADER 0  - Pocket Score                      : 0.1283
+HEADER 1  - Drug Score                        : 0.0097
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.9636
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7306
+HEADER 5  - Mean B-factor of pocket residues  : 0.0619
+HEADER 6  - Hydrophobicity Score              : 0.5000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 285.4265
+HEADER 10 - Pocket volume (convex hull)       : 10.0793
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 13.0000
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.8235
+ATOM   2212  CG2 THR A 486       6.051  51.586  66.013  0.00  0.00           C 0
+ATOM   2191    O ARG A 484       7.909  56.541  67.428  0.43  3.21           O 0
+ATOM   2174    O GLU A 482       4.840  58.888  67.644  0.00  0.00           O 0
+ATOM   1616   NZ LYS A 420       6.465  54.469  68.671  0.67  1.09           N 0
+ATOM   2206    N THR A 486       8.749  52.880  66.001  0.56  1.09           N 0
+ATOM   2238  CD1 TYR A 489      10.351  52.575  60.285  0.00  0.00           C 0
+ATOM   2236   CB TYR A 489      10.129  51.402  62.491  0.00  0.00           C 0
+ATOM   2200   CA PRO A 485       9.667  55.129  65.818  0.00  0.00           C 0
+ATOM   2237   CG TYR A 489      10.802  52.415  61.578  0.00  0.00           C 0
+ATOM   2183    O ASP A 483       8.522  59.703  65.978  0.43  6.43           O 0
+ATOM   2111   CB LEU A 475      14.150  58.600  64.578  0.00  0.00           C 0
+ATOM   2113  CD1 LEU A 475      13.876  57.563  62.356  0.00  0.00           C 0
+ATOM   2114  CD2 LEU A 475      13.796  60.055  62.578  0.00  0.00           C 0
+ATOM   2205   CD PRO A 485      11.381  56.663  66.545  0.00  0.00           C 0
+ATOM   2203   CB PRO A 485      10.898  54.980  64.956  0.00  0.00           C 0
+ATOM   2239  CD2 TYR A 489      11.861  53.174  62.045  0.00  0.00           C 0
+ATOM   2242   CZ TYR A 489      12.011  54.247  59.927  0.00  0.00           C 0
+ATOM   2241  CE2 TYR A 489      12.469  54.097  61.217  0.00  0.00           C 0
+ATOM   2240  CE1 TYR A 489      10.956  53.494  59.452  0.00  0.00           C 0
+ATOM   2211  OG1 THR A 486       7.832  50.529  64.716  0.00  0.00           O 0
+TER
+END

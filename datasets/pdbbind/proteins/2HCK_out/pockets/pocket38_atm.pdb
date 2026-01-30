@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    38:
+HEADER 0  - Pocket Score                      : -0.1940
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.8627
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4378
+HEADER 5  - Mean B-factor of pocket residues  : 0.8902
+HEADER 6  - Hydrophobicity Score              : 23.1429
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 278.2626
+HEADER 10 - Pocket volume (convex hull)       : 8.2435
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.3200
+ATOM   7491   CA PRO B 431      54.520  55.501 141.683  0.00  0.00           C 0
+ATOM   7528  OD1 ASN B 435      57.838  59.080 143.610  0.75  9.64           O 0
+ATOM   7494   CB PRO B 431      55.054  55.183 140.319  0.00  0.00           C 0
+ATOM   7529  ND2 ASN B 435      57.744  59.398 141.420  0.00  0.00           N 0
+ATOM   7908  CD1 LEU B 475      57.181  52.225 142.066  0.00  0.00           C 0
+ATOM   7520  CD1 ILE B 434      55.704  54.739 145.155  0.00  0.00           C 0
+ATOM   7876  CG2 ILE B 472      61.364  55.054 145.572  0.00  0.00           C 0
+ATOM   7912   CA GLU B 476      62.323  54.457 137.964  0.00  0.00           C 0
+ATOM   7911    N GLU B 476      61.763  53.528 138.943  0.75  2.19           N 0
+ATOM   7915   CB GLU B 476      63.517  55.241 138.554  0.00  0.00           C 0
+ATOM   7905    O LEU B 475      60.044  52.838 137.628  0.16  2.14           O 0
+ATOM   8186  ND2 ASN B 501      56.121  53.507 136.038  0.61  6.56           N 0
+ATOM   7914    O GLU B 476      62.604  53.966 135.626  0.00  0.00           O 0
+ATOM   7906   CB LEU B 475      59.245  52.257 140.637  0.00  0.00           C 0
+ATOM   7873    O ILE B 472      62.890  54.073 141.571  0.67  3.21           O 0
+ATOM   7871   CA ILE B 472      62.433  53.621 143.889  0.00  0.00           C 0
+ATOM   7874   CB ILE B 472      62.607  55.024 144.665  0.00  0.00           C 0
+ATOM   7904    C LEU B 475      60.709  52.734 138.667  0.00  0.00           C 0
+TER
+END

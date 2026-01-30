@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : 0.0119
+HEADER 1  - Drug Score                        : 0.0021
+HEADER 2  - Number of alpha spheres           :    31
+HEADER 3  - Mean alpha-sphere radius          : 3.9431
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4959
+HEADER 5  - Mean B-factor of pocket residues  : 0.5903
+HEADER 6  - Hydrophobicity Score              : 9.5455
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 390.9450
+HEADER 10 - Pocket volume (convex hull)       : 20.6677
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.2903
+ATOM   1107    N HIS A 155     -44.165  -4.883 -10.962  0.00  0.00           N 0
+ATOM   1111   CB HIS A 155     -44.945  -7.025 -10.024  0.00  0.00           C 0
+ATOM   1108   CA HIS A 155     -44.577  -5.567  -9.744  0.00  0.00           C 0
+ATOM   1083    O GLU A 151     -44.886  -6.515 -13.335  0.69  4.29           O 0
+ATOM   1139    O CYS A 159     -48.022  -1.667  -9.170  0.50  8.57           O 0
+ATOM   1113  ND1 HIS A 155     -46.538  -7.370  -8.096  0.48  9.84           N 0
+ATOM   1106   CB ALA A 154     -44.735  -2.629 -13.239  0.00  0.00           C 0
+ATOM   1085   CG GLU A 151     -47.825  -5.230 -16.178  0.00  0.00           C 0
+ATOM   1162    O GLN A 163     -46.943  -0.226 -13.828  0.71  4.29           O 0
+ATOM   1145    O GLY A 160     -49.613  -0.089 -11.281  0.55  1.07           O 0
+ATOM   1155    N GLY A 162     -51.696   0.084 -14.031  0.80  6.56           N 0
+ATOM   1147   CA GLU A 161     -52.191  -0.922 -11.886  0.00  0.00           C 0
+ATOM   1069   CG PRO A 149     -47.592  -1.698 -21.035  0.00  0.00           C 0
+ATOM   1157    C GLY A 162     -50.235   1.913 -14.829  0.00  0.00           C 0
+ATOM   1158    O GLY A 162     -50.058   3.005 -15.375  0.78  6.43           O 0
+ATOM   1156   CA GLY A 162     -51.548   1.167 -15.000  0.00  0.00           C 0
+ATOM   1146    N GLU A 161     -51.701  -0.540 -10.561  0.52  3.28           N 0
+ATOM   1150   CB GLU A 161     -53.552  -1.628 -11.804  0.00  0.00           C 0
+ATOM   1173  CG1 VAL A 164     -45.423  -0.171 -17.195  0.00  0.00           C 0
+ATOM    500   CB CYS A  74     -46.231   3.626 -20.141  0.00  0.00           C 0
+ATOM   1088  OE2 GLU A 151     -49.192  -4.520 -17.989  0.00  0.00           O 0
+ATOM   1159    N GLN A 163     -49.316   1.320 -14.068  0.52  1.09           N 0
+ATOM   1068   CB PRO A 149     -46.636  -2.076 -19.953  0.00  0.00           C 0
+TER
+END

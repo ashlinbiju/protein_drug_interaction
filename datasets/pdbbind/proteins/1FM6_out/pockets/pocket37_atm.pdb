@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    37:
+HEADER 0  - Pocket Score                      : -0.0364
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8327
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6795
+HEADER 5  - Mean B-factor of pocket residues  : 0.1833
+HEADER 6  - Hydrophobicity Score              : 2.1667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 299.4892
+HEADER 10 - Pocket volume (convex hull)       : 9.4550
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1875
+ATOM   5178   CG LYS U 395      16.659  39.326  22.023  0.00  0.00           C 0
+ATOM   5180   CE LYS U 395      19.110  39.239  22.414  0.00  0.00           C 0
+ATOM   7440  OE1 GLN X 430      14.431  45.002  19.218  0.00  0.00           O 0
+ATOM   5171  OE1 GLU U 394      15.737  46.204  22.079  0.00  0.00           O 0
+ATOM   5168   CB GLU U 394      13.965  44.161  22.418  0.00  0.00           C 0
+ATOM   5173    N LYS U 395      13.899  40.903  22.366  0.00  0.00           N 0
+ATOM   5167    O GLU U 394      12.793  41.824  20.641  0.00  0.00           O 0
+ATOM   5143    O ALA U 391      16.054  41.626  24.417  0.61  1.07           O 0
+ATOM   5141   CA ALA U 391      17.042  43.342  25.772  0.00  0.00           C 0
+ATOM   5144   CB ALA U 391      18.542  43.111  25.864  0.00  0.00           C 0
+ATOM   5166    C GLU U 394      13.187  41.878  21.808  0.00  0.00           C 0
+ATOM   5174   CA LYS U 395      14.200  39.702  21.602  0.00  0.00           C 0
+ATOM   5205   CB ALA U 398      13.038  40.500  17.484  0.00  0.00           C 0
+ATOM   7439   CD GLN X 430      13.428  44.649  18.600  0.00  0.00           C 0
+ATOM   7432   OG SER X 429      16.291  47.000  17.334  0.00  0.00           O 0
+ATOM   7438   CG GLN X 430      12.763  45.571  17.609  0.00  0.00           C 0
+ATOM   7441  NE2 GLN X 430      12.871  43.458  18.760  0.00  0.00           N 0
+TER
+END

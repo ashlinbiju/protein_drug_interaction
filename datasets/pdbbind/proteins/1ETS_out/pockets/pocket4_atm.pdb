@@ -1,0 +1,57 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     4:
+HEADER 0  - Pocket Score                      : 0.0855
+HEADER 1  - Drug Score                        : 0.0012
+HEADER 2  - Number of alpha spheres           :    51
+HEADER 3  - Mean alpha-sphere radius          : 3.7193
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4358
+HEADER 5  - Mean B-factor of pocket residues  : 0.1995
+HEADER 6  - Hydrophobicity Score              : -10.0833
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 3.4167
+HEADER 9  - Pocket volume (Monte Carlo)       : 397.2305
+HEADER 10 - Pocket volume (convex hull)       : 50.3519
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   2314  NH1 ARG H 187     -50.533 -43.505  40.275  0.00  0.00           N 0
+ATOM   2290    O GLY H 186C    -56.168 -42.690  35.511  0.00  0.00           O 0
+ATOM   2288   CA GLY H 186C    -57.834 -42.285  37.161  0.00  0.00           C 0
+ATOM   2289    C GLY H 186C    -56.597 -41.911  36.367  0.00  0.00           C 0
+ATOM   2287    N GLY H 186C    -58.078 -41.551  38.390  0.00  0.00           N 0
+ATOM   2242   CB TYR H 184A    -54.545 -36.608  39.381  0.00  0.00           C 0
+ATOM   2638  OD1 ASP H 221A    -48.071 -38.288  38.557  0.64  5.36           O 0
+ATOM   2238    N TYR H 184A    -53.393 -34.611  39.938  0.63  1.09           N 0
+ATOM   2241    O TYR H 184A    -53.320 -36.055  42.360  0.49  9.64           O 0
+ATOM   2675    O LYS H 224     -48.990 -34.862  44.553  0.33  9.64           O 0
+ATOM   2644    O ARG H 221     -47.881 -38.088  44.612  0.49  2.14           O 0
+ATOM   2315  NH2 ARG H 187     -49.235 -41.783  41.186  0.19  3.28           N 0
+ATOM   2295    O LYS H 186D    -53.876 -39.432  37.475  0.71  4.29           O 0
+ATOM   2306   CA ARG H 187     -51.507 -38.983  36.335  0.00  0.00           C 0
+ATOM   2667    N GLY H 223     -50.320 -38.691  46.601  0.85  2.19           N 0
+ATOM   2659   CA ASP H 222     -49.213 -40.343  45.430  0.00  0.00           C 0
+ATOM   2310   CG ARG H 187     -51.076 -41.263  37.457  0.00  0.00           C 0
+ATOM   2272    N GLY H 186A    -57.222 -41.617  43.287  0.00  0.00           N 0
+ATOM   2274    C GLY H 186A    -58.918 -41.546  41.454  0.00  0.00           C 0
+ATOM   2275    O GLY H 186A    -59.464 -42.334  40.682  0.70  7.50           O 0
+ATOM   2664  OD1 ASP H 222     -50.844 -42.039  43.764  0.80  3.21           O 0
+ATOM   2266   CA PRO H 186     -55.546 -40.427  44.499  0.00  0.00           C 0
+ATOM   2234   CA GLY H 184     -52.101 -32.533  39.763  0.00  0.00           C 0
+ATOM   2255    O LYS H 185     -55.660 -38.698  42.349  0.52  6.43           O 0
+ATOM   2277    N GLU H 186B    -58.433 -40.388  40.985  0.89  1.09           N 0
+ATOM   2322    N GLY H 188     -49.741 -37.348  36.156  0.00  0.00           N 0
+ATOM   2311   CD ARG H 187     -50.099 -42.376  37.755  0.00  0.00           C 0
+ATOM   2325    O GLY H 188     -48.613 -35.304  37.626  0.62  6.43           O 0
+ATOM   2699    N GLY H 226     -47.775 -30.972  42.693  0.66  1.09           N 0
+ATOM   2334  OD2 ASP H 189     -45.154 -34.465  40.267  0.48  5.36           O 0
+ATOM   2313   CZ ARG H 187     -49.689 -42.472  40.132  0.00  0.00           C 0
+ATOM   2633   CA ASP H 221A    -45.580 -37.792  40.565  0.00  0.00           C 0
+ATOM   2292    N LYS H 186D    -55.977 -40.769  36.603  0.00  0.00           N 0
+ATOM   2230    O ALA H 183     -50.235 -30.697  40.937  0.46  3.21           O 0
+ATOM   2332   CG ASP H 189     -45.360 -33.873  39.220  0.00  0.00           C 0
+TER
+END

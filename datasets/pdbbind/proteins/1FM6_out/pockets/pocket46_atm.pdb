@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    46:
+HEADER 0  - Pocket Score                      : -0.0679
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.0538
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7482
+HEADER 5  - Mean B-factor of pocket residues  : 0.1724
+HEADER 6  - Hydrophobicity Score              : 2.1667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 265.7699
+HEADER 10 - Pocket volume (convex hull)       : 6.3199
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.4000
+ATOM   1231   CD GLU A 394       3.358   1.814  -7.365  0.00  0.00           C 0
+ATOM   1205   CB ALA A 391      -0.968   4.594  -5.043  0.00  0.00           C 0
+ATOM   1232  OE1 GLU A 394       3.458   1.739  -8.610  0.41  5.36           O 0
+ATOM   1233  OE2 GLU A 394       2.557   1.127  -6.701  0.00  0.00           O 0
+ATOM   3540   CG GLN D 430       7.028   3.219 -10.845  0.00  0.00           C 0
+ATOM   3533   CB SER D 429       4.259   0.360 -13.571  0.00  0.00           C 0
+ATOM   1266   CB ALA A 398       6.546   7.980 -11.754  0.00  0.00           C 0
+ATOM   3543  NE2 GLN D 430       8.141   4.563 -12.539  0.67  6.56           N 0
+ATOM   3534   OG SER D 429       3.253   0.307 -12.581  0.00  0.00           O 0
+ATOM   1228    O GLU A 394       5.693   6.645  -8.418  0.50  2.14           O 0
+ATOM   1229   CB GLU A 394       4.046   4.207  -7.133  0.00  0.00           C 0
+ATOM   1204    O ALA A 391       1.532   6.398  -5.886  0.64  1.07           O 0
+ATOM   1202   CA ALA A 391       0.515   4.570  -4.725  0.00  0.00           C 0
+ATOM   1239   CG LYS A 395       1.290   8.794  -7.693  0.00  0.00           C 0
+ATOM   1234    N LYS A 395       3.977   7.354  -7.146  0.00  0.00           N 0
+ATOM   1227    C GLU A 394       4.931   6.485  -7.463  0.00  0.00           C 0
+ATOM   1235   CA LYS A 395       3.836   8.573  -7.919  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     3:
+HEADER 0  - Pocket Score                      : 0.3110
+HEADER 1  - Drug Score                        : 0.1278
+HEADER 2  - Number of alpha spheres           :    29
+HEADER 3  - Mean alpha-sphere radius          : 3.7208
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4024
+HEADER 5  - Mean B-factor of pocket residues  : 0.1582
+HEADER 6  - Hydrophobicity Score              : 37.6667
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 197.6463
+HEADER 10 - Pocket volume (convex hull)       : 7.7104
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 13.0000
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.4828
+ATOM    823    N ALA E 132       3.467  26.870  21.797  0.53  1.09           N 0
+ATOM   1065  OD1 ASP E 165       2.925  22.984  28.398  0.56  5.36           O 0
+ATOM   1043  CG2 ILE E 162       2.687  22.584  21.150  0.00  0.00           C 0
+ATOM    815    O ALA E 129       7.001  24.901  22.090  0.50  7.50           O 0
+ATOM   1048    O LEU E 163       0.155  23.280  23.612  0.44  4.29           O 0
+ATOM    812    N ALA E 129       9.434  23.914  20.983  0.00  0.00           N 0
+ATOM   1180  CD1 PHE E 181       5.442  17.932  22.705  0.00  0.00           C 0
+ATOM   1507   CE LYS E 230       8.444  20.845  26.122  0.00  0.00           C 0
+ATOM   1182  CE1 PHE E 181       5.950  17.513  21.496  0.00  0.00           C 0
+ATOM   1363  NE2 GLN E 210      10.975  20.805  19.828  0.70  1.09           N 0
+ATOM    816   CB ALA E 129       7.914  23.808  19.172  0.00  0.00           C 0
+ATOM   1059    N ASP E 165      -0.081  24.427  27.073  0.00  0.00           N 0
+ATOM    827   CB ALA E 132       1.232  27.198  22.625  0.00  0.00           C 0
+ATOM   1179   CG PHE E 181       4.192  18.507  22.765  0.00  0.00           C 0
+ATOM   1505   CG LYS E 230       8.654  18.648  25.109  0.00  0.00           C 0
+ATOM   1521   SG CYS E 232      11.555  20.660  24.121  0.00  0.00           S 0
+ATOM   1359   CB GLN E 210       9.027  19.350  18.042  0.00  0.00           C 0
+ATOM   1044  CD1 ILE E 162       4.883  22.170  19.110  0.00  0.00           C 0
+ATOM   1358    O GLN E 210       9.009  17.090  20.257  0.00  0.00           O 0
+ATOM   1178   CB PHE E 181       3.650  19.005  24.116  0.00  0.00           C 0
+ATOM   1508   NZ LYS E 230       7.975  21.601  27.279  0.18  6.56           N 0
+TER
+END

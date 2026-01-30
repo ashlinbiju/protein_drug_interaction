@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     9:
+HEADER 0  - Pocket Score                      : 0.0565
+HEADER 1  - Drug Score                        : 0.0017
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.8769
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5771
+HEADER 5  - Mean B-factor of pocket residues  : 0.2971
+HEADER 6  - Hydrophobicity Score              : 37.8333
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 225.8632
+HEADER 10 - Pocket volume (convex hull)       : 4.8104
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.5333
+ATOM    712  CD1 ILE A  91      -9.785  10.750  11.546  0.00  0.00           C 0
+ATOM    721  NE2 GLN A  92      -9.057   5.301  11.618  0.39  5.47           N 0
+ATOM    710  CG1 ILE A  91     -10.959   9.873  11.127  0.00  0.00           C 0
+ATOM    543  OE2 GLU A  69      -8.112   7.195   5.008  0.00  0.00           O 0
+ATOM    541   CD GLU A  69      -9.320   7.166   4.706  0.00  0.00           C 0
+ATOM    540   CG GLU A  69     -10.289   6.493   5.652  0.00  0.00           C 0
+ATOM    539   CB GLU A  69     -11.680   7.096   5.590  0.00  0.00           C 0
+ATOM    717   CB GLN A  92     -11.217   5.421   9.807  0.00  0.00           C 0
+ATOM    708    O ILE A  91     -12.748   7.743   9.602  0.68  2.14           O 0
+ATOM    718   CG GLN A  92     -10.238   4.269   9.780  0.00  0.00           C 0
+ATOM    526  OD1 ASN A  67      -6.620   3.235   8.416  0.38  5.36           O 0
+ATOM    547    O PHE A  70     -14.346  10.422   7.637  0.00  0.00           O 0
+ATOM    445  CD1 LEU A  57     -14.791  11.262   3.568  0.00  0.00           C 0
+ATOM    542  OE1 GLU A  69      -9.770   7.663   3.658  0.42  5.36           O 0
+TER
+END

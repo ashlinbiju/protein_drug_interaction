@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    20:
+HEADER 0  - Pocket Score                      : 0.0228
+HEADER 1  - Drug Score                        : 0.0055
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.6163
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4304
+HEADER 5  - Mean B-factor of pocket residues  : 0.0700
+HEADER 6  - Hydrophobicity Score              : -46.0000
+HEADER 7  - Polarity Score                    :     0
+HEADER 8  - Amino Acid based volume Score     : 3.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 184.5907
+HEADER 10 - Pocket volume (convex hull)       : 7.8439
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.5294
+ATOM     89   CD PRO L   1J    -28.461  42.584 -46.357  0.00  0.00           C 0
+ATOM     50   CB THR L   1N    -32.800  39.377 -50.107  0.00  0.00           C 0
+ATOM     51  OG1 THR L   1N    -33.420  40.668 -50.090  0.63  4.29           O 0
+ATOM     88   CG PRO L   1J    -27.418  42.432 -47.426  0.00  0.00           C 0
+ATOM     52  CG2 THR L   1N    -31.889  39.260 -51.327  0.00  0.00           C 0
+ATOM    147  OE2 GLU L   1C    -30.809  37.240 -47.848  0.90  2.14           O 0
+ATOM    143   CB GLU L   1C    -28.771  36.502 -49.623  0.00  0.00           C 0
+ATOM    125   CAASER L   1E    -23.019  39.209 -49.032  0.00  0.00           C 0
+ATOM    135    N GLY L   1D    -23.949  37.835 -50.793  0.68  8.75           N 0
+ATOM    131   CBASER L   1E    -22.005  39.972 -49.885  0.00  0.00           C 0
+ATOM     87   CB PRO L   1J    -26.143  42.695 -46.680  0.00  0.00           C 0
+ATOM    148    N ALA L   1B    -28.565  37.502 -52.602  0.52  2.19           N 0
+ATOM    152   CB ALA L   1B    -28.999  39.294 -54.217  0.00  0.00           C 0
+ATOM     67    O PHE L   1L    -31.388  40.341 -45.911  0.53  1.07           O 0
+ATOM    122    O GLY L   1F    -24.604  39.513 -46.801  0.76  1.07           O 0
+ATOM    139    N GLU L   1C    -26.551  36.548 -50.721  0.68  2.19           N 0
+TER
+END

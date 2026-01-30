@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : 0.0093
+HEADER 1  - Drug Score                        : 0.0011
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 4.0463
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4001
+HEADER 5  - Mean B-factor of pocket residues  : 0.4101
+HEADER 6  - Hydrophobicity Score              : 18.8000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.4000
+HEADER 9  - Pocket volume (Monte Carlo)       : 270.2302
+HEADER 10 - Pocket volume (convex hull)       : 6.0549
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.4500
+ATOM   2646    O SER B 546      27.014  15.863 -10.781  0.63  3.21           O 0
+ATOM   2463    N GLY B 523      21.275  20.870 -13.558  0.00  0.00           N 0
+ATOM   2479   CB ALA B 525      22.744  15.679 -12.227  0.00  0.00           C 0
+ATOM   1295  NE2 HIS B 363      23.930  15.160  -8.967  0.75  5.47           N 0
+ATOM   2663    N GLY B 548      29.549  20.081 -12.045  0.62  1.09           N 0
+ATOM   2665    C GLY B 548      29.147  22.183 -13.263  0.00  0.00           C 0
+ATOM   2666    O GLY B 548      29.045  23.189 -12.563  0.00  0.00           O 0
+ATOM   2464   CA GLY B 523      21.768  20.348 -14.818  0.00  0.00           C 0
+ATOM   2467    N ASP B 524      21.761  18.355 -16.188  0.00  0.00           N 0
+ATOM   2700   NZ LYS B 556      28.400  21.802 -16.291  0.78  3.28           N 0
+ATOM   2641  CG1 VAL B 545      25.778  15.872 -15.815  0.00  0.00           C 0
+ATOM   2699   CE LYS B 556      27.963  21.836 -17.712  0.00  0.00           C 0
+ATOM   2652    O TRP B 547      29.790  18.456 -13.584  0.77  1.07           O 0
+ATOM   2651    C TRP B 547      29.427  18.828 -12.468  0.00  0.00           C 0
+ATOM   2475    N ALA B 525      22.162  16.168 -14.546  0.00  0.00           N 0
+ATOM   2672   SG CYS B 551      26.992  18.558 -19.540  0.00  0.00           S 0
+ATOM   2667    N CYS B 551      25.057  20.717 -20.451  0.38  2.19           N 0
+ATOM   2650   CA TRP B 547      28.790  17.851 -11.485  0.00  0.00           C 0
+TER
+END

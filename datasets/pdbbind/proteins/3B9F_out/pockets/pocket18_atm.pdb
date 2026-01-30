@@ -1,0 +1,52 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    18:
+HEADER 0  - Pocket Score                      : 0.0561
+HEADER 1  - Drug Score                        : 0.0041
+HEADER 2  - Number of alpha spheres           :    36
+HEADER 3  - Mean alpha-sphere radius          : 3.9240
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6031
+HEADER 5  - Mean B-factor of pocket residues  : 0.1258
+HEADER 6  - Hydrophobicity Score              : 14.5455
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.0909
+HEADER 9  - Pocket volume (Monte Carlo)       : 481.9909
+HEADER 10 - Pocket volume (convex hull)       : 65.8446
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.1389
+ATOM   1829   CB PRO H 161     -37.001   9.659 -53.402  0.00  0.00           C 0
+ATOM   1607    O GLY H 133     -39.705  11.793 -55.524  0.00  0.00           O 0
+ATOM   1627   CE LYS H 135     -35.478   9.736 -57.858  0.00  0.00           C 0
+ATOM   2098  OE2AGLU H 186B    -39.037   5.022 -54.700  0.00  0.00           O 0
+ATOM   2044    CALYS H 185     -37.002   0.950 -49.946  0.00  0.00           C 0
+ATOM   2046    OALYS H 185     -37.276   1.691 -49.001  0.65  3.21           O 0
+ATOM   2042   CAALYS H 185     -37.014   1.520 -51.374  0.00  0.00           C 0
+ATOM   2080   CBAASP H 186A    -40.371  -2.031 -52.915  0.00  0.00           C 0
+ATOM   1845  CG1 VAL H 163     -40.026   7.594 -46.506  0.00  0.00           C 0
+ATOM   1854  OE1 GLU H 164     -43.272   7.932 -48.708  0.00  0.00           O 0
+ATOM   2451   OH TYR H 225     -38.408   2.936 -46.966  0.85  5.36           O 0
+ATOM   1879  CG1 VAL H 167     -41.448   4.559 -45.208  0.00  0.00           C 0
+ATOM   2062    CAPRO H 186     -37.056  -2.018 -51.754  0.00  0.00           C 0
+ATOM   2064    OAPRO H 186     -36.613  -2.943 -52.434  0.48  4.29           O 0
+ATOM   2066   CBAPRO H 186     -36.370  -2.659 -49.409  0.00  0.00           C 0
+ATOM   2096  OE1AGLU H 186B    -37.580   4.317 -53.222  0.75  3.21           O 0
+ATOM   2094   CDAGLU H 186B    -38.388   4.108 -54.150  0.00  0.00           C 0
+ATOM   1846  CG2 VAL H 163     -38.028   8.110 -47.933  0.00  0.00           C 0
+ATOM   2027    O GLY H 184     -35.908   6.697 -50.098  0.00  0.00           O 0
+ATOM   2072    NAASP H 186A    -38.166  -1.364 -52.080  0.67  2.19           N 0
+ATOM   2070   CDAPRO H 186     -36.709  -0.659 -48.304  0.00  0.00           C 0
+ATOM   2078    OAASP H 186A    -39.924  -0.028 -54.669  0.58  5.36           O 0
+ATOM   2449  CE2 TYR H 225     -36.764   4.656 -47.130  0.00  0.00           C 0
+ATOM   2040    NALYS H 185     -36.346   2.783 -51.636  0.66  1.09           N 0
+ATOM   2058    NAPRO H 186     -36.691  -0.359 -49.747  0.00  0.00           N 0
+ATOM   1605   CA GLY H 133     -41.311  11.338 -53.822  0.00  0.00           C 0
+ATOM   1855  OE2 GLU H 164     -44.841   8.303 -50.200  0.33  5.36           O 0
+ATOM   1604    N GLY H 133     -41.442  11.697 -52.423  0.45  1.09           N 0
+ATOM   1835    O ILE H 162     -39.688  10.868 -50.365  0.61  2.14           O 0
+ATOM   1830   CG PRO H 161     -36.212   8.460 -53.000  0.00  0.00           C 0
+TER
+END

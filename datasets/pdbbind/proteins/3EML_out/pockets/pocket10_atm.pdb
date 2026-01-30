@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    10:
+HEADER 0  - Pocket Score                      : 0.0874
+HEADER 1  - Drug Score                        : 0.0012
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.9680
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6544
+HEADER 5  - Mean B-factor of pocket residues  : 0.2175
+HEADER 6  - Hydrophobicity Score              : 58.5000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 302.8637
+HEADER 10 - Pocket volume (convex hull)       : 7.6547
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 11.0000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.6667
+ATOM    269   CD GLN A  38      -1.917 -18.154  18.090  0.00  0.00           C 0
+ATOM    313   OH TYR A  43       3.479 -14.444  21.072  0.00  0.00           O 0
+ATOM    270  OE1 GLN A  38      -1.085 -18.102  17.185  0.35  5.36           O 0
+ATOM    267   CB GLN A  38      -1.737 -15.632  18.268  0.00  0.00           C 0
+ATOM    268   CG GLN A  38      -2.467 -16.890  18.720  0.00  0.00           C 0
+ATOM    207    O VAL A  31      -4.472 -18.267  20.816  0.00  0.00           O 0
+ATOM    271  NE2 GLN A  38      -2.384 -19.303  18.569  0.38  4.37           N 0
+ATOM    209  CG1 VAL A  31      -3.897 -16.235  22.968  0.00  0.00           C 0
+ATOM    217  CD1 TRP A  32      -2.148 -22.867  23.025  0.00  0.00           C 0
+ATOM    182    O CYS A  28      -6.181 -19.764  25.379  0.00  0.00           O 0
+ATOM    215   CB TRP A  32      -4.522 -21.906  22.987  0.00  0.00           C 0
+ATOM    337  CG1 VAL A  46      -2.243 -16.312  28.809  0.00  0.00           C 0
+ATOM    338  CG2 VAL A  46      -3.561 -15.388  26.884  0.00  0.00           C 0
+ATOM    310  CE1 TYR A  43       1.618 -13.369  22.113  0.00  0.00           C 0
+ATOM    264   CA GLN A  38      -2.243 -14.365  18.965  0.00  0.00           C 0
+ATOM    211    N TRP A  32      -5.288 -19.660  22.381  0.00  0.00           N 0
+ATOM    266    O GLN A  38      -0.144 -13.354  18.355  0.31  5.36           O 0
+ATOM    212   CA TRP A  32      -4.516 -20.807  21.921  0.00  0.00           C 0
+ATOM    183   CB CYS A  28      -6.065 -19.333  28.611  0.00  0.00           C 0
+TER
+END

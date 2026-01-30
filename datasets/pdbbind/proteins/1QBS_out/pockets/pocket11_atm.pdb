@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : -0.0584
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.7949
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5800
+HEADER 5  - Mean B-factor of pocket residues  : 0.7217
+HEADER 6  - Hydrophobicity Score              : -1.0000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 5.6000
+HEADER 9  - Pocket volume (Monte Carlo)       : 153.9925
+HEADER 10 - Pocket volume (convex hull)       : 3.4087
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2353
+ATOM   1292    O ARG B  41     -14.870   9.885   4.894  0.00  0.00           O 0
+ATOM   1491   CB ASP B  60     -13.697  16.652   5.947  0.00  0.00           C 0
+ATOM   1490    O ASP B  60     -16.664  15.702   6.079  0.00  0.00           O 0
+ATOM   1487    N ASP B  60     -14.640  14.832   7.419  0.57  1.09           N 0
+ATOM   1308    C TRP B  42     -11.045   8.761   6.333  0.00  0.00           C 0
+ATOM   1306    N TRP B  42     -13.110   8.470   5.062  0.69  3.28           N 0
+ATOM   1328   CD LYS B  43      -7.506  10.721   4.370  0.00  0.00           C 0
+ATOM   1309    O TRP B  42     -10.568   7.823   5.704  0.36  4.29           O 0
+ATOM   1327   CG LYS B  43      -8.225  11.528   5.488  0.00  0.00           C 0
+ATOM   1464    O GLN B  58     -12.257  11.183   8.594  0.70  1.07           O 0
+ATOM   1493  OD1 ASP B  60     -11.746  15.839   7.125  0.84  2.14           O 0
+ATOM   1307   CA TRP B  42     -12.517   9.057   6.266  0.00  0.00           C 0
+ATOM   1322    N LYS B  43     -10.345   9.553   7.110  0.00  0.00           N 0
+ATOM   1492   CG ASP B  60     -12.207  16.388   6.107  0.00  0.00           C 0
+ATOM   1494  OD2 ASP B  60     -11.499  16.745   5.155  0.48  9.64           O 0
+TER
+END

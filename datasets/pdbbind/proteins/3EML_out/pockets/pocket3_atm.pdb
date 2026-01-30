@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     3:
+HEADER 0  - Pocket Score                      : 0.2309
+HEADER 1  - Drug Score                        : 0.0017
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.8177
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5891
+HEADER 5  - Mean B-factor of pocket residues  : 0.2945
+HEADER 6  - Hydrophobicity Score              : 33.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 5.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 221.0645
+HEADER 10 - Pocket volume (convex hull)       : 5.2062
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.7333
+ATOM   3429   CG ARG A 300     -21.392 -18.376  20.035  0.00  0.00           C 0
+ATOM   3468   CZ ARG A 304     -24.817 -21.181  19.516  0.00  0.00           C 0
+ATOM   3467   NE ARG A 304     -24.231 -22.277  19.989  0.58  3.28           N 0
+ATOM   3469  NH1 ARG A 304     -25.869 -20.670  20.141  0.00  0.00           N 0
+ATOM   3424    N ARG A 300     -18.221 -18.954  21.260  0.00  0.00           N 0
+ATOM   3417   CB PHE A 299     -16.725 -17.526  23.537  0.00  0.00           C 0
+ATOM   3459  CD1 ILE A 303     -19.660 -20.756  25.890  0.00  0.00           C 0
+ATOM   3458  CG2 ILE A 303     -20.904 -23.332  25.038  0.00  0.00           C 0
+ATOM   3456   CB ILE A 303     -19.660 -22.791  24.351  0.00  0.00           C 0
+ATOM   3425   CA ARG A 300     -19.321 -19.728  20.691  0.00  0.00           C 0
+ATOM   3427    O ARG A 300     -19.433 -22.094  20.313  0.68  1.07           O 0
+ATOM   3389    O ARG A 296     -17.998 -15.956  20.548  0.00  0.00           O 0
+ATOM   3391   CG ARG A 296     -19.635 -13.035  20.882  0.00  0.00           C 0
+ATOM   3323   CB ALA A 289     -18.465 -12.472  25.735  0.00  0.00           C 0
+ATOM   3387   CA ARG A 296     -17.193 -13.776  21.163  0.00  0.00           C 0
+TER
+END

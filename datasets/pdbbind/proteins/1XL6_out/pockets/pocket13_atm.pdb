@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : -0.0711
+HEADER 1  - Drug Score                        : 0.0015
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.8934
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6769
+HEADER 5  - Mean B-factor of pocket residues  : 0.4273
+HEADER 6  - Hydrophobicity Score              : 62.7500
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 147.8626
+HEADER 10 - Pocket volume (convex hull)       : 1.4760
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 1.0000
+ATOM    423    N PHE A  64      40.105 -68.125 170.609  0.00  0.00           N 0
+ATOM    430  CD2 PHE A  64      39.193 -64.031 170.831  0.00  0.00           C 0
+ATOM    424   CA PHE A  64      39.911 -66.958 169.758  0.00  0.00           C 0
+ATOM    451   CB ALA A  67      36.227 -66.970 168.387  0.00  0.00           C 0
+ATOM    419   CB LEU A  63      39.233 -70.071 172.713  0.00  0.00           C 0
+ATOM    428   CG PHE A  64      40.212 -64.897 171.198  0.00  0.00           C 0
+ATOM    429  CD1 PHE A  64      40.662 -64.884 172.511  0.00  0.00           C 0
+ATOM    417    C LEU A  63      39.456 -69.263 170.371  0.00  0.00           C 0
+ATOM    418    O LEU A  63      38.667 -69.402 169.438  0.65  4.29           O 0
+ATOM    401  CG2 THR A  60      42.164 -66.412 175.826  0.00  0.00           C 0
+ATOM    398    O THR A  60      41.986 -67.935 172.914  0.00  0.00           O 0
+ATOM    431  CE1 PHE A  64      40.108 -64.019 173.444  0.00  0.00           C 0
+ATOM    433   CZ PHE A  64      39.096 -63.155 173.067  0.00  0.00           C 0
+ATOM    421  CD1 LEU A  63      38.662 -70.598 175.085  0.00  0.00           C 0
+ATOM    432  CE2 PHE A  64      38.636 -63.163 171.753  0.00  0.00           C 0
+TER
+END

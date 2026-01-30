@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : -0.0809
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.9619
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4862
+HEADER 5  - Mean B-factor of pocket residues  : 0.4709
+HEADER 6  - Hydrophobicity Score              : 38.4000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.4000
+HEADER 9  - Pocket volume (Monte Carlo)       : 327.6953
+HEADER 10 - Pocket volume (convex hull)       : 21.3831
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.5000
+ATOM   4810   CD ARG B 139       3.691  40.463 151.349  0.00  0.00           C 0
+ATOM   4808   CB ARG B 139       5.033  39.430 153.083  0.00  0.00           C 0
+ATOM   4557  OE2 GLU B 113       6.382  46.791 155.187  0.00  0.00           O 0
+ATOM   4275  CG2 ILE B  84       1.574  43.517 154.763  0.00  0.00           C 0
+ATOM   4611  CH2 TRP B 119       9.666  44.961 155.746  0.00  0.00           C 0
+ATOM   4610  CZ3 TRP B 119       8.941  44.339 156.774  0.00  0.00           C 0
+ATOM   4804    N ARG B 139       6.806  38.540 154.309  0.73  3.28           N 0
+ATOM   4811   NE ARG B 139       4.643  40.018 150.315  0.00  0.00           N 0
+ATOM   4863  OE2 GLU B 144      11.461  38.349 149.488  0.48  5.36           O 0
+ATOM   4814  NH2 ARG B 139       5.210  39.274 148.182  0.00  0.00           N 0
+ATOM   4843   OG SER B 142       6.519  36.838 150.574  0.64  2.14           O 0
+ATOM   4802   CB ALA B 138       9.735  37.285 154.166  0.00  0.00           C 0
+ATOM   4292  CG1 VAL B  86       5.756  40.577 157.255  0.00  0.00           C 0
+ATOM   4527  CG1 VAL B 110       4.187  44.620 158.640  0.00  0.00           C 0
+ATOM   4799   CA ALA B 138       9.046  38.162 155.210  0.00  0.00           C 0
+ATOM   4793    O VAL B 137      11.530  38.855 156.258  0.28  5.36           O 0
+TER
+END

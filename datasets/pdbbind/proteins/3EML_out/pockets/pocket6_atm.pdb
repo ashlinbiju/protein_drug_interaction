@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     6:
+HEADER 0  - Pocket Score                      : 0.1193
+HEADER 1  - Drug Score                        : 0.0008
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.6506
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3766
+HEADER 5  - Mean B-factor of pocket residues  : 0.1477
+HEADER 6  - Hydrophobicity Score              : 30.7500
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 3.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 132.8392
+HEADER 10 - Pocket volume (convex hull)       : 4.7869
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.4118
+ATOM    650   OG SER A  91      -4.672  -9.251  38.441  0.82  1.07           O 0
+ATOM    374  OD1 ASP A  52      -8.476 -11.844  38.030  0.50  2.14           O 0
+ATOM    395  CG2 VAL A  55      -7.337 -13.910  42.022  0.00  0.00           C 0
+ATOM   3258   OG SER A 281     -10.035 -12.289  40.346  0.46  3.21           O 0
+ATOM   3251  OD1 ASN A 280     -10.209  -7.212  39.291  0.47  5.36           O 0
+ATOM   2972  NE1 TRP A 246      -9.100  -6.430  42.675  0.70  3.28           N 0
+ATOM   2942  CE1 PHE A 242      -6.956  -5.388  39.929  0.00  0.00           C 0
+ATOM    617    C LEU A  87      -2.586 -10.475  41.852  0.00  0.00           C 0
+ATOM    618    O LEU A  87      -2.647 -10.168  40.663  0.00  0.00           O 0
+ATOM   2975  CZ2 TRP A 246      -8.398  -7.956  44.536  0.00  0.00           C 0
+ATOM    628  OG1 THR A  88      -4.774  -8.497  44.570  0.00  0.00           O 0
+ATOM    599  CG2 VAL A  84      -6.131 -11.872  46.761  0.00  0.00           C 0
+ATOM    394  CG1 VAL A  55      -9.467 -14.646  43.107  0.00  0.00           C 0
+ATOM   3235  CD2 HIS A 278     -11.202 -12.329  46.641  0.00  0.00           C 0
+ATOM   3225    O SER A 277     -11.899  -8.910  43.471  0.53  2.14           O 0
+ATOM    624   CA THR A  88      -3.443  -8.310  42.549  0.00  0.00           C 0
+TER
+END

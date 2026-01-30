@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : -0.0719
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8004
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5847
+HEADER 5  - Mean B-factor of pocket residues  : 0.2246
+HEADER 6  - Hydrophobicity Score              : 4.7143
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 224.7146
+HEADER 10 - Pocket volume (convex hull)       : 5.8612
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0625
+ATOM   1426    O PHE A 195      46.391 -71.047 227.107  0.47  9.64           O 0
+ATOM   3798  NH1 ARG B 202      46.677 -67.794 223.903  0.90  1.09           N 0
+ATOM   3795   CD ARG B 202      43.943 -67.646 224.629  0.00  0.00           C 0
+ATOM   3794   CG ARG B 202      44.112 -66.143 224.792  0.00  0.00           C 0
+ATOM   3785    O THR B 201      43.059 -65.435 228.545  0.33  6.43           O 0
+ATOM   1451  OD2 ASP A 197      49.391 -66.069 225.392  0.57  5.36           O 0
+ATOM   3806    N ARG B 204      45.276 -62.416 222.382  0.61  1.09           N 0
+ATOM   3810   CB ARG B 204      47.605 -62.165 221.685  0.00  0.00           C 0
+ATOM   3809    O ARG B 204      46.592 -64.944 222.047  0.67  1.07           O 0
+ATOM   3800    N SER B 203      43.546 -62.322 224.543  0.40  3.28           N 0
+ATOM   3805   OG SER B 203      44.533 -59.792 224.336  0.05  7.50           O 0
+ATOM   3793   CB ARG B 202      43.235 -65.655 225.902  0.00  0.00           C 0
+ATOM   3790   CA ARG B 202      43.215 -64.142 226.138  0.00  0.00           C 0
+ATOM   1444    N ASP A 197      50.492 -69.378 227.171  0.62  5.47           N 0
+ATOM   1435   CA HIS A 196      49.134 -71.336 227.566  0.00  0.00           C 0
+ATOM   1440  ND1 HIS A 196      48.111 -72.144 230.694  0.00  0.00           N 0
+TER
+END

@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    12:
+HEADER 0  - Pocket Score                      : -0.0709
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.7530
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6331
+HEADER 5  - Mean B-factor of pocket residues  : 0.9599
+HEADER 6  - Hydrophobicity Score              : 15.7143
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 296.0202
+HEADER 10 - Pocket volume (convex hull)       : 14.6023
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.4118
+ATOM   2458   CA ARG B  31      35.884 -36.148 199.190  0.00  0.00           C 0
+ATOM   2500  OD1 ASP B  35      36.419 -41.846 199.140  0.00  0.00           O 0
+ATOM   2455   CE LYS B  30      38.113 -35.950 202.097  0.00  0.00           C 0
+ATOM   2453   CG LYS B  30      35.957 -34.964 202.897  0.00  0.00           C 0
+ATOM   2501  OD2 ASP B  35      37.684 -42.538 200.789  0.00  0.00           O 0
+ATOM   2468    N GLY B  32      37.919 -37.380 198.578  0.00  0.00           N 0
+ATOM   2469   CA GLY B  32      39.268 -37.514 198.028  0.00  0.00           C 0
+ATOM   2498   CB ASP B  35      38.773 -41.687 198.853  0.00  0.00           C 0
+ATOM   2484  CZ3 TRP B  33      44.095 -38.948 197.661  0.00  0.00           C 0
+ATOM   2456   NZ LYS B  30      39.408 -35.695 201.407  0.00  0.00           N 0
+ATOM   2499   CG ASP B  35      37.537 -42.049 199.650  0.00  0.00           C 0
+ATOM   2495   CA ASP B  35      39.150 -42.748 197.810  0.00  0.00           C 0
+ATOM   2489    O LEU B  34      41.452 -44.258 197.171  0.38  6.43           O 0
+ATOM   2540  CE1 HIS B  39      36.863 -45.244 199.450  0.00  0.00           C 0
+ATOM   2488    C LEU B  34      41.366 -43.090 196.801  0.00  0.00           C 0
+ATOM   2490   CB LEU B  34      43.779 -42.392 196.816  0.00  0.00           C 0
+ATOM   2494    N ASP B  35      40.329 -42.306 197.086  0.00  0.00           N 0
+TER
+END

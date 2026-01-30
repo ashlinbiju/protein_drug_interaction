@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    12:
+HEADER 0  - Pocket Score                      : -0.0762
+HEADER 1  - Drug Score                        : 0.0016
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.9510
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7266
+HEADER 5  - Mean B-factor of pocket residues  : 0.3550
+HEADER 6  - Hydrophobicity Score              : 40.8000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.4000
+HEADER 9  - Pocket volume (Monte Carlo)       : 202.2788
+HEADER 10 - Pocket volume (convex hull)       : 4.9928
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 11.0000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.6316
+ATOM   1586   CD LYS B  70     -29.117  24.355   9.734  0.00  0.00           C 0
+ATOM   1584   CB LYS B  70     -26.895  24.006  10.864  0.00  0.00           C 0
+ATOM   1523  CD1 LEU B  63     -25.203  20.851   8.723  0.00  0.00           C 0
+ATOM   1588   NZ LYS B  70     -28.978  26.323   8.079  0.00  0.00           N 0
+ATOM   1587   CE LYS B  70     -28.888  25.884   9.495  0.00  0.00           C 0
+ATOM   1583    O LYS B  70     -24.474  25.625  11.771  0.35  5.36           O 0
+ATOM   1593    N ALA B  71     -23.803  23.472  11.702  0.00  0.00           N 0
+ATOM   1604  CG1 ILE B  72     -21.828  21.685   7.175  0.00  0.00           C 0
+ATOM   1595    C ALA B  71     -21.868  22.641  10.599  0.00  0.00           C 0
+ATOM   1606  CD1 ILE B  72     -22.099  21.512   5.672  0.00  0.00           C 0
+ATOM   1594   CA ALA B  71     -22.419  23.801  11.399  0.00  0.00           C 0
+ATOM   1599    N ILE B  72     -20.802  22.867   9.829  0.53  1.09           N 0
+ATOM   1582    C LYS B  70     -24.711  24.419  11.853  0.00  0.00           C 0
+ATOM   1779  OE1 GLN B  92     -19.709  25.826  10.615  0.00  0.00           O 0
+ATOM   1603   CB ILE B  72     -20.369  21.971   7.539  0.00  0.00           C 0
+TER
+END

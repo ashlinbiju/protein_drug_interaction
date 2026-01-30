@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    34:
+HEADER 0  - Pocket Score                      : -0.0272
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 4.0394
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6080
+HEADER 5  - Mean B-factor of pocket residues  : 0.2719
+HEADER 6  - Hydrophobicity Score              : 7.9000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 3.8000
+HEADER 9  - Pocket volume (Monte Carlo)       : 380.7437
+HEADER 10 - Pocket volume (convex hull)       : 23.6291
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 9.2727
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.4583
+ATOM   7025    O LEU X 377      12.326  58.012  20.476  0.46  2.14           O 0
+ATOM   7401  ND1 HIS X 425      13.149  58.806  15.602  0.41  8.75           N 0
+ATOM   7037  OE1 GLU X 378      17.325  60.288  20.464  0.00  0.00           O 0
+ATOM   7426   OG SER X 428      14.469  53.849  17.639  0.51  7.50           O 0
+ATOM   7034   CB GLU X 378      14.414  60.528  20.743  0.00  0.00           C 0
+ATOM   7396   CA HIS X 425      13.787  56.864  12.860  0.00  0.00           C 0
+ATOM   7399   CB HIS X 425      13.194  56.667  14.260  0.00  0.00           C 0
+ATOM   7416   CB GLU X 427      19.476  54.485  13.120  0.00  0.00           C 0
+ATOM   7020    O ALA X 376      14.518  57.177  23.984  0.46  5.36           O 0
+ATOM   7023   CA LEU X 377      12.069  57.291  22.758  0.00  0.00           C 0
+ATOM   7474   NZ LYS X 434      14.597  50.899  22.074  0.00  0.00           N 0
+ATOM   7029  CD2 LEU X 377      10.939  54.456  23.264  0.00  0.00           C 0
+ATOM   7417   CG GLU X 427      19.977  55.041  11.790  0.00  0.00           C 0
+ATOM   7411   CD PRO X 426      15.329  56.706  10.348  0.00  0.00           C 0
+ATOM   7412    N GLU X 427      17.259  54.215  12.146  0.71  1.09           N 0
+ATOM   7390    O ASN X 424      13.603  59.468  11.933  0.00  0.00           O 0
+ATOM   7421    N SER X 428      16.442  53.267  14.582  0.00  0.00           N 0
+ATOM   7425   CB SER X 428      14.830  53.985  16.277  0.00  0.00           C 0
+ATOM   7422   CA SER X 428      15.859  52.926  15.880  0.00  0.00           C 0
+ATOM   7415    O GLU X 427      18.530  52.723  15.210  0.61  6.43           O 0
+ATOM   7414    C GLU X 427      17.750  53.155  14.361  0.00  0.00           C 0
+ATOM   7448  CD1 LEU X 431      10.981  54.025  19.370  0.00  0.00           C 0
+ATOM   7035   CG GLU X 378      15.426  60.519  21.878  0.00  0.00           C 0
+TER
+END
