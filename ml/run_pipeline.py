@@ -14,10 +14,18 @@ PROTEIN_PDBQT = "../data/protein/protein.pdbqt"
 LIGAND_PDBQT = "../data/ligand/ligand.pdbqt"
 
 # 1. Run fpocket
-print("[STEP 1] Running fpocket...")
-subprocess.run(["fpocket", "-f", PROTEIN_PDB], check=True)
-
+print("[STEP 1] Checking/Running fpocket...")
 OUT_DIR = "../data/protein/protein_out"
+pockets_dir = os.path.join(OUT_DIR, "pockets")
+if os.path.exists(pockets_dir) and len(os.listdir(pockets_dir)) > 0:
+    print(f"[INFO] Found existing fpocket output in {OUT_DIR}, skipping execution.")
+else:
+    # Try running fpocket, use wsl if needed
+    try:
+        subprocess.run(["fpocket", "-f", PROTEIN_PDB], check=True)
+    except FileNotFoundError:
+        print("[WARN] fpocket not found in PATH, trying wsl...")
+        subprocess.run(["wsl", "fpocket", "-f", PROTEIN_PDB], check=True)
 
 # 2. Parse pocket features
 info_file = os.path.join(OUT_DIR, "protein_info.txt")
@@ -25,8 +33,12 @@ info_file = os.path.join(OUT_DIR, "protein_info.txt")
 pocket_features = parse_fpocket_info(info_file)
 
 # 3. Compute pocket centroid
-pocket_pqr = os.path.join(OUT_DIR, "pockets", "pocket1_vert.pqr")
-pocket_centroid = compute_pocket_centroid(pocket_pqr)
+# Fallback to _atm.pdb if _vert.pqr missing
+pocket_1_path = os.path.join(pockets_dir, "pocket1_vert.pqr")
+if not os.path.exists(pocket_1_path):
+     pocket_1_path = os.path.join(pockets_dir, "pocket1_atm.pdb")
+
+pocket_centroid = compute_pocket_centroid(pocket_1_path)
 
 # ---- Select best pocket using druggability score ----
 info_file = "../data/protein/protein_out/protein_info.txt"
@@ -34,9 +46,9 @@ pockets_dir = "../data/protein/protein_out/pockets"
 
 best_pocket_num, best_score = get_best_pocket_number(info_file)
 
-best_pocket_file = os.path.join(
-    pockets_dir, f"pocket{best_pocket_num}_vert.pqr"
-)
+best_pocket_file = os.path.join(pockets_dir, f"pocket{best_pocket_num}_vert.pqr")
+if not os.path.exists(best_pocket_file):
+    best_pocket_file = os.path.join(pockets_dir, f"pocket{best_pocket_num}_atm.pdb")
 
 print(f"[INFO] Best pocket: Pocket {best_pocket_num} (Druggability = {best_score:.3f})")
 
@@ -60,10 +72,17 @@ write_vina_config(
 
 # 7. Run AutoDock Vina
 print("[STEP 3] Running AutoDock Vina...")
-subprocess.run(
-    ["vina", "--config", "config.txt", "--out", "output.pdbqt"],
-    check=True
-)
+try:
+    subprocess.run(
+        ["vina", "--config", "config.txt", "--out", "output.pdbqt"],
+        check=True
+    )
+except FileNotFoundError:
+    print("[WARN] vina not found in PATH, trying wsl...")
+    subprocess.run(
+        ["wsl", "vina", "--config", "config.txt", "--out", "output.pdbqt"],
+        check=True
+    )
 
 
 
@@ -77,10 +96,22 @@ with open("output.pdbqt") as f:
             affinity = float(line.split()[3])
             break
 
+# Collect all pocket files
+all_pockets = []
+if os.path.exists(pockets_dir):
+    for f in os.listdir(pockets_dir):
+        if f.endswith("_vert.pqr") or f.endswith("_atm.pdb"):
+            all_pockets.append(os.path.join(pockets_dir, f))
+# Sort naturally if possible, or just by name
+all_pockets.sort()
+
+print(f"[INFO] Found {len(all_pockets)} total pockets for visualization.")
+
 generate_html_visualization(
-    protein_file="../data/protein/protein.pdb",
-    ligand_file="../data/ligand/ligand.pdbqt",
+    protein_file=PROTEIN_PDB,
+    ligand_file=LIGAND_PDBQT,
     pocket_file=best_pocket_file,
+    all_pockets_files=all_pockets,  # New argument
     docked_file="output.pdbqt",
     grid_center=grid_center,
     grid_size=grid_size,

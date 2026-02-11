@@ -7,3 +7,11 @@ __pycache__/
 .env
 .conda
 .ipynb_checkpoints/
+ml/vina_err.txt
+ml/config.txt
+ml/output*.pdbqt
+ml/protein_local.pdbqt
+ml/ligand_local.pdbqt
+visualization/pipeline_view.html
+!data/protein/protein.pdbqt
+!data/ligand/ligand.pdbqt
