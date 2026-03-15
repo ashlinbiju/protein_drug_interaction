@@ -1,13 +1,13 @@
-receptor = ../data/protein/protein.pdbqt
-ligand = ../data/ligand/ligand.pdbqt
+receptor = ../data/protein/protein_receptor_only.pdbqt
+ligand = ../data/ligand/ligand_fixed.pdbqt
 
-center_x = -14.590
-center_y = 16.255
-center_z = 29.493
+center_x = 25.587
+center_y = -8.422
+center_z = 20.304
 
-size_x = 22.854
-size_y = 18.214
-size_z = 16.635
+size_x = 18.448
+size_y = 14.756
+size_z = 18.687
 
 exhaustiveness = 8
 num_modes = 9

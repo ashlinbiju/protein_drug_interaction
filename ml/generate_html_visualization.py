@@ -1,9 +1,38 @@
-import py3Dmol
 import json
 
 def read_file(p):
     with open(p) as f:
         return f.read()
+
+
+def pdbqt_to_pdb_atoms(text, first_model_only=False):
+    """Return ATOM/HETATM records; optionally restrict to MODEL 1 only."""
+    atom_lines = []
+    in_model_block = not first_model_only
+    seen_first_model = False
+
+    for line in text.splitlines():
+        if line.startswith("MODEL"):
+            if first_model_only:
+                model_no = line.split()[1] if len(line.split()) > 1 else ""
+                if model_no == "1" and not seen_first_model:
+                    in_model_block = True
+                    seen_first_model = True
+                else:
+                    in_model_block = False
+            continue
+
+        if line.startswith("ENDMDL"):
+            if first_model_only and seen_first_model:
+                break
+            continue
+
+        if not in_model_block:
+            continue
+
+        if line.startswith("ATOM") or line.startswith("HETATM"):
+            atom_lines.append(line)
+    return "\n".join(atom_lines) + ("\n" if atom_lines else "")
 
 def generate_html_visualization(
     protein_file,
@@ -19,8 +48,9 @@ def generate_html_visualization(
 ):
     # Read file contents
     protein_data = read_file(protein_file)
-    ligand_data = read_file(ligand_file)
-    docked_data = read_file(docked_file)
+    ligand_data = pdbqt_to_pdb_atoms(read_file(ligand_file))
+    # Vina writes multiple MODEL blocks; render only MODEL 1 (best affinity).
+    docked_data = pdbqt_to_pdb_atoms(read_file(docked_file), first_model_only=True)
     
     # Read all pockets
     pockets_data = [] # List of (pocket_name, pocket_format, pocket_content)
@@ -67,6 +97,7 @@ def generate_html_visualization(
         h1 {{ margin: 0 0 10px 0; font-size: 20px; color: #00e5ff; }}
         p {{ margin: 5px 0; font-size: 16px; }}
         #status {{ color: #ffff00; font-weight: bold; }}
+
     </style>
 </head>
 <body>
@@ -100,6 +131,51 @@ def generate_html_visualization(
             document.getElementById('details').innerText = details;
         }}
 
+        function getCentroid(model) {{
+            const atoms = model ? model.selectedAtoms({{}}) : [];
+            if (!atoms || atoms.length === 0) return null;
+            let sx = 0, sy = 0, sz = 0;
+            for (const a of atoms) {{
+                sx += a.x; sy += a.y; sz += a.z;
+            }}
+            return {{x: sx / atoms.length, y: sy / atoms.length, z: sz / atoms.length}};
+        }}
+
+        function addArrowLabel(text, color, target, offset) {{
+            const start = {{
+                x: target.x + (offset?.x || 0),
+                y: target.y + (offset?.y || 0),
+                z: target.z + (offset?.z || 0)
+            }};
+
+            viewer.addArrow({{
+                start: start,
+                end: target,
+                radius: 0.2,
+                color: color,
+                fromCap: 1,
+                toCap: 2
+            }});
+
+            viewer.addLabel(text, {{
+                position: start,
+                backgroundColor: 'black',
+                backgroundOpacity: 0.7,
+                fontColor: color,
+                fontSize: 12,
+                showBackground: true,
+                alignment: 'center'
+            }});
+        }}
+
+        function pointInGridBox(point, box) {{
+            return (
+                Math.abs(point.x - box.center.x) <= box.dimensions.w / 2 &&
+                Math.abs(point.y - box.center.y) <= box.dimensions.h / 2 &&
+                Math.abs(point.z - box.center.z) <= box.dimensions.d / 2
+            );
+        }}
+
         // Animation Sequence
         // 1. Protein appears
         // 2. Ligand appears
@@ -118,12 +194,13 @@ def generate_html_visualization(
         //      9. Final docked complex (Protein + Docked Ligand).
 
         async function runAnimation() {{
+            let bestPocketModelGlobal = null;
             
             // --- Step 1: Ligand Intro (Large & Rotating) ---
             updateStatus("Step 1: Input Ligand Structure");
             viewer.removeAllModels();
-            viewer.addModel(ligandData, "pdbqt");
-            viewer.setStyle({{model: -1}}, {{stick: {{colorscheme: 'yellowCarbon'}}}});
+            let ligandModel = viewer.addModel(ligandData, "pdb");
+            ligandModel.setStyle({{}}, {{stick: {{colorscheme: 'yellowCarbon'}}}});
             viewer.zoomTo();
             viewer.rotate(90, "x"); 
             viewer.render();
@@ -169,7 +246,7 @@ def generate_html_visualization(
                 // Add current pocket
                 let fmt = p.format || "pqr";
                 let m = viewer.addModel(p.data, fmt);
-                viewer.setStyle({{model: -1}}, {{sphere: {{color: 'red', radius: 0.5, opacity: 0.8}}}});
+                m.setStyle({{}}, {{sphere: {{color: 'red', radius: 0.5, opacity: 0.8}}}});
                 viewer.render();
                 
                 await wait(2000);
@@ -188,11 +265,12 @@ def generate_html_visualization(
             let bestPocket = pockets.find(p => p.name === bestPocketName);
             if (bestPocket) {{
                 let fmt = bestPocket.format || "pqr";
-                viewer.addModel(bestPocket.data, fmt);
-                viewer.setStyle({{model: -1}}, {{sphere: {{color: 'cyan', radius: 0.7, opacity: 1.0}}}});
+                let bestPocketModel = viewer.addModel(bestPocket.data, fmt);
+                bestPocketModel.setStyle({{}}, {{sphere: {{color: 'cyan', radius: 0.7, opacity: 1.0}}}});
+                bestPocketModelGlobal = bestPocketModel;
+                viewer.zoomTo(); // Ensure centered
+                viewer.render();
             }}
-            viewer.zoomTo(); // Ensure centered
-            viewer.render();
             
             // NO ROTATION requested.
             await wait(3000);
@@ -216,24 +294,32 @@ def generate_html_visualization(
             // Combined with a simple rotation to show movement
             
             // Add docked ligand at final position with MUCH LARGER size
-            let dockedModelStep6 = viewer.addModel(dockedData, "pdbqt");
+            let dockedModelStep6 = viewer.addModel(dockedData, "pdb");
             
             // Start with low opacity (barely visible) but MUCH LARGER size
-            viewer.setStyle({{model: dockedModelStep6}}, {{
-                stick: {{colorscheme: 'greenCarbon', radius: 0.8, opacity: 0.1}}
-            }});
+            dockedModelStep6.setStyle({{}}, {{stick: {{colorscheme: 'greenCarbon', radius: 0.8, opacity: 0.1}}}});
             viewer.render();
             await wait(500);
             
             // Gradually increase opacity to simulate "floating in" with MUCH LARGER, MORE VISIBLE ligand
             for(let i = 1; i <= 10; i++) {{
                 let opacity = i / 10;
-                viewer.setStyle({{model: dockedModelStep6}}, {{
-                    stick: {{colorscheme: 'greenCarbon', radius: 0.8, opacity: opacity}}
-                }});
+                dockedModelStep6.setStyle({{}}, {{stick: {{colorscheme: 'greenCarbon', radius: 0.8, opacity: opacity}}}});
                 viewer.render();
                 await wait(200);
             }}
+
+            // Step 6 callouts: show where best pocket and grid box are.
+            const pocketCenterStep6 = getCentroid(bestPocketModelGlobal);
+            if (pocketCenterStep6) {{
+                const inside = pointInGridBox(pocketCenterStep6, gridBox);
+                updateStatus(
+                    "Step 6: Docking Ligand",
+                    `Best pocket in grid box: ${{inside ? 'YES' : 'NO'}}`
+                );
+                addArrowLabel('Best Pocket', '#00ffff', pocketCenterStep6, {{x: 10, y: 6, z: 10}});
+            }}
+            addArrowLabel('Grid Box Center', '#ff4d4d', gridBox.center, {{x: 0, y: 16, z: 12}});
             
             await wait(2000);
             
@@ -246,20 +332,29 @@ def generate_html_visualization(
             viewer.removeAllShapes(); 
             
             // Re-add Protein
-            viewer.addModel(proteinData, "pdb");
+            let proteinModel = viewer.addModel(proteinData, "pdb");
             viewer.setStyle({{cartoon: {{color: 'gray', opacity: 1.0}}}});
             
             // Re-add Best Pocket (Optional)
-             let bestPocketFinal = pockets.find(p => p.name === bestPocketName);
+            let bestPocketFinal = pockets.find(p => p.name === bestPocketName);
+            let bestPocketFinalModel = null;
             if (bestPocketFinal) {{
                 let fmt = bestPocketFinal.format || "pqr";
-                viewer.addModel(bestPocketFinal.data, fmt);
-                viewer.setStyle({{model: -1}}, {{sphere: {{color: 'cyan', radius: 0.5, opacity: 0.3}}}});
+                bestPocketFinalModel = viewer.addModel(bestPocketFinal.data, fmt);
+                bestPocketFinalModel.setStyle({{}}, {{sphere: {{color: 'cyan', radius: 0.5, opacity: 0.3}}}});
             }}
 
             // Re-add Docked Ligand with prominent style - MUCH LARGER and MORE VISIBLE (Stick only)
-            let dockedModel = viewer.addModel(dockedData, "pdbqt");
-            viewer.setStyle({{model: dockedModel}}, {{stick: {{colorscheme: 'greenCarbon', radius: 0.8}}}});
+            let dockedModel = viewer.addModel(dockedData, "pdb");
+            dockedModel.setStyle({{}}, {{stick: {{colorscheme: 'greenCarbon', radius: 0.8}}}});
+
+            // Step 7 callouts with arrows (instead of plain listing)
+            const proteinCenter = getCentroid(proteinModel);
+            const pocketCenter = getCentroid(bestPocketFinalModel);
+            const dockedCenter = getCentroid(dockedModel);
+
+            if (proteinCenter) addArrowLabel('Protein', '#b0b0b0', proteinCenter, {{x: -20, y: 18, z: 10}});
+            if (dockedCenter) addArrowLabel('Docked Ligand', '#00c853', dockedCenter, {{x: 14, y: -6, z: 8}});
 
             // Ensure view is good: Zoom to ALL visible models (Protein + Ligand)
             // This guarantees nothing is clipped or out of frame.

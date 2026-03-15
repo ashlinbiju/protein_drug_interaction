@@ -10,8 +10,8 @@ from generate_html_visualization import generate_html_visualization
 
 # Paths (adjust if needed)
 PROTEIN_PDB = "../data/protein/protein.pdb"
-PROTEIN_PDBQT = "../data/protein/protein.pdbqt"
-LIGAND_PDBQT = "../data/ligand/ligand.pdbqt"
+PROTEIN_PDBQT = "../data/protein/protein_receptor_only.pdbqt"
+LIGAND_PDBQT = "../data/ligand/ligand_fixed.pdbqt"
 
 # 1. Run fpocket
 print("[STEP 1] Checking/Running fpocket...")
@@ -96,26 +96,35 @@ with open("output.pdbqt") as f:
             affinity = float(line.split()[3])
             break
 
-# Collect all pocket files
-all_pockets = []
+# Collect one file per pocket number (prefer _vert.pqr, fallback to _atm.pdb)
+all_pockets_map = {}
 if os.path.exists(pockets_dir):
     for f in os.listdir(pockets_dir):
-        if f.endswith("_vert.pqr") or f.endswith("_atm.pdb"):
-            all_pockets.append(os.path.join(pockets_dir, f))
-# Sort naturally if possible, or just by name
-all_pockets.sort()
+        if not (f.endswith("_vert.pqr") or f.endswith("_atm.pdb")):
+            continue
 
-print(f"[INFO] Found {len(all_pockets)} total pockets for visualization.")
+        pocket_num = int(f.replace("pocket", "").split("_")[0])
+        full_path = os.path.join(pockets_dir, f)
+
+        if f.endswith("_vert.pqr"):
+            # Always prefer vertex file when available.
+            all_pockets_map[pocket_num] = full_path
+        elif pocket_num not in all_pockets_map:
+            all_pockets_map[pocket_num] = full_path
+
+all_pockets = [all_pockets_map[k] for k in sorted(all_pockets_map)]
+
+print(f"[INFO] Found {len(all_pockets)} unique pockets for visualization.")
 
 generate_html_visualization(
     protein_file=PROTEIN_PDB,
     ligand_file=LIGAND_PDBQT,
     pocket_file=best_pocket_file,
-    all_pockets_files=all_pockets,  # New argument
+    all_pockets_files=all_pockets,
     docked_file="output.pdbqt",
     grid_center=grid_center,
     grid_size=grid_size,
     best_pocket_num=best_pocket_num,
     drug_score=best_score,
-    output_html="../visualization/pipeline_view.html"
+    output_html="../visualization/pipeline_view.html",
 )
