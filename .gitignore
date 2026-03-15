@@ -6,6 +6,7 @@ __pycache__/
 *.out
 .env
 .venv
+datasets/
 venv/
 .conda
 .ipynb_checkpoints/
