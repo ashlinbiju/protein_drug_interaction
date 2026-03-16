@@ -4,7 +4,7 @@ from select_best_pocket import get_best_pocket_number
 from parse_fpocket_info import parse_fpocket_info
 from compute_pocket_centroid import compute_pocket_centroid
 from compute_grid_from_ligand import read_ligand_coordinates, compute_grid_size
-from generate_gridbox import generate_grid_center
+from compute_pocket_centroid import compute_pocket_centroid, compute_pocket_grid_size
 from write_vina_config import write_vina_config
 from generate_html_visualization import generate_html_visualization
 
@@ -30,35 +30,32 @@ else:
 # 2. Parse pocket features
 info_file = os.path.join(OUT_DIR, "protein_info.txt")
 
-pocket_features = parse_fpocket_info(info_file)
-
-# 3. Compute pocket centroid
-# Fallback to _atm.pdb if _vert.pqr missing
-pocket_1_path = os.path.join(pockets_dir, "pocket1_vert.pqr")
-if not os.path.exists(pocket_1_path):
-     pocket_1_path = os.path.join(pockets_dir, "pocket1_atm.pdb")
-
-pocket_centroid = compute_pocket_centroid(pocket_1_path)
-
-# ---- Select best pocket using druggability score ----
-info_file = "../data/protein/protein_out/protein_info.txt"
-pockets_dir = "../data/protein/protein_out/pockets"
-
+# Select best pocket first so we use its features & centroid for grid generation
 best_pocket_num, best_score = get_best_pocket_number(info_file)
+print(f"[INFO] Best pocket: Pocket {best_pocket_num} (Druggability = {best_score:.3f})")
 
 best_pocket_file = os.path.join(pockets_dir, f"pocket{best_pocket_num}_vert.pqr")
 if not os.path.exists(best_pocket_file):
     best_pocket_file = os.path.join(pockets_dir, f"pocket{best_pocket_num}_atm.pdb")
 
-print(f"[INFO] Best pocket: Pocket {best_pocket_num} (Druggability = {best_score:.3f})")
+# 3. Parse features for the best pocket specifically
+pocket_features = parse_fpocket_info(info_file, pocket_num=best_pocket_num)
+
+# 4. Compute centroid of the best pocket
+pocket_centroid = compute_pocket_centroid(best_pocket_file)
 
 
-# 4. ML-based grid center
-grid_center = generate_grid_center(pocket_features, pocket_centroid)
+# 4. Grid center = best pocket centroid (ensures pocket is inside the box)
+grid_center = pocket_centroid
+print(f"[INFO] Grid center (pocket centroid): X={grid_center[0]:.3f}  Y={grid_center[1]:.3f}  Z={grid_center[2]:.3f}")
 
-# 5. Grid size (rule-based, safe)
-coords = read_ligand_coordinates(LIGAND_PDBQT)
-grid_size = compute_grid_size(coords, margin=8.0)
+# 5. Grid size from pocket bounding box + generous margin (covers full pocket)
+pocket_size = compute_pocket_grid_size(best_pocket_file, margin=10.0)
+# Also check ligand-based size and take the max in each dimension (for safety)
+ligand_coords = read_ligand_coordinates(LIGAND_PDBQT)
+ligand_size = compute_grid_size(ligand_coords, margin=8.0)
+grid_size = tuple(max(p, l) for p, l in zip(pocket_size, ligand_size))
+print(f"[INFO] Grid size: X={grid_size[0]:.3f}  Y={grid_size[1]:.3f}  Z={grid_size[2]:.3f}")
 
 # 6. Write Vina config
 print("[STEP 2] Generating AutoDock Vina config...")

@@ -329,7 +329,8 @@ def generate_html_visualization(
 
             // Clear everything to ensure a clean final state
             viewer.removeAllModels();
-            viewer.removeAllShapes(); 
+            viewer.removeAllShapes();
+            viewer.removeAllLabels();
             
             // Re-add Protein
             let proteinModel = viewer.addModel(proteinData, "pdb");
