@@ -97,6 +97,38 @@ def generate_html_visualization(
         h1 {{ margin: 0 0 10px 0; font-size: 20px; color: #00e5ff; }}
         p {{ margin: 5px 0; font-size: 16px; }}
         #status {{ color: #ffff00; font-weight: bold; }}
+        #controls {{
+            position: absolute;
+            right: 20px;
+            bottom: 20px;
+            background: rgba(0, 0, 0, 0.75);
+            border: 1px solid #2f2f2f;
+            border-radius: 8px;
+            padding: 10px 12px;
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            pointer-events: auto;
+        }}
+        #controls button {{
+            background: #121212;
+            color: #f5f5f5;
+            border: 1px solid #3a3a3a;
+            border-radius: 6px;
+            padding: 6px 10px;
+            cursor: pointer;
+            font-size: 13px;
+        }}
+        #controls button:hover {{
+            border-color: #00e5ff;
+            color: #00e5ff;
+        }}
+        #hint {{
+            font-size: 12px;
+            color: #bbbbbb;
+            margin-left: 6px;
+            white-space: nowrap;
+        }}
 
     </style>
 </head>
@@ -106,6 +138,11 @@ def generate_html_visualization(
         <h1>Interaction Simulation</h1>
         <p id="status">Initializing...</p>
         <p id="details"></p>
+    </div>
+    <div id="controls">
+        <button id="pauseBtn" type="button">Pause</button>
+        <button id="restartBtn" type="button">Restart</button>
+        <span id="hint">Space: Play/Pause, Left/Right: Prev/Next Step</span>
     </div>
 
     <script>
@@ -129,6 +166,85 @@ def generate_html_visualization(
         function updateStatus(text, details="") {{
             document.getElementById('status').innerText = text;
             document.getElementById('details').innerText = details;
+        }}
+
+        // Playback controls
+        let isPaused = false;
+        let skipRequested = false;
+        let restartRequested = false;
+        let runToken = 0;
+        let currentStep = 1;
+        let targetStep = null;
+        let pauseAtStep = null;
+
+        const pauseBtn = document.getElementById('pauseBtn');
+        const restartBtn = document.getElementById('restartBtn');
+
+        function refreshPauseButton() {{
+            pauseBtn.innerText = isPaused ? 'Play' : 'Pause';
+        }}
+
+        pauseBtn.addEventListener('click', () => {{
+            isPaused = !isPaused;
+            refreshPauseButton();
+        }});
+
+        restartBtn.addEventListener('click', () => {{
+            targetStep = null;
+            pauseAtStep = null;
+            restartRequested = true;
+            isPaused = false;
+            refreshPauseButton();
+        }});
+
+        window.addEventListener('keydown', (e) => {{
+            if (e.code === 'Space') {{
+                e.preventDefault();
+                isPaused = !isPaused;
+                refreshPauseButton();
+            }} else if (e.code === 'ArrowRight') {{
+                e.preventDefault();
+                pauseAtStep = Math.min(7, currentStep + 1);
+                skipRequested = true;
+                isPaused = false;
+                refreshPauseButton();
+            }} else if (e.code === 'ArrowLeft') {{
+                e.preventDefault();
+                targetStep = Math.max(1, currentStep - 1);
+                restartRequested = true;
+                skipRequested = true;
+                isPaused = false;
+                refreshPauseButton();
+            }}
+        }});
+
+        function sleep(ms) {{
+            return new Promise(resolve => setTimeout(resolve, ms));
+        }}
+
+        async function checkpoint(step, token) {{
+            currentStep = step;
+
+            if (targetStep !== null) {{
+                if (step < targetStep) return;
+                if (step === targetStep) {{
+                    targetStep = null;
+                    isPaused = true;
+                    refreshPauseButton();
+                }}
+            }}
+
+            if (pauseAtStep !== null && step >= pauseAtStep) {{
+                pauseAtStep = null;
+                isPaused = true;
+                refreshPauseButton();
+            }}
+
+            while (isPaused) {{
+                if (token !== runToken) throw new Error('cancelled');
+                if (restartRequested) throw new Error('restart');
+                await sleep(80);
+            }}
         }}
 
         function getCentroid(model) {{
@@ -194,6 +310,7 @@ def generate_html_visualization(
         //      9. Final docked complex (Protein + Docked Ligand).
 
         async function runAnimation() {{
+            const myToken = ++runToken;
             let bestPocketModelGlobal = null;
             
             // --- Step 1: Ligand Intro (Large & Rotating) ---
@@ -204,19 +321,20 @@ def generate_html_visualization(
             viewer.zoomTo();
             viewer.rotate(90, "x"); 
             viewer.render();
+            await checkpoint(1, myToken);
             
             // Spin effect
             for(let i=0; i<30; i++) {{
                 viewer.rotate(5, "y");
                 viewer.render();
-                await wait(80);
+                await wait(80, myToken);
             }}
-            await wait(1500);
+            await wait(1500, myToken);
             
             // Fade out
             viewer.removeAllModels();
             viewer.render();
-            await wait(500);
+            await wait(500, myToken);
 
             // --- Step 2: Protein Appears ---
             updateStatus("Step 2: Protein Structure");
@@ -225,19 +343,21 @@ def generate_html_visualization(
             viewer.setStyle({{cartoon: {{color: 'gray', opacity: 1.0}}}}); // Opaque
             viewer.zoomTo();
             viewer.render();
-            await wait(1000);
+            await checkpoint(2, myToken);
+            await wait(1000, myToken);
             
             // Spin effect for protein (now rotating like ligand)
             viewer.rotate(90, "x");
             for(let i=0; i<30; i++) {{
                 viewer.rotate(5, "y");
                 viewer.render();
-                await wait(80);
+                await wait(80, myToken);
             }}
-            await wait(1500);
+            await wait(1500, myToken);
 
             // --- Step 3: Pockets Animation ---
             updateStatus("Step 3: Analyzing Pockets...");
+            await checkpoint(3, myToken);
             
             for (let i = 0; i < pockets.length; i++) {{
                 let p = pockets[i];
@@ -249,7 +369,7 @@ def generate_html_visualization(
                 m.setStyle({{}}, {{sphere: {{color: 'red', radius: 0.5, opacity: 0.8}}}});
                 viewer.render();
                 
-                await wait(2000);
+                await wait(2000, myToken);
                 
                 // Remove the pocket model we just added
                 // The last model added has index -1 or explicit removal
@@ -271,9 +391,10 @@ def generate_html_visualization(
                 viewer.zoomTo(); // Ensure centered
                 viewer.render();
             }}
+            await checkpoint(4, myToken);
             
             // NO ROTATION requested.
-            await wait(3000);
+            await wait(3000, myToken);
 
             // --- Step 5: Grid Box ---
             updateStatus("Step 5: Generating Search Grid");
@@ -284,7 +405,8 @@ def generate_html_visualization(
                 opacity: 0.5
             }});
             viewer.render();
-            await wait(3000);
+            await checkpoint(5, myToken);
+            await wait(3000, myToken);
 
             // --- Step 6: Docking (Ligand Floats In) ---
             updateStatus("Step 6: Docking Ligand");
@@ -299,14 +421,15 @@ def generate_html_visualization(
             // Start with low opacity (barely visible) but MUCH LARGER size
             dockedModelStep6.setStyle({{}}, {{stick: {{colorscheme: 'greenCarbon', radius: 0.8, opacity: 0.1}}}});
             viewer.render();
-            await wait(500);
+            await checkpoint(6, myToken);
+            await wait(500, myToken);
             
             // Gradually increase opacity to simulate "floating in" with MUCH LARGER, MORE VISIBLE ligand
             for(let i = 1; i <= 10; i++) {{
                 let opacity = i / 10;
                 dockedModelStep6.setStyle({{}}, {{stick: {{colorscheme: 'greenCarbon', radius: 0.8, opacity: opacity}}}});
                 viewer.render();
-                await wait(200);
+                await wait(200, myToken);
             }}
 
             // Step 6 callouts: show where best pocket and grid box are.
@@ -321,11 +444,11 @@ def generate_html_visualization(
             }}
             addArrowLabel('Grid Box Center', '#ff4d4d', gridBox.center, {{x: 0, y: 16, z: 12}});
             
-            await wait(2000);
+            await wait(2000, myToken);
             
             // --- Step 7: Final Docked Complex ---
             updateStatus("Step 7: Final Docked Complex");
-            await wait(500);
+            await wait(500, myToken);
 
             // Clear everything to ensure a clean final state
             viewer.removeAllModels();
@@ -362,14 +485,52 @@ def generate_html_visualization(
             viewer.zoomTo();
             
             viewer.render();
+            await checkpoint(7, myToken);
         }}
 
-        function wait(ms) {{
-            return new Promise(resolve => setTimeout(resolve, ms));
+        async function startAnimationLoop() {{
+            while (true) {{
+                try {{
+                    restartRequested = false;
+                    skipRequested = false;
+                    await runAnimation();
+                    return;
+                }} catch (err) {{
+                    if (err && err.message === 'restart') {{
+                        continue;
+                    }}
+                    if (err && err.message === 'cancelled') {{
+                        continue;
+                    }}
+                    throw err;
+                }}
+            }}
+        }}
+
+        async function wait(ms, token) {{
+            let elapsed = 0;
+            const chunk = 50;
+            while (elapsed < ms) {{
+                if (token !== runToken) throw new Error('cancelled');
+                if (restartRequested) throw new Error('restart');
+                if (targetStep !== null || pauseAtStep !== null) return;
+                if (skipRequested) {{
+                    skipRequested = false;
+                    return;
+                }}
+                if (isPaused) {{
+                    await sleep(80);
+                    continue;
+                }}
+                const step = Math.min(chunk, ms - elapsed);
+                await sleep(step);
+                elapsed += step;
+            }}
         }}
 
         // Start
-        runAnimation();
+        refreshPauseButton();
+        startAnimationLoop();
 
     </script>
 </body>
