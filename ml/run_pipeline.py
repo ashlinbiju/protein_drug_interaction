@@ -2,16 +2,43 @@ import os
 import subprocess
 from select_best_pocket import get_best_pocket_number
 from parse_fpocket_info import parse_fpocket_info
-from compute_pocket_centroid import compute_pocket_centroid
 from compute_grid_from_ligand import read_ligand_coordinates, compute_grid_size
 from compute_pocket_centroid import compute_pocket_centroid, compute_pocket_grid_size
 from write_vina_config import write_vina_config
 from generate_html_visualization import generate_html_visualization
+from normalize_ligand_pdbqt import main as normalize_ligand_pdbqt
 
 # Paths (adjust if needed)
 PROTEIN_PDB = "../data/protein/protein.pdb"
 PROTEIN_PDBQT = "../data/protein/protein_receptor_only.pdbqt"
 LIGAND_PDBQT = "../data/ligand/ligand_fixed.pdbqt"
+
+
+def sanitize_receptor_pdbqt(pdbqt_path):
+    """Remove ligand/flex-only tags so file is valid as a rigid receptor."""
+    bad_tags = ("ROOT", "ENDROOT", "BRANCH", "ENDBRANCH", "TORSDOF", "MODEL", "ENDMDL")
+    cleaned = []
+    removed = 0
+
+    with open(pdbqt_path, "r") as f:
+        for line in f:
+            stripped = line.strip()
+            if any(stripped.startswith(tag) for tag in bad_tags):
+                removed += 1
+                continue
+            cleaned.append(line)
+
+    if removed > 0:
+        with open(pdbqt_path, "w") as f:
+            f.writelines(cleaned)
+        print(f"[STEP 0] Sanitized receptor PDBQT: removed {removed} invalid rigid-receptor tags.")
+
+
+print("[STEP 0] Preparing receptor input...")
+sanitize_receptor_pdbqt(PROTEIN_PDBQT)
+
+print("[STEP 0] Normalizing ligand input...")
+normalize_ligand_pdbqt()
 
 # 1. Run fpocket
 print("[STEP 1] Checking/Running fpocket...")

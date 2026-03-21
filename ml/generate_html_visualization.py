@@ -129,6 +129,33 @@ def generate_html_visualization(
             margin-left: 6px;
             white-space: nowrap;
         }}
+        #legend {{
+            margin-top: 10px;
+            border-top: 1px solid #2f2f2f;
+            padding-top: 8px;
+        }}
+        #legendTitle {{
+            margin: 0 0 6px 0;
+            font-size: 13px;
+            color: #e6e6e6;
+            font-weight: bold;
+        }}
+        .legendRow {{
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 12px;
+            color: #d0d0d0;
+            margin: 3px 0;
+        }}
+        .swatch {{
+            width: 10px;
+            height: 10px;
+            border-radius: 2px;
+            border: 1px solid #444;
+            display: inline-block;
+            flex: 0 0 auto;
+        }}
 
     </style>
 </head>
@@ -138,6 +165,17 @@ def generate_html_visualization(
         <h1>Interaction Simulation</h1>
         <p id="status">Initializing...</p>
         <p id="details"></p>
+        <div id="legend">
+            <p id="legendTitle">Color Legend</p>
+            <div class="legendRow"><span class="swatch" style="background:#00c853"></span>Ligand carbon (docked)</div>
+            <div class="legendRow"><span class="swatch" style="background:#cddc39"></span>Ligand carbon (input)</div>
+            <div class="legendRow"><span class="swatch" style="background:#ff3d00"></span>Ligand oxygen</div>
+            <div class="legendRow"><span class="swatch" style="background:#2979ff"></span>Ligand nitrogen</div>
+            <div class="legendRow"><span class="swatch" style="background:#b388ff"></span>Ligand phosphorus/halogen</div>
+            <div class="legendRow"><span class="swatch" style="background:#00e5ff"></span>Best pocket</div>
+            <div class="legendRow"><span class="swatch" style="background:#ef5350"></span>Grid box</div>
+            <div class="legendRow"><span class="swatch" style="background:#9e9e9e"></span>Protein cartoon</div>
+        </div>
     </div>
     <div id="controls">
         <button id="pauseBtn" type="button">Pause</button>
